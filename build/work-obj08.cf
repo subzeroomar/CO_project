@@ -1,16 +1,16 @@
 v 4
-file "/Users/Eris/Documents/GitHub/CO_project/" "tb_datapath_r_type.vhd" "ce9cbf1a80f901d164874eb5730e1724afc2b124" "20261130213211.296":
-  entity tb_datapath_r_type at 1( 0) + 0 on 123;
-  architecture sim of tb_datapath_r_type at 7( 98) + 0 on 124;
-file "/Users/Eris/Documents/GitHub/CO_project/" "regfile.vhd" "643e69f6cc80c4f18427aa0900589bfae732cb8d" "20261130213212.037":
-  entity regfile at 1( 0) + 0 on 127;
-  architecture behavioral of regfile at 15( 369) + 0 on 128;
-file "/Users/Eris/Documents/GitHub/CO_project/" "alu32.vhd" "de75b2a22ce6fbf3c461e5f88ed0125a3e767af4" "20261130213211.962":
-  entity alu32 at 1( 0) + 0 on 125;
-  architecture synth of alu32 at 12( 309) + 0 on 126;
-file "/Users/Eris/Documents/GitHub/CO_project/" "datapath_r_type.vhd" "5e742fdab6f93ea422940621ca2844fdb9edeac4" "20261130213212.123":
-  entity datapath_r_type at 1( 0) + 0 on 129;
-  architecture structural of datapath_r_type at 16( 432) + 0 on 130;
-file "/Users/Eris/Documents/GitHub/CO_project/" "tb_alu32.vhd" "ae2c059314c6b1b124213e9c7bb980f04ae02900" "20261130213108.656":
-  entity tb_alu32 at 1( 0) + 0 on 115;
-  architecture sim of tb_alu32 at 7( 78) + 0 on 116;
+file "/Users/Eris/Documents/GitHub/CO_project/" "tb_datapath_r_type.vhd" "ce9cbf1a80f901d164874eb5730e1724afc2b124" "20261213142528.447":
+  entity tb_datapath_r_type at 1( 0) + 0 on 149;
+  architecture sim of tb_datapath_r_type at 7( 98) + 0 on 150;
+file "/Users/Eris/Documents/GitHub/CO_project/" "regfile.vhd" "643e69f6cc80c4f18427aa0900589bfae732cb8d" "20261213142528.154":
+  entity regfile at 1( 0) + 0 on 141;
+  architecture behavioral of regfile at 15( 369) + 0 on 142;
+file "/Users/Eris/Documents/GitHub/CO_project/" "alu32.vhd" "028bb8dfcb973a59ec78541d002eec3b084a5cdd" "20261213142528.283":
+  entity alu32 at 1( 0) + 0 on 143;
+  architecture synth of alu32 at 12( 309) + 0 on 144;
+file "/Users/Eris/Documents/GitHub/CO_project/" "datapath_r_type.vhd" "5e742fdab6f93ea422940621ca2844fdb9edeac4" "20261213142528.341":
+  entity datapath_r_type at 1( 0) + 0 on 145;
+  architecture structural of datapath_r_type at 16( 432) + 0 on 146;
+file "/Users/Eris/Documents/GitHub/CO_project/" "tb_alu32.vhd" "5b1402dad33fd98da9a9587617cf52a8f31f3400" "20261213142528.385":
+  entity tb_alu32 at 1( 0) + 0 on 147;
+  architecture sim of tb_alu32 at 7( 78) + 0 on 148;

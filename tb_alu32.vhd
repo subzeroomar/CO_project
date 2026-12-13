@@ -38,6 +38,19 @@ BEGIN
         aluop <= "1100"; WAIT FOR 100 ns;
         ASSERT dataout = X"FFFFFFF1" REPORT "NOR failed" SEVERITY ERROR;
 
+        -- Regression tests for SLT after non-SUB op with changed data2 & signed overflow
+        data1 <= X"0000000C"; data2 <= X"00000007";
+        aluop <= "0111"; WAIT FOR 100 ns;
+        ASSERT dataout = X"00000000" REPORT "SLT (12<7) after NOR failed" SEVERITY ERROR;
+
+        data1 <= X"00000003"; data2 <= X"00000005";
+        aluop <= "0111"; WAIT FOR 100 ns;
+        ASSERT dataout = X"00000001" REPORT "SLT (3<5) failed" SEVERITY ERROR;
+
+        data1 <= X"7FFFFFFF"; data2 <= X"FFFFFFFF";
+        aluop <= "0111"; WAIT FOR 100 ns;
+        ASSERT dataout = X"00000000" REPORT "SLT signed overflow (+MAX < -1) failed" SEVERITY ERROR;
+
         WAIT;
     END PROCESS;
 END sim;
