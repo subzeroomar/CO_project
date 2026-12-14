@@ -16,8 +16,8 @@ BEGIN
     BEGIN
         IF reset = '1' THEN 
             q <= (OTHERS => '0');
-        ELSEIF rising_edge(clk) THEN 
+        ELSIF rising_edge(clk) THEN
             q <= d;
-        ENDIF;
+        END IF;
     END PROCESS;
 END Behavioral;
