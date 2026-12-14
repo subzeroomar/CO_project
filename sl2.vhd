@@ -1,0 +1,14 @@
+LIBRARY IEEE;
+USE IEEE.STD_LOGIC_1164.ALL;
+
+ENTITY sl2 IS
+    PORT (
+        a : IN  STD_LOGIC_VECTOR(31 DOWNTO 0);
+        y : OUT STD_LOGIC_VECTOR(31 DOWNTO 0)
+    );
+END sl2;
+
+ARCHITECTURE Behavioral OF sl2 IS
+BEGIN
+    y <= a(29 DOWNTO 0) & "00";
+END Behavioral;
