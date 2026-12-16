@@ -6,6 +6,7 @@ ENTITY controller IS
         op         : IN  STD_LOGIC_VECTOR(5 DOWNTO 0);
         funct      : IN  STD_LOGIC_VECTOR(5 DOWNTO 0);
         zero       : IN  STD_LOGIC;
+        ltflag     : IN  STD_LOGIC;
         memtoreg   : OUT STD_LOGIC;
         memwrite   : OUT STD_LOGIC;
         pcsrc      : OUT STD_LOGIC;
@@ -19,7 +20,7 @@ END controller;
 
 ARCHITECTURE Structural OF controller IS
     SIGNAL aluop  : STD_LOGIC_VECTOR(1 DOWNTO 0);
-    SIGNAL branch : STD_LOGIC;
+    SIGNAL branch : STD_LOGIC_VECTOR (2 DOWNTO 0);
 BEGIN
     MD : ENTITY work.maindec
         PORT MAP (
@@ -41,5 +42,11 @@ BEGIN
             alucontrol => alucontrol
         );
 
-    pcsrc <= branch AND zero;
+    WITH branch SELECT
+    pcsrc <= zero                          WHEN "001", -- beq (rs == rt)
+             ltflag                        WHEN "010", -- blt (rs < rt)
+             (ltflag OR zero)              WHEN "011", -- ble (rs <= rt)
+             ((NOT ltflag) AND (NOT zero)) WHEN "100", -- bgt (rs > rt)
+             (NOT ltflag)                  WHEN "101", -- bge (rs >= rt)
+             '0'                           WHEN OTHERS;
 END Structural;

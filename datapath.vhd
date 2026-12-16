@@ -14,6 +14,7 @@ ENTITY datapath IS
         instr      : IN  STD_LOGIC_VECTOR(31 DOWNTO 0);
         readdata   : IN  STD_LOGIC_VECTOR(31 DOWNTO 0);
         zero       : OUT STD_LOGIC;
+        ltflag     : OUT STD_LOGIC;
         pc         : OUT STD_LOGIC_VECTOR(31 DOWNTO 0);
         aluout     : OUT STD_LOGIC_VECTOR(31 DOWNTO 0);
         writedata  : OUT STD_LOGIC_VECTOR(31 DOWNTO 0)
@@ -83,7 +84,7 @@ BEGIN
             y  => pcnext
         );
 
-    write_en_gated <= regwrite AND (NOT reset);
+            write_en_gated <= regwrite AND (NOT reset);
 
     SIGN_EXT : ENTITY work.signext
         PORT MAP (
@@ -127,6 +128,7 @@ BEGIN
             data2   => srcb,
             aluop   => alucontrol,
             zflag   => zero,
+            ltflag  => ltflag,
             dataout => aluout_i
         );
 

@@ -7,9 +7,17 @@ END tb_alu32;
 ARCHITECTURE sim OF tb_alu32 IS
     SIGNAL data1, data2, dataout : STD_LOGIC_VECTOR(31 DOWNTO 0) := (OTHERS => '0');
     SIGNAL aluop : STD_LOGIC_VECTOR(3 DOWNTO 0) := "0000";
-    SIGNAL zflag : STD_LOGIC;
+    SIGNAL zflag, ltflag : STD_LOGIC;
 BEGIN
-    uut: ENTITY work.alu32 PORT MAP (data1, data2, aluop, zflag, dataout);
+    uut: ENTITY work.alu32
+        PORT MAP (
+            data1   => data1,
+            data2   => data2,
+            aluop   => aluop,
+            zflag   => zflag,
+            ltflag  => ltflag,
+            dataout => dataout
+        );
 
     stim: PROCESS
     BEGIN

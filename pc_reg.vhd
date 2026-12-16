@@ -1,23 +1,26 @@
-LIBRARY IEEE;
+Library IEEE;
 USE IEEE.STD_LOGIC_1164.ALL;
 
-ENTITY pc_reg IS
-    PORT(
-        clk : IN STD_LOGIC;
-        reset : IN STD_LOGIC;
-        d : IN STD_LOGIC_VECTOR(31 DOWNTO 0);
-        q : OUT STD_LOGIC_VECTOR(31 DOWNTO 0)
+entity pc_reg is
+    generic (
+        witdh : INTEGER := 32
     );
-END pc_reg;
+    port (
+        clk   : in std_logic;
+        reset : in std_logic;
+        d : in std_logic_vector (width - 1 downto 0);
+        q : out std_logic_vector (width - 1 downto 0)
+    );
+end entity;
 
-ARCHITECTURE Behavioral OF pc_reg IS
-BEGIN 
+ARCHITECTURE behavioral OF pc_reg IS
+BEGIN
     PROCESS(clk, reset)
     BEGIN
-        IF reset = '1' THEN 
+        IF reset = '1' THEN
             q <= (OTHERS => '0');
         ELSIF rising_edge(clk) THEN
             q <= d;
         END IF;
     END PROCESS;
-END Behavioral;
+END behavioral;

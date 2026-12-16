@@ -34,10 +34,11 @@ Begin
 
     ALU_INST : ENTITY work.alu32
         PORT MAP (
-            data1 => reg_read1,
-            data2 => reg_read2,
-            aluop => aluoperation,
-            zflag => alu_zero,
+            data1   => reg_read1,
+            data2   => reg_read2,
+            aluop   => aluoperation,
+            zflag   => alu_zero,
+            ltflag  => OPEN,
             dataout => alu_result
         );
     aluout <= alu_result;

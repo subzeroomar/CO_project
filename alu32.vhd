@@ -6,6 +6,7 @@ ENTITY alu32 IS
     PORT ( data1, data2 : IN STD_LOGIC_VECTOR(31 DOWNTO 0);
            aluop : IN STD_LOGIC_VECTOR(3 DOWNTO 0);
            zflag : OUT STD_LOGIC;
+           ltflag : OUT STD_LOGIC;
            dataout : OUT STD_LOGIC_VECTOR(31 DOWNTO 0) );
 END alu32;
 
@@ -28,5 +29,6 @@ BEGIN
                X"00000000";
 
     zflag <= '1' WHEN dataout = X"00000000" ELSE '0';
+    ltflag <= slt_bit;
 
 END synth;

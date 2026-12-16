@@ -14,7 +14,7 @@ ENTITY mips IS
 END mips;
 
 ARCHITECTURE Structural OF mips IS
-    SIGNAL memtoreg, alusrc, regdst, regwrite, jump, pcsrc, zero : STD_LOGIC;
+    SIGNAL memtoreg, alusrc, regdst, regwrite, jump, pcsrc, zero, ltflag : STD_LOGIC;
     SIGNAL memwrite_i : STD_LOGIC;
     SIGNAL alucontrol : STD_LOGIC_VECTOR(3 DOWNTO 0);
 BEGIN
@@ -23,6 +23,7 @@ BEGIN
             op         => instr(31 DOWNTO 26),
             funct      => instr(5 DOWNTO 0),
             zero       => zero,
+            ltflag  => ltflag,
             memtoreg   => memtoreg,
             memwrite   => memwrite_i,
             pcsrc      => pcsrc,
@@ -47,6 +48,7 @@ BEGIN
             instr      => instr,
             readdata   => readdata,
             zero       => zero,
+            ltflag  => ltflag,
             pc         => pc,
             aluout     => aluout,
             writedata  => writedata
