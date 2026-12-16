@@ -1,11 +1,11 @@
 Library IEEE;
-USE IEEE_STD_LOGIC_1164.ALL;
+USE IEEE.STD_LOGIC_1164.ALL;
 USE IEEE.numeric_std.all;
 
-ENTITTY adder IS
+ENTITY adder IS
 port (
-    a, b : IN std_logic_vector (32 DOWNTO 0);
-    y : out std_logic_vector (32 downto 0)
+    a, b : IN std_logic_vector (31 DOWNTO 0);
+    y : out std_logic_vector (31 downto 0)
 );
 end adder;
 

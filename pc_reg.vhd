@@ -3,7 +3,7 @@ USE IEEE.STD_LOGIC_1164.ALL;
 
 entity pc_reg is
     generic (
-        witdh : INTEGER := 32
+        width : INTEGER := 32
     );
     port (
         clk   : in std_logic;
