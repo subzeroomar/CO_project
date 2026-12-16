@@ -82,3 +82,64 @@ BEGIN
             s  => jump,
             y  => pcnext
         );
+
+    write_en_gated <= regwrite AND (NOT reset);
+
+    SIGN_EXT : ENTITY work.signext
+        PORT MAP (
+            a => instr(15 DOWNTO 0),
+            y => signimm
+        );
+
+    WR_REG_MUX : ENTITY work.mux2
+        GENERIC MAP (width => 5)
+        PORT MAP (
+            d0 => instr(20 DOWNTO 16), -- rt
+            d1 => instr(15 DOWNTO 11), -- rd
+            s  => regdst,
+            y  => writereg
+        );
+
+    RF_INST : ENTITY work.regfile
+        PORT MAP (
+            read_sel1  => instr(25 DOWNTO 21),
+            read_sel2  => instr(20 DOWNTO 16),
+            write_sel  => writereg,
+            write_data => result,
+            write_ena  => write_en_gated,
+            clk        => clk,
+            data1      => srca,
+            data2      => writedata_i
+        );
+
+    ALUSRC_MUX : ENTITY work.mux2
+        GENERIC MAP (width => 32)
+        PORT MAP (
+            d0 => writedata_i,
+            d1 => signimm,
+            s  => alusrc,
+            y  => srcb
+        );
+
+    ALU_INST : ENTITY work.alu32
+        PORT MAP (
+            data1   => srca,
+            data2   => srcb,
+            aluop   => alucontrol,
+            zflag   => zero,
+            dataout => aluout_i
+        );
+
+    RES_MUX : ENTITY work.mux2
+        GENERIC MAP (width => 32)
+        PORT MAP (
+            d0 => aluout_i,
+            d1 => readdata,
+            s  => memtoreg,
+            y  => result
+        );
+
+    pc        <= pc_i;
+    aluout    <= aluout_i;
+    writedata <= writedata_i;
+END Structural;
