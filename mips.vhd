@@ -27,6 +27,7 @@ ARCHITECTURE Structural OF mips IS
             regdst     : OUT STD_LOGIC;
             regwrite   : OUT STD_LOGIC;
             jump       : OUT STD_LOGIC;
+            lwr_en     : OUT STD_LOGIC;
             alucontrol : OUT STD_LOGIC_VECTOR(3 DOWNTO 0)
         );
     END COMPONENT;
@@ -40,6 +41,7 @@ ARCHITECTURE Structural OF mips IS
             regdst     : IN  STD_LOGIC;
             regwrite   : IN  STD_LOGIC;
             jump       : IN  STD_LOGIC;
+            lwr_en     : IN  STD_LOGIC;
             alucontrol : IN  STD_LOGIC_VECTOR(3 DOWNTO 0);
             instr      : IN  STD_LOGIC_VECTOR(31 DOWNTO 0);
             readdata   : IN  STD_LOGIC_VECTOR(31 DOWNTO 0);
@@ -51,7 +53,7 @@ ARCHITECTURE Structural OF mips IS
         );
     END COMPONENT;
 
-    SIGNAL memtoreg, alusrc, regdst, regwrite, jump, pcsrc, zero, ltflag : STD_LOGIC;
+    SIGNAL memtoreg, alusrc, regdst, regwrite, jump, lwr_en, pcsrc, zero, ltflag : STD_LOGIC;
     SIGNAL memwrite_i : STD_LOGIC;
     SIGNAL alucontrol : STD_LOGIC_VECTOR(3 DOWNTO 0);
 BEGIN
@@ -68,6 +70,7 @@ BEGIN
             regdst     => regdst,
             regwrite   => regwrite,
             jump       => jump,
+            lwr_en     => lwr_en,
             alucontrol => alucontrol
         );
 
@@ -81,6 +84,7 @@ BEGIN
             regdst     => regdst,
             regwrite   => regwrite,
             jump       => jump,
+            lwr_en     => lwr_en,
             alucontrol => alucontrol,
             instr      => instr,
             readdata   => readdata,

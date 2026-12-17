@@ -1,0 +1,575 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="620" height="6270" viewBox="0 0 620 6270">
+<rect width="100%" height="100%" style="fill:#FFFFFF;stroke:none;"/>
+<text x="24" y="40" xml:space="preserve" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:bold;fill:#0C2340;stroke:none;white-space:pre;">lwr_merge — circuit diagram</text>
+<rect x="12.0" y="80" width="596.0" height="6164.5" rx="10" style="fill:none;stroke:#C9D3E0;"/>
+<text x="24.0" y="110" xml:space="preserve" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;font-weight:bold;fill:#0C2340;stroke:none;white-space:pre;">AS WRITTEN — exactly your gates and modules</text>
+<svg x="24.0" y="124" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:s="https://github.com/nturley/netlistsvg" width="487" height="510.5">
+  <style>svg {
+    stroke:#000;
+    fill:none;
+  }
+  text {
+    fill:#000;
+    stroke:none;
+    font-size:10px;
+    font-weight: bold;
+    font-family: "Courier New", monospace;
+  }
+  .nodelabel {
+    text-anchor: middle;
+  }
+  .inputPortLabel {
+    text-anchor: end;
+  }
+  .splitjoinBody {
+    fill:#000;
+  }</style>
+  <g s:type="not" transform="translate(95,201)" s:width="30" s:height="20" id="cell_$build\lwr_merge_synth.v:23$eq$1">
+    <s:alias val="$_NOT_"/>
+    <s:alias val="$not"/>
+    <s:alias val="$logic_not"/>
+    <path d="M0,0 L0,20 L20,10 Z" class="cell_$build\lwr_merge_synth.v:23$eq$1"/>
+    <circle cx="23" cy="10" r="3" class="cell_$build\lwr_merge_synth.v:23$eq$1"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+    <g s:x="25" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(96.66666666666667,256)" s:width="25" s:height="25" id="cell_$build\lwr_merge_synth.v:31$eq$2">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$build\lwr_merge_synth.v:31$eq$2"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$build\lwr_merge_synth.v:31$eq$2"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$build\lwr_merge_synth.v:31$eq$2"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(96.66666666666667,316)" s:width="25" s:height="25" id="cell_$build\lwr_merge_synth.v:39$eq$3">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$build\lwr_merge_synth.v:39$eq$3"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$build\lwr_merge_synth.v:39$eq$3"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$build\lwr_merge_synth.v:39$eq$3"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(96.66666666666667,381)" s:width="25" s:height="25" id="cell_$build\lwr_merge_synth.v:47$eq$4">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$build\lwr_merge_synth.v:47$eq$4"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$build\lwr_merge_synth.v:47$eq$4"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$build\lwr_merge_synth.v:47$eq$4"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(246.66666666666666,403.5)" s:width="25" s:height="25" id="cell_$procmux$10_CMP0">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$procmux$10_CMP0"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$procmux$10_CMP0"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$procmux$10_CMP0"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(246.66666666666666,468.5)" s:width="25" s:height="25" id="cell_$procmux$11_CMP0">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$procmux$11_CMP0"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$procmux$11_CMP0"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$procmux$11_CMP0"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="mux" transform="translate(390,68.5)" s:width="20" s:height="40" id="cell_$procmux$8">
+    <s:alias val="$pmux"/>
+    <s:alias val="$mux"/>
+    <s:alias val="$_MUX_"/>
+    <path d="M0,0 L20,10 L20,30 L0,40 Z" class="cell_$procmux$8"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+    <g s:x="0" s:y="30" s:pid="B"/>
+    <g s:x="10" s:y="35" s:pid="S"/>
+    <g s:x="20" s:y="20" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(246.66666666666666,213)" s:width="25" s:height="25" id="cell_$procmux$9_CMP0">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$procmux$9_CMP0"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$procmux$9_CMP0"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$procmux$9_CMP0"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="inputExt" transform="translate(160,33.5)" s:width="30" s:height="20" id="cell_mem_word">
+    <text x="15" y="-4" class="nodelabel cell_mem_word" s:attribute="ref">mem_word</text>
+    <s:alias val="$_inputExt_"/>
+    <path d="M0,0 L0,20 L15,20 L30,10 L15,0 Z" class="cell_mem_word"/>
+    <g s:x="28" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="inputExt" transform="translate(160,128.5)" s:width="30" s:height="20" id="cell_rt_word">
+    <text x="15" y="-4" class="nodelabel cell_rt_word" s:attribute="ref">rt_word</text>
+    <s:alias val="$_inputExt_"/>
+    <path d="M0,0 L0,20 L15,20 L30,10 L15,0 Z" class="cell_rt_word"/>
+    <g s:x="28" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="inputExt" transform="translate(12,251)" s:width="30" s:height="20" id="cell_byte_off">
+    <text x="15" y="-4" class="nodelabel cell_byte_off" s:attribute="ref">byte_off</text>
+    <s:alias val="$_inputExt_"/>
+    <path d="M0,0 L0,20 L15,20 L30,10 L15,0 Z" class="cell_byte_off"/>
+    <g s:x="28" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="outputExt" transform="translate(445,78.5)" s:width="30" s:height="20" id="cell_y">
+    <text x="15" y="-4" class="nodelabel cell_y" s:attribute="ref">y</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="cell_y"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+  </g>
+  <g s:type="constant" transform="translate(12,186)" s:width="30" s:height="20" id="cell_01">
+    <text x="15" y="-4" class="nodelabel cell_01" s:attribute="ref">01</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_01"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(12,326)" s:width="30" s:height="20" id="cell_10">
+    <text x="15" y="-4" class="nodelabel cell_10" s:attribute="ref">10</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_10"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(12,391)" s:width="30" s:height="20" id="cell_11">
+    <text x="15" y="-4" class="nodelabel cell_11" s:attribute="ref">11</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_11"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(160,413.5)" s:width="30" s:height="20" id="cell_0100">
+    <text x="15" y="-4" class="nodelabel cell_0100" s:attribute="ref">0x4</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_0100"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(160,478.5)" s:width="30" s:height="20" id="cell_1000">
+    <text x="15" y="-4" class="nodelabel cell_1000" s:attribute="ref">0x8</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_1000"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(160,223)" s:width="30" s:height="20" id="cell_0010">
+    <text x="15" y="-4" class="nodelabel cell_0010" s:attribute="ref">0x2</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_0010"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="join" transform="translate(174.5,278)" s:width="4" s:height="40" id="cell_$join$,100,101,102,103,">
+    <rect width="5" height="80" class="splitjoinBody" s:generic="body"/>
+    <s:alias val="$_join_"/>
+    <g s:x="5" s:y="20" s:pid="out"/>
+    <g transform="translate(0,10)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">0</text>
+    </g>
+    <g transform="translate(0,30)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">1</text>
+    </g>
+    <g transform="translate(0,50)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">2</text>
+    </g>
+    <g transform="translate(0,70)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">3</text>
+    </g>
+  </g>
+  <g s:type="join" transform="translate(329,78)" s:width="4" s:height="40" id="cell_$join$,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,58,59,60,61,62,63,64,65,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,26,27,28,29,30,31,32,33,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,">
+    <rect width="5" height="120" class="splitjoinBody" s:generic="body"/>
+    <s:alias val="$_join_"/>
+    <g s:x="5" s:y="20" s:pid="out"/>
+    <g transform="translate(0,10)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">0:23</text>
+    </g>
+    <g transform="translate(0,30)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">24:31</text>
+    </g>
+    <g transform="translate(0,50)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">32:47</text>
+    </g>
+    <g transform="translate(0,70)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">48:63</text>
+    </g>
+    <g transform="translate(0,90)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">64:71</text>
+    </g>
+    <g transform="translate(0,110)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">72:95</text>
+    </g>
+  </g>
+  <g s:type="join" transform="translate(338,430.5)" s:width="4" s:height="40" id="cell_$join$,106,104,105,">
+    <rect width="5" height="60" class="splitjoinBody" s:generic="body"/>
+    <s:alias val="$_join_"/>
+    <g s:x="5" s:y="20" s:pid="out"/>
+    <g transform="translate(0,10)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">0</text>
+    </g>
+    <g transform="translate(0,30)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">1</text>
+    </g>
+    <g transform="translate(0,50)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">2</text>
+    </g>
+  </g>
+  <g s:type="split" transform="translate(249,23)" s:width="5" s:height="40" id="cell_$split$,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,">
+    <rect width="5" height="60" class="splitjoinBody" s:generic="body"/>
+    <s:alias val="$_split_"/>
+    <g s:x="0" s:y="20" s:pid="in"/>
+    <g transform="translate(4,10)" s:x="4" s:y="10" s:pid="out0">
+      <text x="5" y="-4">8:31</text>
+    </g>
+    <g transform="translate(4,30)" s:x="4" s:y="10" s:pid="out0">
+      <text x="5" y="-4">16:31</text>
+    </g>
+    <g transform="translate(4,50)" s:x="4" s:y="10" s:pid="out0">
+      <text x="5" y="-4">24:31</text>
+    </g>
+  </g>
+  <g s:type="split" transform="translate(243,118)" s:width="5" s:height="40" id="cell_$split$,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,">
+    <rect width="5" height="60" class="splitjoinBody" s:generic="body"/>
+    <s:alias val="$_split_"/>
+    <g s:x="0" s:y="20" s:pid="in"/>
+    <g transform="translate(4,10)" s:x="4" s:y="10" s:pid="out0">
+      <text x="5" y="-4">24:31</text>
+    </g>
+    <g transform="translate(4,30)" s:x="4" s:y="10" s:pid="out0">
+      <text x="5" y="-4">16:31</text>
+    </g>
+    <g transform="translate(4,50)" s:x="4" s:y="10" s:pid="out0">
+      <text x="5" y="-4">8:31</text>
+    </g>
+  </g>
+  <line x1="40" x2="70" y1="261" y2="261" class="net_66,67"/>
+  <line x1="70" x2="70" y1="261" y2="211" class="net_66,67"/>
+  <circle cx="70" cy="261" r="2" style="fill:#000" class="net_66,67"/>
+  <line x1="70" x2="95" y1="211" y2="211" class="net_66,67"/>
+  <line x1="40" x2="99.66666666666667" y1="261" y2="261" class="net_66,67"/>
+  <line x1="40" x2="70" y1="261" y2="261" class="net_66,67"/>
+  <line x1="70" x2="70" y1="261" y2="321" class="net_66,67"/>
+  <circle cx="70" cy="321" r="2" style="fill:#000" class="net_66,67"/>
+  <line x1="70" x2="99.66666666666667" y1="321" y2="321" class="net_66,67"/>
+  <line x1="40" x2="70" y1="261" y2="261" class="net_66,67"/>
+  <line x1="70" x2="70" y1="261" y2="386" class="net_66,67"/>
+  <line x1="70" x2="99.66666666666667" y1="386" y2="386" class="net_66,67"/>
+  <line x1="42" x2="80" y1="196" y2="196" class="net_107,108"/>
+  <line x1="80" x2="80" y1="196" y2="276" class="net_107,108"/>
+  <line x1="80" x2="99.66666666666667" y1="276" y2="276" class="net_107,108"/>
+  <line x1="42" x2="99.66666666666667" y1="336" y2="336" class="net_109,110"/>
+  <line x1="42" x2="99.66666666666667" y1="401" y2="401" class="net_111,112"/>
+  <line x1="180.5" x2="218" y1="298.5" y2="298.5" class="net_100,101,102,103"/>
+  <line x1="218" x2="218" y1="298.5" y2="408.5" class="net_100,101,102,103"/>
+  <circle cx="218" cy="298.5" r="2" style="fill:#000" class="net_100,101,102,103"/>
+  <circle cx="218" cy="408.5" r="2" style="fill:#000" class="net_100,101,102,103"/>
+  <line x1="218" x2="249.66666666666666" y1="408.5" y2="408.5" class="net_100,101,102,103"/>
+  <line x1="180.5" x2="218" y1="298.5" y2="298.5" class="net_100,101,102,103"/>
+  <line x1="218" x2="218" y1="298.5" y2="473.5" class="net_100,101,102,103"/>
+  <line x1="218" x2="249.66666666666666" y1="473.5" y2="473.5" class="net_100,101,102,103"/>
+  <line x1="180.5" x2="218" y1="298.5" y2="298.5" class="net_100,101,102,103"/>
+  <line x1="218" x2="218" y1="298.5" y2="218" class="net_100,101,102,103"/>
+  <line x1="218" x2="249.66666666666666" y1="218" y2="218" class="net_100,101,102,103"/>
+  <line x1="190" x2="249.66666666666666" y1="423.5" y2="423.5" class="net_113,114,115,116"/>
+  <line x1="190" x2="249.66666666666666" y1="488.5" y2="488.5" class="net_117,118,119,120"/>
+  <line x1="188" x2="218" y1="43.5" y2="43.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="218" x2="218" y1="43.5" y2="12" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="218" x2="365" y1="12" y2="12" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="365" x2="365" y1="12" y2="78.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <circle cx="218" cy="43.5" r="2" style="fill:#000" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="365" x2="390" y1="78.5" y2="78.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="188" x2="249" y1="43.5" y2="43.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="335" x2="390" y1="98.5" y2="98.5" class="net_10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,58,59,60,61,62,63,64,65,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,26,27,28,29,30,31,32,33,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="344" x2="400" y1="451" y2="451" class="net_106,104,105"/>
+  <line x1="400" x2="400" y1="451" y2="103.5" class="net_106,104,105"/>
+  <line x1="190" x2="249.66666666666666" y1="233" y2="233" class="net_121,122,123,124"/>
+  <line x1="410" x2="445" y1="88.5" y2="88.5" class="net_68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99"/>
+  <line x1="120" x2="145" y1="211" y2="211" class="net_100"/>
+  <line x1="145" x2="145" y1="211" y2="288.5" class="net_100"/>
+  <line x1="145" x2="174.5" y1="288.5" y2="288.5" class="net_100"/>
+  <line x1="121.66666666666667" x2="135" y1="268.5" y2="268.5" class="net_101"/>
+  <line x1="135" x2="135" y1="268.5" y2="308.5" class="net_101"/>
+  <line x1="135" x2="174.5" y1="308.5" y2="308.5" class="net_101"/>
+  <line x1="121.66666666666667" x2="174.5" y1="328.5" y2="328.5" class="net_102"/>
+  <line x1="121.66666666666667" x2="175" y1="393.5" y2="393.5" class="net_103"/>
+  <line x1="175" x2="175" y1="393.5" y2="349" class="net_103"/>
+  <line x1="254" x2="319" y1="33.5" y2="33.5" class="net_10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="319" x2="319" y1="33.5" y2="66" class="net_10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="319" x2="329.5" y1="66" y2="66" class="net_10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="329.5" x2="329.5" y1="66" y2="88" class="net_10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="248" x2="289" y1="128.5" y2="128.5" class="net_58,59,60,61,62,63,64,65"/>
+  <line x1="289" x2="289" y1="128.5" y2="108.5" class="net_58,59,60,61,62,63,64,65"/>
+  <line x1="289" x2="329" y1="108.5" y2="108.5" class="net_58,59,60,61,62,63,64,65"/>
+  <line x1="254" x2="309" y1="53.5" y2="53.5" class="net_18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="309" x2="309" y1="53.5" y2="128.5" class="net_18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="309" x2="329" y1="128.5" y2="128.5" class="net_18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="248" x2="329" y1="148.5" y2="148.5" class="net_50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="254" x2="299" y1="73.5" y2="73.5" class="net_26,27,28,29,30,31,32,33"/>
+  <line x1="299" x2="299" y1="73.5" y2="168.5" class="net_26,27,28,29,30,31,32,33"/>
+  <line x1="299" x2="329" y1="168.5" y2="168.5" class="net_26,27,28,29,30,31,32,33"/>
+  <line x1="248" x2="289" y1="168.5" y2="168.5" class="net_42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="289" x2="289" y1="168.5" y2="208" class="net_42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="289" x2="329.5" y1="208" y2="208" class="net_42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="329.5" x2="329.5" y1="208" y2="189" class="net_42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="271.66666666666663" x2="299" y1="225.5" y2="225.5" class="net_106"/>
+  <line x1="299" x2="299" y1="225.5" y2="441" class="net_106"/>
+  <line x1="299" x2="338" y1="441" y2="441" class="net_106"/>
+  <line x1="271.66666666666663" x2="289" y1="416" y2="416" class="net_104"/>
+  <line x1="289" x2="289" y1="416" y2="461" class="net_104"/>
+  <line x1="289" x2="338" y1="461" y2="461" class="net_104"/>
+  <line x1="271.66666666666663" x2="338" y1="481" y2="481" class="net_105"/>
+  <line x1="188" x2="243" y1="138.5" y2="138.5" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+</svg>
+
+<text x="24.0" y="660.5" xml:space="preserve" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:bold;fill:#12386B;stroke:none;white-space:pre;">Equations</text>
+<text x="38.0" y="682.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">y[31] = (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="704.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="726.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="748.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])'·rt_word[31]</text>
+<text x="38.0" y="770.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="792.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·byte_off[0]'·</text>
+<text x="38.0" y="814.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1]·(byte_off[0]·byte_off[1])'·rt_word[31]</text>
+<text x="38.0" y="836.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="858.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="880.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·byte_off[1]·</text>
+<text x="38.0" y="902.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        rt_word[31]</text>
+<text x="38.0" y="924.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + ((byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="946.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="968.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="990.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="1012.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="1034.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]'·byte_off[1]·</text>
+<text x="38.0" y="1056.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="1078.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="1100.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·</text>
+<text x="38.0" y="1122.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1])'·mem_word[31]</text>
+<text x="38.0" y="1144.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">y[30] = (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="1166.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="1188.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="1210.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])'·rt_word[30]</text>
+<text x="38.0" y="1232.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="1254.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·byte_off[0]'·</text>
+<text x="38.0" y="1276.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1]·(byte_off[0]·byte_off[1])'·rt_word[30]</text>
+<text x="38.0" y="1298.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="1320.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="1342.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·byte_off[1]·</text>
+<text x="38.0" y="1364.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        rt_word[30]</text>
+<text x="38.0" y="1386.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + ((byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="1408.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="1430.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="1452.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="1474.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="1496.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]'·byte_off[1]·</text>
+<text x="38.0" y="1518.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="1540.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="1562.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·</text>
+<text x="38.0" y="1584.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1])'·mem_word[30]</text>
+<text x="38.0" y="1606.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">y[29] = (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="1628.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="1650.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="1672.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])'·rt_word[29]</text>
+<text x="38.0" y="1694.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="1716.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·byte_off[0]'·</text>
+<text x="38.0" y="1738.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1]·(byte_off[0]·byte_off[1])'·rt_word[29]</text>
+<text x="38.0" y="1760.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="1782.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="1804.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·byte_off[1]·</text>
+<text x="38.0" y="1826.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        rt_word[29]</text>
+<text x="38.0" y="1848.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + ((byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="1870.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="1892.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="1914.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="1936.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="1958.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]'·byte_off[1]·</text>
+<text x="38.0" y="1980.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="2002.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="2024.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·</text>
+<text x="38.0" y="2046.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1])'·mem_word[29]</text>
+<text x="38.0" y="2068.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">y[28] = (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="2090.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="2112.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="2134.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])'·rt_word[28]</text>
+<text x="38.0" y="2156.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="2178.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·byte_off[0]'·</text>
+<text x="38.0" y="2200.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1]·(byte_off[0]·byte_off[1])'·rt_word[28]</text>
+<text x="38.0" y="2222.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="2244.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="2266.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·byte_off[1]·</text>
+<text x="38.0" y="2288.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        rt_word[28]</text>
+<text x="38.0" y="2310.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + ((byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="2332.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="2354.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="2376.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="2398.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="2420.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]'·byte_off[1]·</text>
+<text x="38.0" y="2442.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="2464.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="2486.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·</text>
+<text x="38.0" y="2508.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1])'·mem_word[28]</text>
+<text x="38.0" y="2530.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">y[27] = (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="2552.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="2574.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="2596.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])'·rt_word[27]</text>
+<text x="38.0" y="2618.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="2640.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·byte_off[0]'·</text>
+<text x="38.0" y="2662.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1]·(byte_off[0]·byte_off[1])'·rt_word[27]</text>
+<text x="38.0" y="2684.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="2706.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="2728.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·byte_off[1]·</text>
+<text x="38.0" y="2750.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        rt_word[27]</text>
+<text x="38.0" y="2772.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + ((byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="2794.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="2816.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="2838.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="2860.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="2882.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]'·byte_off[1]·</text>
+<text x="38.0" y="2904.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="2926.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="2948.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·</text>
+<text x="38.0" y="2970.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1])'·mem_word[27]</text>
+<text x="38.0" y="2992.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">y[26] = (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="3014.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="3036.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="3058.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])'·rt_word[26]</text>
+<text x="38.0" y="3080.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="3102.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·byte_off[0]'·</text>
+<text x="38.0" y="3124.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1]·(byte_off[0]·byte_off[1])'·rt_word[26]</text>
+<text x="38.0" y="3146.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="3168.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="3190.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·byte_off[1]·</text>
+<text x="38.0" y="3212.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        rt_word[26]</text>
+<text x="38.0" y="3234.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + ((byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="3256.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="3278.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="3300.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="3322.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="3344.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]'·byte_off[1]·</text>
+<text x="38.0" y="3366.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="3388.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="3410.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·</text>
+<text x="38.0" y="3432.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1])'·mem_word[26]</text>
+<text x="38.0" y="3454.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">y[25] = (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="3476.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="3498.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="3520.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])'·rt_word[25]</text>
+<text x="38.0" y="3542.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="3564.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·byte_off[0]'·</text>
+<text x="38.0" y="3586.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1]·(byte_off[0]·byte_off[1])'·rt_word[25]</text>
+<text x="38.0" y="3608.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="3630.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="3652.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·byte_off[1]·</text>
+<text x="38.0" y="3674.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        rt_word[25]</text>
+<text x="38.0" y="3696.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + ((byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="3718.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="3740.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="3762.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="3784.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="3806.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]'·byte_off[1]·</text>
+<text x="38.0" y="3828.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="3850.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="3872.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·</text>
+<text x="38.0" y="3894.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1])'·mem_word[25]</text>
+<text x="38.0" y="3916.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">y[24] = (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="3938.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="3960.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="3982.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])'·rt_word[24]</text>
+<text x="38.0" y="4004.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="4026.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·byte_off[0]'·</text>
+<text x="38.0" y="4048.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1]·(byte_off[0]·byte_off[1])'·rt_word[24]</text>
+<text x="38.0" y="4070.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="4092.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="4114.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·byte_off[1]·</text>
+<text x="38.0" y="4136.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        rt_word[24]</text>
+<text x="38.0" y="4158.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + ((byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="4180.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="4202.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="4224.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="4246.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="4268.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]'·byte_off[1]·</text>
+<text x="38.0" y="4290.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="4312.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="4334.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·</text>
+<text x="38.0" y="4356.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1])'·mem_word[24]</text>
+<text x="38.0" y="4378.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">y[23] = (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="4400.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="4422.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="4444.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])'·mem_word[31]</text>
+<text x="38.0" y="4466.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="4488.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·byte_off[0]'·</text>
+<text x="38.0" y="4510.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1]·(byte_off[0]·byte_off[1])'·rt_word[23]</text>
+<text x="38.0" y="4532.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="4554.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="4576.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·byte_off[1]·</text>
+<text x="38.0" y="4598.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        rt_word[23]</text>
+<text x="38.0" y="4620.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + ((byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="4642.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="4664.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="4686.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="4708.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="4730.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]'·byte_off[1]·</text>
+<text x="38.0" y="4752.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="4774.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="4796.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·</text>
+<text x="38.0" y="4818.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1])'·mem_word[23]</text>
+<text x="38.0" y="4840.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">y[22] = (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="4862.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="4884.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="4906.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])'·mem_word[30]</text>
+<text x="38.0" y="4928.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="4950.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·byte_off[0]'·</text>
+<text x="38.0" y="4972.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1]·(byte_off[0]·byte_off[1])'·rt_word[22]</text>
+<text x="38.0" y="4994.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="5016.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="5038.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·byte_off[1]·</text>
+<text x="38.0" y="5060.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        rt_word[22]</text>
+<text x="38.0" y="5082.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + ((byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="5104.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="5126.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="5148.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="5170.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="5192.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]'·byte_off[1]·</text>
+<text x="38.0" y="5214.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="5236.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="5258.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·</text>
+<text x="38.0" y="5280.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1])'·mem_word[22]</text>
+<text x="38.0" y="5302.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">y[21] = (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="5324.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="5346.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="5368.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])'·mem_word[29]</text>
+<text x="38.0" y="5390.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="5412.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·byte_off[0]'·</text>
+<text x="38.0" y="5434.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1]·(byte_off[0]·byte_off[1])'·rt_word[21]</text>
+<text x="38.0" y="5456.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="5478.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="5500.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·byte_off[1]·</text>
+<text x="38.0" y="5522.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        rt_word[21]</text>
+<text x="38.0" y="5544.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + ((byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="5566.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="5588.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="5610.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="5632.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="5654.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]'·byte_off[1]·</text>
+<text x="38.0" y="5676.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="5698.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="5720.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·</text>
+<text x="38.0" y="5742.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1])'·mem_word[21]</text>
+<text x="38.0" y="5764.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">y[20] = (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="5786.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="5808.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="5830.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])'·mem_word[28]</text>
+<text x="38.0" y="5852.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="5874.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·byte_off[0]'·</text>
+<text x="38.0" y="5896.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1]·(byte_off[0]·byte_off[1])'·rt_word[20]</text>
+<text x="38.0" y="5918.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + (byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="5940.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="5962.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·byte_off[1]·</text>
+<text x="38.0" y="5984.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        rt_word[20]</text>
+<text x="38.0" y="6006.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">      + ((byte_off[0] + byte_off[1])·</text>
+<text x="38.0" y="6028.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]·byte_off[1]'·</text>
+<text x="38.0" y="6050.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·</text>
+<text x="38.0" y="6072.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="6094.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="6116.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[0]'·byte_off[1]·</text>
+<text x="38.0" y="6138.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]·byte_off[1])' + (byte_off[0]</text>
+<text x="38.0" y="6160.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        + byte_off[1])·(byte_off[0]·byte_off[1]')'·</text>
+<text x="38.0" y="6182.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        (byte_off[0]'·byte_off[1])'·byte_off[0]·</text>
+<text x="38.0" y="6204.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">        byte_off[1])'·mem_word[20]</text>
+<text x="38.0" y="6226.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">… (20 more output bits — see the diagram)</text>
+</svg>

@@ -1,67 +1,73 @@
 v 4
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "tb_bxx.vhd" "46d4e25ffdcfa0bd314218c11401fd93e35b37d4" "20261217192712.953":
-  entity tb_bxx at 1( 0) + 0 on 711;
-  architecture sim of tb_bxx at 8( 100) + 0 on 712;
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "tb_main_module.vhd" "8eff3eb0049b5af768fa5fd5dc9b5d93fa0b3632" "20261217192102.185":
-  entity tb_main_module at 1( 0) + 0 on 679;
-  architecture sim of tb_main_module at 8( 123) + 0 on 680;
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "tb_controller.vhd" "bbbaf112c7fddfa43b476eeedfd84d140b0665e8" "20261217191935.090":
-  entity tb_controller at 1( 0) + 0 on 647;
-  architecture sim of tb_controller at 7( 88) + 0 on 648;
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "mips.vhd" "7b02d0d40c3c079dde0e20726d11a67124020ba3" "20261217192712.929":
-  entity mips at 1( 0) + 0 on 709;
-  architecture structural of mips at 16( 454) + 0 on 710;
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "controller.vhd" "ccf26b778c479d8bbff746221933dce78a06701a" "20261217192712.686":
-  entity controller at 1( 0) + 0 on 687;
-  architecture structural of controller at 21( 608) + 0 on 688;
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "signext.vhd" "354fa921d28dc2ee2c7fcb89a7e9cdd68fe30836" "20261217192712.887":
-  entity signext at 1( 0) + 0 on 705;
-  architecture behavioral of signext at 11( 197) + 0 on 706;
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "pc_reg.vhd" "d85bd004ded59d433fbda2538fbe356a4514c48f" "20261217192712.843":
-  entity pc_reg at 1( 0) + 0 on 701;
-  architecture behavioral of pc_reg at 16( 326) + 0 on 702;
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "maindec.vhd" "b8c5abb5cf2d55d275872d4062fcc2ca6541e5c3" "20261217192712.778":
-  entity maindec at 1( 0) + 0 on 695;
-  architecture behavioral of maindec at 18( 474) + 0 on 696;
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "dmem.vhd" "adc7c2002a26d3561ce71178bdb6bea734a183c4" "20261217192712.733":
-  entity dmem at 1( 0) + 0 on 691;
-  architecture behavioral of dmem at 15( 332) + 0 on 692;
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "tb_regfile.vhd" "79cb0e6e02964df04ea9a05a904f06a2103cf65b" "20261217190329.416":
-  entity tb_regfile at 1( 0) + 0 on 255;
-  architecture sim of tb_regfile at 7( 88) + 0 on 256;
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "tb_alu32.vhd" "37817b9f66d8cf8d540ed77b59ed0a8cfa07b42e" "20261217190221.056":
-  entity tb_alu32 at 1( 0) + 0 on 251;
-  architecture sim of tb_alu32 at 7( 84) + 0 on 252;
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "tb_datapath_r_type.vhd" "b9203590b6d7274687d783d00e533a9a0a7ca2dc" "20261217190020.536":
-  entity tb_datapath_r_type at 1( 0) + 0 on 247;
-  architecture sim of tb_datapath_r_type at 7( 104) + 0 on 248;
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "datapath_r_type.vhd" "0feb00c4d24d5ef86641a508b67f43599617bc49" "20261217190020.512":
-  entity datapath_r_type at 1( 0) + 0 on 245;
-  architecture structural of datapath_r_type at 16( 447) + 0 on 246;
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "regfile.vhd" "994c5bd91427d6e226819c39b9b99a573a408737" "20261217192712.866":
-  entity regfile at 1( 0) + 0 on 703;
-  architecture behavioral of regfile at 15( 383) + 0 on 704;
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "alu32.vhd" "9b4eff191bce12a87abe198ef440cedda1cc0a97" "20261217192712.644":
-  entity alu32 at 1( 0) + 0 on 683;
-  architecture synth of alu32 at 13( 356) + 0 on 684;
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "adder.vhd" "9127bb87ae6a4523fb205e44667e3f797849da0a" "20261217192712.620":
-  entity adder at 1( 0) + 0 on 681;
-  architecture behavioral of adder at 12( 208) + 0 on 682;
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "aludec.vhd" "93296e85a79b204f4caa87902897bb23f9cdb305" "20261217192712.665":
-  entity aludec at 1( 0) + 0 on 685;
-  architecture behavioral of aludec at 12( 267) + 0 on 686;
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "imem.vhd" "46e85c7d7f911852fcb783c7eb736baae4681ea7" "20261217192712.754":
-  entity imem at 1( 0) + 0 on 693;
-  architecture behavioral of imem at 12( 220) + 0 on 694;
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "mux2.vhd" "be2e340f9133b93cc1cdbfdbbb348f2baefee724" "20261217192712.821":
-  entity mux2 at 1( 0) + 0 on 699;
-  architecture behavioral of mux2 at 15( 302) + 0 on 700;
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "sl2.vhd" "629d9dd8f66c8c3d363748d0894a71a3693b08d9" "20261217192712.908":
-  entity sl2 at 1( 0) + 0 on 707;
-  architecture behavioral of sl2 at 11( 189) + 0 on 708;
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "datapath.vhd" "bef302234e7b622656409e9dee5947d00f679d21" "20261217192712.709":
-  entity datapath at 1( 0) + 0 on 689;
-  architecture structural of datapath at 24( 777) + 0 on 690;
-file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "Main_module.vhd" "a5f934db0c807fbca2e455350ce04e345f511fe3" "20261217192102.162":
-  entity main_module at 1( 0) + 0 on 677;
-  architecture structural of main_module at 14( 329) + 0 on 678;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "tb_lwr.vhd" "706ec351f3a095eb6ff91bf1e31e230c84feb095" "20261217223546.741":
+  entity tb_lwr at 1( 0) + 0 on 61;
+  architecture sim of tb_lwr at 8( 100) + 0 on 62;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "tb_main_module.vhd" "8eff3eb0049b5af768fa5fd5dc9b5d93fa0b3632" "20261217223526.847":
+  entity tb_main_module at 1( 0) + 0 on 53;
+  architecture sim of tb_main_module at 8( 123) + 0 on 54;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "tb_datapath_r_type.vhd" "b9203590b6d7274687d783d00e533a9a0a7ca2dc" "20261217223526.821":
+  entity tb_datapath_r_type at 1( 0) + 0 on 49;
+  architecture sim of tb_datapath_r_type at 7( 104) + 0 on 50;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "tb_alu32.vhd" "37817b9f66d8cf8d540ed77b59ed0a8cfa07b42e" "20261217223526.795":
+  entity tb_alu32 at 1( 0) + 0 on 45;
+  architecture sim of tb_alu32 at 7( 84) + 0 on 46;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "mips.vhd" "1ccf452cfff33e30465b6f4b91cff0b24195473c" "20261217223526.769":
+  entity mips at 1( 0) + 0 on 41;
+  architecture structural of mips at 16( 454) + 0 on 42;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "datapath.vhd" "972379e8673fbd095e9af0efc39ba1325c4f63b5" "20261217223526.745":
+  entity datapath at 1( 0) + 0 on 37;
+  architecture structural of datapath at 25( 814) + 0 on 38;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "dmem.vhd" "adc7c2002a26d3561ce71178bdb6bea734a183c4" "20261217223526.721":
+  entity dmem at 1( 0) + 0 on 33;
+  architecture behavioral of dmem at 15( 332) + 0 on 34;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "aludec.vhd" "93296e85a79b204f4caa87902897bb23f9cdb305" "20261217223526.693":
+  entity aludec at 1( 0) + 0 on 29;
+  architecture behavioral of aludec at 12( 267) + 0 on 30;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "lwr_merge.vhd" "7009cd9254e960d1312dcf2e441bf6717d4308c3" "20261217223546.719":
+  entity lwr_merge at 1( 0) + 0 on 59;
+  architecture behavioral of lwr_merge at 14( 367) + 0 on 60;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "sl2.vhd" "629d9dd8f66c8c3d363748d0894a71a3693b08d9" "20261217223526.643":
+  entity sl2 at 1( 0) + 0 on 21;
+  architecture behavioral of sl2 at 11( 189) + 0 on 22;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "adder.vhd" "9127bb87ae6a4523fb205e44667e3f797849da0a" "20261217223526.617":
+  entity adder at 1( 0) + 0 on 17;
+  architecture behavioral of adder at 12( 208) + 0 on 18;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "regfile.vhd" "994c5bd91427d6e226819c39b9b99a573a408737" "20261217223526.591":
+  entity regfile at 1( 0) + 0 on 13;
+  architecture behavioral of regfile at 15( 383) + 0 on 14;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "alu32.vhd" "9b4eff191bce12a87abe198ef440cedda1cc0a97" "20261217223526.574":
+  entity alu32 at 1( 0) + 0 on 11;
+  architecture synth of alu32 at 13( 356) + 0 on 12;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "pc_reg.vhd" "d85bd004ded59d433fbda2538fbe356a4514c48f" "20261217223526.604":
+  entity pc_reg at 1( 0) + 0 on 15;
+  architecture behavioral of pc_reg at 16( 326) + 0 on 16;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "signext.vhd" "354fa921d28dc2ee2c7fcb89a7e9cdd68fe30836" "20261217223526.630":
+  entity signext at 1( 0) + 0 on 19;
+  architecture behavioral of signext at 11( 197) + 0 on 20;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "mux2.vhd" "be2e340f9133b93cc1cdbfdbbb348f2baefee724" "20261217223526.655":
+  entity mux2 at 1( 0) + 0 on 23;
+  architecture behavioral of mux2 at 15( 302) + 0 on 24;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "maindec.vhd" "14027a055cb199006ce15751b807b5a09859cd42" "20261217223526.681":
+  entity maindec at 1( 0) + 0 on 27;
+  architecture behavioral of maindec at 19( 509) + 0 on 28;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "imem.vhd" "46e85c7d7f911852fcb783c7eb736baae4681ea7" "20261217223526.707":
+  entity imem at 1( 0) + 0 on 31;
+  architecture behavioral of imem at 12( 220) + 0 on 32;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "controller.vhd" "723f6d0944e7be0ca62e5237ced82cabfc7ff077" "20261217223526.733":
+  entity controller at 1( 0) + 0 on 35;
+  architecture structural of controller at 22( 645) + 0 on 36;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "datapath_r_type.vhd" "b55f80498e5fc4eb9219544e7c21a6dc2ce52e7e" "20261217223526.757":
+  entity datapath_r_type at 1( 0) + 0 on 39;
+  architecture structural of datapath_r_type at 16( 447) + 0 on 40;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "Main_module.vhd" "a5f934db0c807fbca2e455350ce04e345f511fe3" "20261217223526.781":
+  entity main_module at 1( 0) + 0 on 43;
+  architecture structural of main_module at 14( 329) + 0 on 44;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "tb_regfile.vhd" "79cb0e6e02964df04ea9a05a904f06a2103cf65b" "20261217223526.809":
+  entity tb_regfile at 1( 0) + 0 on 47;
+  architecture sim of tb_regfile at 7( 88) + 0 on 48;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "tb_controller.vhd" "2ac601023e10dd8185d1c33ce9ff31552d609dae" "20261217223526.833":
+  entity tb_controller at 1( 0) + 0 on 51;
+  architecture sim of tb_controller at 7( 88) + 0 on 52;
+file "C:\Users\GIGABYTE\Documents\GitHub\CO_project\" "tb_bxx.vhd" "46d4e25ffdcfa0bd314218c11401fd93e35b37d4" "20261217223526.861":
+  entity tb_bxx at 1( 0) + 0 on 55;
+  architecture sim of tb_bxx at 8( 100) + 0 on 56;

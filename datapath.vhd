@@ -10,6 +10,7 @@ ENTITY datapath IS
         regdst     : IN  STD_LOGIC;
         regwrite   : IN  STD_LOGIC;
         jump       : IN  STD_LOGIC;
+        lwr_en     : IN  STD_LOGIC;
         alucontrol : IN  STD_LOGIC_VECTOR(3 DOWNTO 0);
         instr      : IN  STD_LOGIC_VECTOR(31 DOWNTO 0);
         readdata   : IN  STD_LOGIC_VECTOR(31 DOWNTO 0);
@@ -86,6 +87,15 @@ ARCHITECTURE Structural OF datapath IS
         );
     END COMPONENT;
 
+    COMPONENT lwr_merge IS
+        PORT (
+            mem_word : IN  STD_LOGIC_VECTOR(31 DOWNTO 0);
+            rt_word  : IN  STD_LOGIC_VECTOR(31 DOWNTO 0);
+            byte_off : IN  STD_LOGIC_VECTOR(1 DOWNTO 0);
+            y        : OUT STD_LOGIC_VECTOR(31 DOWNTO 0)
+        );
+    END COMPONENT;
+
     SIGNAL writereg       : STD_LOGIC_VECTOR(4 DOWNTO 0);
     SIGNAL pc_i           : STD_LOGIC_VECTOR(31 DOWNTO 0);
     SIGNAL pcnext         : STD_LOGIC_VECTOR(31 DOWNTO 0);
@@ -99,6 +109,8 @@ ARCHITECTURE Structural OF datapath IS
     SIGNAL result         : STD_LOGIC_VECTOR(31 DOWNTO 0);
     SIGNAL aluout_i       : STD_LOGIC_VECTOR(31 DOWNTO 0);
     SIGNAL writedata_i    : STD_LOGIC_VECTOR(31 DOWNTO 0);
+    SIGNAL lwr_data       : STD_LOGIC_VECTOR(31 DOWNTO 0);
+    SIGNAL mem_wb_data    : STD_LOGIC_VECTOR(31 DOWNTO 0);
     SIGNAL write_en_gated : STD_LOGIC;
 BEGIN
     pcjump <= pcplus4(31 DOWNTO 28) & instr(25 DOWNTO 0) & "00";
@@ -197,11 +209,28 @@ BEGIN
             dataout => aluout_i
         );
 
+    LWR_UNIT : lwr_merge
+        PORT MAP (
+            mem_word => readdata,
+            rt_word  => writedata_i,
+            byte_off => aluout_i(1 DOWNTO 0),
+            y        => lwr_data
+        );
+
+    LWR_MUX : mux2
+        GENERIC MAP (width => 32)
+        PORT MAP (
+            d0 => readdata,
+            d1 => lwr_data,
+            s  => lwr_en,
+            y  => mem_wb_data
+        );
+
     RES_MUX : mux2
         GENERIC MAP (width => 32)
         PORT MAP (
             d0 => aluout_i,
-            d1 => readdata,
+            d1 => mem_wb_data,
             s  => memtoreg,
             y  => result
         );

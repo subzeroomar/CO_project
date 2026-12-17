@@ -14,6 +14,7 @@ ENTITY controller IS
         regdst     : OUT STD_LOGIC;
         regwrite   : OUT STD_LOGIC;
         jump       : OUT STD_LOGIC;
+        lwr_en     : OUT STD_LOGIC;
         alucontrol : OUT STD_LOGIC_VECTOR(3 DOWNTO 0)
     );
 END controller;
@@ -29,6 +30,7 @@ ARCHITECTURE Structural OF controller IS
             regdst   : OUT STD_LOGIC;
             regwrite : OUT STD_LOGIC;
             jump     : OUT STD_LOGIC;
+            lwr_en   : OUT STD_LOGIC;
             aluop    : OUT STD_LOGIC_VECTOR(1 DOWNTO 0)
         );
     END COMPONENT;
@@ -54,6 +56,7 @@ BEGIN
             regdst   => regdst,
             regwrite => regwrite,
             jump     => jump,
+            lwr_en   => lwr_en,
             aluop    => aluop
         );
 

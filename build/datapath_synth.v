@@ -9,134 +9,134 @@ module alu32_Bsynth
   wire [31:0] bb;
   wire slt_ovf;
   wire slt_bit;
-  wire [31:0] n107;
-  wire n109;
-  wire n111;
-  wire n112;
-  wire [31:0] n113;
-  wire [31:0] n114;
-  wire [31:0] n117;
-  wire n119;
-  wire n121;
-  wire n122;
-  wire [31:0] n123;
-  wire [31:0] n124;
-  wire n125;
-  wire n126;
-  wire n127;
-  wire n128;
-  wire n129;
-  wire n130;
-  wire n131;
-  wire n132;
-  wire n133;
-  wire [31:0] n134;
-  wire n136;
-  wire [31:0] n137;
-  wire [31:0] n138;
-  wire n140;
-  wire [31:0] n141;
-  wire n143;
-  wire n145;
+  wire [31:0] n142;
+  wire n144;
   wire n146;
-  wire [31:0] n147;
+  wire n147;
   wire [31:0] n148;
-  wire n150;
-  wire [31:0] n151;
-  wire [31:0] n153;
-  wire n155;
-  wire [31:0] n156;
+  wire [31:0] n149;
+  wire [31:0] n152;
+  wire n154;
+  wire n156;
+  wire n157;
+  wire [31:0] n158;
+  wire [31:0] n159;
   wire n160;
   wire n161;
-  assign zflag = n161; //(module output)
+  wire n162;
+  wire n163;
+  wire n164;
+  wire n165;
+  wire n166;
+  wire n167;
+  wire n168;
+  wire [31:0] n169;
+  wire n171;
+  wire [31:0] n172;
+  wire [31:0] n173;
+  wire n175;
+  wire [31:0] n176;
+  wire n178;
+  wire n180;
+  wire n181;
+  wire [31:0] n182;
+  wire [31:0] n183;
+  wire n185;
+  wire [31:0] n186;
+  wire [31:0] n188;
+  wire n190;
+  wire [31:0] n191;
+  wire n195;
+  wire n196;
+  assign zflag = n196; //(module output)
   assign ltflag = slt_bit; //(module output)
-  assign dataout = n137; //(module output)
+  assign dataout = n172; //(module output)
   /*# alu32.vhd:14:12 */
-  assign s = n123; // (signal)
+  assign s = n158; // (signal)
   /*# alu32.vhd:14:15 */
-  assign bb = n113; // (signal)
+  assign bb = n148; // (signal)
   /*# alu32.vhd:15:12 */
-  assign slt_ovf = n131; // (signal)
+  assign slt_ovf = n166; // (signal)
   /*# alu32.vhd:15:21 */
-  assign slt_bit = n133; // (signal)
+  assign slt_bit = n168; // (signal)
   /*# alu32.vhd:17:12 */
-  assign n107 = ~data2;
+  assign n142 = ~data2;
   /*# alu32.vhd:17:35 */
-  assign n109 = aluop == 4'b0110;
+  assign n144 = aluop == 4'b0110;
   /*# alu32.vhd:17:53 */
-  assign n111 = aluop == 4'b0111;
+  assign n146 = aluop == 4'b0111;
   /*# alu32.vhd:17:44 */
-  assign n112 = n109 | n111;
+  assign n147 = n144 | n146;
   /*# alu32.vhd:17:23 */
-  assign n113 = n112 ? n107 : data2;
+  assign n148 = n147 ? n142 : data2;
   /*# alu32.vhd:18:16 */
-  assign n114 = data1 + bb;
+  assign n149 = data1 + bb;
   /*# alu32.vhd:18:21 */
-  assign n117 = n114 + 32'b00000000000000000000000000000001;
+  assign n152 = n149 + 32'b00000000000000000000000000000001;
   /*# alu32.vhd:18:39 */
-  assign n119 = aluop == 4'b0110;
+  assign n154 = aluop == 4'b0110;
   /*# alu32.vhd:18:57 */
-  assign n121 = aluop == 4'b0111;
+  assign n156 = aluop == 4'b0111;
   /*# alu32.vhd:18:48 */
-  assign n122 = n119 | n121;
+  assign n157 = n154 | n156;
   /*# alu32.vhd:18:27 */
-  assign n123 = n122 ? n117 : n124;
+  assign n158 = n157 ? n152 : n159;
   /*# alu32.vhd:19:21 */
-  assign n124 = data1 + data2;
+  assign n159 = data1 + data2;
   /*# alu32.vhd:21:22 */
-  assign n125 = data1[31]; // extract
+  assign n160 = data1[31]; // extract
   /*# alu32.vhd:21:36 */
-  assign n126 = data2[31]; // extract
+  assign n161 = data2[31]; // extract
   /*# alu32.vhd:21:27 */
-  assign n127 = n125 ^ n126;
+  assign n162 = n160 ^ n161;
   /*# alu32.vhd:21:48 */
-  assign n128 = s[31]; // extract
+  assign n163 = s[31]; // extract
   /*# alu32.vhd:21:62 */
-  assign n129 = data1[31]; // extract
+  assign n164 = data1[31]; // extract
   /*# alu32.vhd:21:53 */
-  assign n130 = n128 ^ n129;
+  assign n165 = n163 ^ n164;
   /*# alu32.vhd:21:42 */
-  assign n131 = n127 & n130;
+  assign n166 = n162 & n165;
   /*# alu32.vhd:22:17 */
-  assign n132 = s[31]; // extract
+  assign n167 = s[31]; // extract
   /*# alu32.vhd:22:22 */
-  assign n133 = n132 ^ slt_ovf;
+  assign n168 = n167 ^ slt_ovf;
   /*# alu32.vhd:24:22 */
-  assign n134 = data1 & data2;
+  assign n169 = data1 & data2;
   /*# alu32.vhd:24:43 */
-  assign n136 = aluop == 4'b0000;
+  assign n171 = aluop == 4'b0000;
   /*# alu32.vhd:24:32 */
-  assign n137 = n136 ? n134 : n141;
+  assign n172 = n171 ? n169 : n176;
   /*# alu32.vhd:25:22 */
-  assign n138 = data1 | data2;
+  assign n173 = data1 | data2;
   /*# alu32.vhd:25:42 */
-  assign n140 = aluop == 4'b0001;
+  assign n175 = aluop == 4'b0001;
   /*# alu32.vhd:24:52 */
-  assign n141 = n140 ? n138 : n147;
+  assign n176 = n175 ? n173 : n182;
   /*# alu32.vhd:26:29 */
-  assign n143 = aluop == 4'b0010;
+  assign n178 = aluop == 4'b0010;
   /*# alu32.vhd:26:47 */
-  assign n145 = aluop == 4'b0110;
+  assign n180 = aluop == 4'b0110;
   /*# alu32.vhd:26:38 */
-  assign n146 = n143 | n145;
+  assign n181 = n178 | n180;
   /*# alu32.vhd:25:51 */
-  assign n147 = n146 ? s : n151;
+  assign n182 = n181 ? s : n186;
   /*# alu32.vhd:27:22 */
-  assign n148 = ~(data1 | data2);
+  assign n183 = ~(data1 | data2);
   /*# alu32.vhd:27:43 */
-  assign n150 = aluop == 4'b1100;
+  assign n185 = aluop == 4'b1100;
   /*# alu32.vhd:26:56 */
-  assign n151 = n150 ? n148 : n156;
+  assign n186 = n185 ? n183 : n191;
   /*# alu32.vhd:28:51 */
-  assign n153 = {31'b0000000000000000000000000000000, slt_bit};
+  assign n188 = {31'b0000000000000000000000000000000, slt_bit};
   /*# alu32.vhd:28:73 */
-  assign n155 = aluop == 4'b0111;
+  assign n190 = aluop == 4'b0111;
   /*# alu32.vhd:27:52 */
-  assign n156 = n155 ? n153 : 32'b00000000000000000000000000000000;
+  assign n191 = n190 ? n188 : 32'b00000000000000000000000000000000;
   /*# alu32.vhd:31:31 */
-  assign n160 = n137 == 32'b00000000000000000000000000000000;
+  assign n195 = n172 == 32'b00000000000000000000000000000000;
   /*# alu32.vhd:31:18 */
-  assign n161 = n160 ? 1'b1 : 1'b0;
+  assign n196 = n195 ? 1'b1 : 1'b0;
 endmodule
 
 module regfile_Bbehavioral
@@ -148,16 +148,16 @@ module regfile_Bbehavioral
    input  clk,
    output [31:0] data1,
    output [31:0] data2);
-  wire n78;
-  wire n85;
-  wire [31:0] n101; // mem_rd
-  wire [31:0] n102; // mem_rd
-  assign data1 = n102; //(module output)
-  assign data2 = n101; //(module output)
+  wire n113;
+  wire n120;
+  wire [31:0] n136; // mem_rd
+  wire [31:0] n137; // mem_rd
+  assign data1 = n137; //(module output)
+  assign data2 = n136; //(module output)
   /*# regfile.vhd:26:30 */
-  assign n78 = write_sel != 5'b00000;
+  assign n113 = write_sel != 5'b00000;
   /*# regfile.vhd:25:13 */
-  assign n85 = n78 & write_ena;
+  assign n120 = n113 & write_ena;
   /*# regfile.vhd:33:19 */
   reg [31:0] regs[31:0] ; // memory
   initial begin
@@ -194,10 +194,10 @@ module regfile_Bbehavioral
     regs[1] = 32'b00000000000000000000000000000000;
     regs[0] = 32'b00000000000000000000000000000000;
     end
-  assign n101 = regs[read_sel2];
-  assign n102 = regs[read_sel1];
+  assign n136 = regs[read_sel2];
+  assign n137 = regs[read_sel1];
   always @(posedge clk)
-    if (n85)
+    if (n120)
       regs[write_sel] <= write_data;
   /*# regfile.vhd:34:19 */
   /*# regfile.vhd:33:19 */
@@ -209,70 +209,70 @@ module mux2_Bbehavioral_5
    input  [4:0] d1,
    input  s,
    output [4:0] y);
-  wire [4:0] n70;
-  assign y = n70; //(module output)
+  wire [4:0] n105;
+  assign y = n105; //(module output)
   /*# mux2.vhd:17:13 */
-  assign n70 = s ? d1 : d0;
+  assign n105 = s ? d1 : d0;
 endmodule
 
 module signext_Bbehavioral
   (input  [15:0] a,
    output [31:0] y);
-  wire n51;
-  wire n52;
-  wire n53;
-  wire n54;
-  wire n55;
-  wire n56;
-  wire n57;
-  wire n58;
-  wire n59;
-  wire n60;
-  wire n61;
-  wire n62;
-  wire n63;
-  wire n64;
-  wire n65;
-  wire n66;
-  wire [15:0] n67;
-  wire [31:0] n68;
-  assign y = n68; //(module output)
+  wire n86;
+  wire n87;
+  wire n88;
+  wire n89;
+  wire n90;
+  wire n91;
+  wire n92;
+  wire n93;
+  wire n94;
+  wire n95;
+  wire n96;
+  wire n97;
+  wire n98;
+  wire n99;
+  wire n100;
+  wire n101;
+  wire [15:0] n102;
+  wire [31:0] n103;
+  assign y = n103; //(module output)
   /*# signext.vhd:13:28 */
-  assign n51 = a[15]; // extract
+  assign n86 = a[15]; // extract
   /*# signext.vhd:13:28 */
-  assign n52 = a[15]; // extract
+  assign n87 = a[15]; // extract
   /*# signext.vhd:13:28 */
-  assign n53 = a[15]; // extract
+  assign n88 = a[15]; // extract
   /*# signext.vhd:13:28 */
-  assign n54 = a[15]; // extract
+  assign n89 = a[15]; // extract
   /*# signext.vhd:13:28 */
-  assign n55 = a[15]; // extract
+  assign n90 = a[15]; // extract
   /*# signext.vhd:13:28 */
-  assign n56 = a[15]; // extract
+  assign n91 = a[15]; // extract
   /*# signext.vhd:13:28 */
-  assign n57 = a[15]; // extract
+  assign n92 = a[15]; // extract
   /*# signext.vhd:13:28 */
-  assign n58 = a[15]; // extract
+  assign n93 = a[15]; // extract
   /*# signext.vhd:13:28 */
-  assign n59 = a[15]; // extract
+  assign n94 = a[15]; // extract
   /*# signext.vhd:13:28 */
-  assign n60 = a[15]; // extract
+  assign n95 = a[15]; // extract
   /*# signext.vhd:13:28 */
-  assign n61 = a[15]; // extract
+  assign n96 = a[15]; // extract
   /*# signext.vhd:13:28 */
-  assign n62 = a[15]; // extract
+  assign n97 = a[15]; // extract
   /*# signext.vhd:13:28 */
-  assign n63 = a[15]; // extract
+  assign n98 = a[15]; // extract
   /*# signext.vhd:13:28 */
-  assign n64 = a[15]; // extract
+  assign n99 = a[15]; // extract
   /*# signext.vhd:13:28 */
-  assign n65 = a[15]; // extract
+  assign n100 = a[15]; // extract
   /*# signext.vhd:13:28 */
-  assign n66 = a[15]; // extract
+  assign n101 = a[15]; // extract
   /*# signext.vhd:13:10 */
-  assign n67 = {n66, n65, n64, n63, n62, n61, n60, n59, n58, n57, n56, n55, n54, n53, n52, n51};
+  assign n102 = {n101, n100, n99, n98, n97, n96, n95, n94, n93, n92, n91, n90, n89, n88, n87, n86};
   /*# signext.vhd:13:34 */
-  assign n68 = {n67, a};
+  assign n103 = {n102, a};
 endmodule
 
 module mux2_Bbehavioral_32
@@ -280,32 +280,32 @@ module mux2_Bbehavioral_32
    input  [31:0] d1,
    input  s,
    output [31:0] y);
-  wire [31:0] n49;
-  assign y = n49; //(module output)
+  wire [31:0] n84;
+  assign y = n84; //(module output)
   /*# mux2.vhd:17:13 */
-  assign n49 = s ? d1 : d0;
+  assign n84 = s ? d1 : d0;
 endmodule
 
 module sl2_Bbehavioral
   (input  [31:0] a,
    output [31:0] y);
-  wire [29:0] n45;
-  wire [31:0] n47;
-  assign y = n47; //(module output)
+  wire [29:0] n80;
+  wire [31:0] n82;
+  assign y = n82; //(module output)
   /*# sl2.vhd:13:11 */
-  assign n45 = a[29:0]; // extract
+  assign n80 = a[29:0]; // extract
   /*# sl2.vhd:13:25 */
-  assign n47 = {n45, 2'b00};
+  assign n82 = {n80, 2'b00};
 endmodule
 
 module adder_Bbehavioral
   (input  [31:0] a,
    input  [31:0] b,
    output [31:0] y);
-  wire [31:0] n43;
-  assign y = n43; //(module output)
+  wire [31:0] n78;
+  assign y = n78; //(module output)
   /*# adder.vhd:14:39 */
-  assign n43 = a + b;
+  assign n78 = a + b;
 endmodule
 
 module pc_reg_Bbehavioral_32
@@ -313,14 +313,14 @@ module pc_reg_Bbehavioral_32
    input  reset,
    input  [31:0] d,
    output [31:0] q);
-  reg [31:0] n41;
-  assign q = n41; //(module output)
+  reg [31:0] n76;
+  assign q = n76; //(module output)
   /*# pc_reg.vhd:22:9 */
   always @(posedge clk or posedge reset)
     if (reset)
-      n41 <= 32'b00000000000000000000000000000000;
+      n76 <= 32'b00000000000000000000000000000000;
     else
-      n41 <= d;
+      n76 <= d;
 endmodule
 
 module datapath
@@ -332,6 +332,7 @@ module datapath
    input  regdst,
    input  regwrite,
    input  jump,
+   input  lwr_en,
    input  [3:0] alucontrol,
    input  [31:0] instr,
    input  [31:0] readdata,
@@ -354,123 +355,182 @@ module datapath
   wire [31:0] result;
   wire [31:0] aluout_i;
   wire [31:0] writedata_i;
+  wire [31:0] lwr_data;
+  wire [31:0] mem_wb_data;
   wire write_en_gated;
   wire [3:0] n5;
   wire [25:0] n6;
   wire [29:0] n7;
   wire [31:0] n9;
-  localparam [31:0] n11 = 32'b00000000000000000000000000000100;
-  wire n17;
-  wire n18;
-  wire [15:0] n19;
-  wire [4:0] n21;
-  wire [4:0] n22;
-  wire [4:0] n24;
-  wire [4:0] n25;
-  wire \alu_inst.zflag ;
-  wire \alu_inst.ltflag ;
-  assign zero = \alu_inst.zflag ; //(module output)
-  assign ltflag = \alu_inst.ltflag ; //(module output)
+  wire [31:0] pc_reg_inst_n10;
+  localparam [31:0] n13 = 32'b00000000000000000000000000000100;
+  wire [31:0] pc_add4_n14;
+  wire [31:0] imm_sh_n17;
+  wire [31:0] pc_add_br_n20;
+  wire [31:0] pc_br_mux_n23;
+  wire [31:0] pc_jmp_mux_n26;
+  wire n29;
+  wire n30;
+  wire [15:0] n31;
+  wire [31:0] sign_ext_n32;
+  wire [4:0] n35;
+  wire [4:0] n36;
+  wire [4:0] wr_reg_mux_n37;
+  wire [4:0] n40;
+  wire [4:0] n41;
+  wire [31:0] rf_inst_n42;
+  wire [31:0] rf_inst_n43;
+  wire [31:0] alusrc_mux_n48;
+  wire alu_inst_n51;
+  wire alu_inst_n52;
+  wire [31:0] alu_inst_n53;
+  wire [1:0] n60;
+  wire [31:0] lwr_mux_n62;
+  wire [31:0] res_mux_n65;
+  assign zero = alu_inst_n51; //(module output)
+  assign ltflag = alu_inst_n52; //(module output)
   assign pc = pc_i; //(module output)
   assign aluout = aluout_i; //(module output)
   assign writedata = writedata_i; //(module output)
-  /*# datapath.vhd:31:12 */
+  /*# datapath.vhd:99:12 */
+  assign writereg = wr_reg_mux_n37; // (signal)
+  /*# datapath.vhd:100:12 */
+  assign pc_i = pc_reg_inst_n10; // (signal)
+  /*# datapath.vhd:101:12 */
+  assign pcnext = pc_jmp_mux_n26; // (signal)
+  /*# datapath.vhd:102:12 */
+  assign pcnextbr = pc_br_mux_n23; // (signal)
+  /*# datapath.vhd:103:12 */
+  assign pcplus4 = pc_add4_n14; // (signal)
+  /*# datapath.vhd:104:12 */
+  assign pcbranch = pc_add_br_n20; // (signal)
+  /*# datapath.vhd:105:12 */
   assign pcjump = n9; // (signal)
-  /*# datapath.vhd:38:12 */
-  assign write_en_gated = n18; // (signal)
-  /*# datapath.vhd:40:23 */
+  /*# datapath.vhd:106:12 */
+  assign signimm = sign_ext_n32; // (signal)
+  /*# datapath.vhd:107:12 */
+  assign signimmsh = imm_sh_n17; // (signal)
+  /*# datapath.vhd:108:12 */
+  assign srca = rf_inst_n42; // (signal)
+  /*# datapath.vhd:108:18 */
+  assign srcb = alusrc_mux_n48; // (signal)
+  /*# datapath.vhd:109:12 */
+  assign result = res_mux_n65; // (signal)
+  /*# datapath.vhd:110:12 */
+  assign aluout_i = alu_inst_n53; // (signal)
+  /*# datapath.vhd:111:12 */
+  assign writedata_i = rf_inst_n43; // (signal)
+  /*# datapath.vhd:113:12 */
+  assign mem_wb_data = lwr_mux_n62; // (signal)
+  /*# datapath.vhd:114:12 */
+  assign write_en_gated = n30; // (signal)
+  /*# datapath.vhd:116:22 */
   assign n5 = pcplus4[31:28]; // extract
-  /*# datapath.vhd:40:45 */
+  /*# datapath.vhd:116:44 */
   assign n6 = instr[25:0]; // extract
-  /*# datapath.vhd:40:38 */
+  /*# datapath.vhd:116:37 */
   assign n7 = {n5, n6};
-  /*# datapath.vhd:40:59 */
+  /*# datapath.vhd:116:58 */
   assign n9 = {n7, 2'b00};
-  /*# datapath.vhd:42:6 */
+  /*# datapath.vhd:118:5 */
   pc_reg_Bbehavioral_32 pc_reg_inst (
     .clk(clk),
     .reset(reset),
     .d(pcnext),
-    .q(pc_i));
-  /*# datapath.vhd:50:7 */
+    .q(pc_reg_inst_n10));
+  /*# datapath.vhd:126:5 */
   adder_Bbehavioral pc_add4 (
     .a(pc_i),
     .b(32'b00000000000000000000000000000100),
-    .y(pcplus4));
-  /*# datapath.vhd:56:6 */
+    .y(pc_add4_n14));
+  /*# datapath.vhd:133:5 */
   sl2_Bbehavioral imm_sh (
     .a(signimm),
-    .y(signimmsh));
-  /*# datapath.vhd:62:5 */
+    .y(imm_sh_n17));
+  /*# datapath.vhd:139:5 */
   adder_Bbehavioral pc_add_br (
     .a(pcplus4),
     .b(signimmsh),
-    .y(pcbranch));
-  /*# datapath.vhd:69:5 */
+    .y(pc_add_br_n20));
+  /*# datapath.vhd:146:5 */
   mux2_Bbehavioral_32 pc_br_mux (
     .d0(pcplus4),
     .d1(pcbranch),
     .s(pcsrc),
-    .y(pcnextbr));
-  /*# datapath.vhd:78:5 */
+    .y(pc_br_mux_n23));
+  /*# datapath.vhd:155:5 */
   mux2_Bbehavioral_32 pc_jmp_mux (
     .d0(pcnextbr),
     .d1(pcjump),
     .s(jump),
-    .y(pcnext));
-  /*# datapath.vhd:87:45 */
-  assign n17 = ~reset;
-  /*# datapath.vhd:87:40 */
-  assign n18 = regwrite & n17;
-  /*# datapath.vhd:89:5 */
+    .y(pc_jmp_mux_n26));
+  /*# datapath.vhd:164:37 */
+  assign n29 = ~reset;
+  /*# datapath.vhd:164:32 */
+  assign n30 = regwrite & n29;
+  /*# datapath.vhd:168:23 */
+  assign n31 = instr[15:0]; // extract
+  /*# datapath.vhd:166:5 */
   signext_Bbehavioral sign_ext (
-    .a(n19),
-    .y(signimm));
-  /*# datapath.vhd:91:23 */
-  assign n19 = instr[15:0]; // extract
-  /*# datapath.vhd:95:5 */
+    .a(n31),
+    .y(sign_ext_n32));
+  /*# datapath.vhd:175:24 */
+  assign n35 = instr[20:16]; // extract
+  /*# datapath.vhd:176:24 */
+  assign n36 = instr[15:11]; // extract
+  /*# datapath.vhd:172:5 */
   mux2_Bbehavioral_5 wr_reg_mux (
-    .d0(n21),
-    .d1(n22),
+    .d0(n35),
+    .d1(n36),
     .s(regdst),
-    .y(writereg));
-  /*# datapath.vhd:98:24 */
-  assign n21 = instr[20:16]; // extract
-  /*# datapath.vhd:99:24 */
-  assign n22 = instr[15:11]; // extract
-  /*# datapath.vhd:104:5 */
+    .y(wr_reg_mux_n37));
+  /*# datapath.vhd:183:32 */
+  assign n40 = instr[25:21]; // extract
+  /*# datapath.vhd:184:32 */
+  assign n41 = instr[20:16]; // extract
+  /*# datapath.vhd:181:5 */
   regfile_Bbehavioral rf_inst (
-    .read_sel1(n24),
-    .read_sel2(n25),
+    .read_sel1(n40),
+    .read_sel2(n41),
     .write_sel(writereg),
     .write_data(result),
     .write_ena(write_en_gated),
     .clk(clk),
-    .data1(srca),
-    .data2(writedata_i));
-  /*# datapath.vhd:106:32 */
-  assign n24 = instr[25:21]; // extract
-  /*# datapath.vhd:107:32 */
-  assign n25 = instr[20:16]; // extract
-  /*# datapath.vhd:116:5 */
+    .data1(rf_inst_n42),
+    .data2(rf_inst_n43));
+  /*# datapath.vhd:193:5 */
   mux2_Bbehavioral_32 alusrc_mux (
     .d0(writedata_i),
     .d1(signimm),
     .s(alusrc),
-    .y(srcb));
-  /*# datapath.vhd:125:5 */
+    .y(alusrc_mux_n48));
+  /*# datapath.vhd:202:5 */
   alu32_Bsynth alu_inst (
     .data1(srca),
     .data2(srcb),
     .aluop(alucontrol),
-    .zflag(\alu_inst.zflag ),
-    .ltflag(\alu_inst.ltflag ),
-    .dataout(aluout_i));
-  /*# datapath.vhd:135:5 */
+    .zflag(alu_inst_n51),
+    .ltflag(alu_inst_n52),
+    .dataout(alu_inst_n53));
+  /*# datapath.vhd:212:5 */
+  lwr_merge lwr_unit (
+    .mem_word(readdata),
+    .rt_word(writedata_i),
+    .byte_off(n60),
+    .y(lwr_data));
+  /*# datapath.vhd:216:33 */
+  assign n60 = aluout_i[1:0]; // extract
+  /*# datapath.vhd:220:5 */
+  mux2_Bbehavioral_32 lwr_mux (
+    .d0(readdata),
+    .d1(lwr_data),
+    .s(lwr_en),
+    .y(lwr_mux_n62));
+  /*# datapath.vhd:229:5 */
   mux2_Bbehavioral_32 res_mux (
     .d0(aluout_i),
-    .d1(readdata),
+    .d1(mem_wb_data),
     .s(memtoreg),
-    .y(result));
+    .y(res_mux_n65));
 endmodule
 
