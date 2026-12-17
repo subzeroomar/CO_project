@@ -19,10 +19,32 @@ ENTITY controller IS
 END controller;
 
 ARCHITECTURE Structural OF controller IS
+    COMPONENT maindec IS
+        PORT (
+            op       : IN  STD_LOGIC_VECTOR(5 DOWNTO 0);
+            memtoreg : OUT STD_LOGIC;
+            memwrite : OUT STD_LOGIC;
+            branch   : OUT STD_LOGIC_VECTOR(2 DOWNTO 0);
+            alusrc   : OUT STD_LOGIC;
+            regdst   : OUT STD_LOGIC;
+            regwrite : OUT STD_LOGIC;
+            jump     : OUT STD_LOGIC;
+            aluop    : OUT STD_LOGIC_VECTOR(1 DOWNTO 0)
+        );
+    END COMPONENT;
+
+    COMPONENT aludec IS
+        PORT (
+            funct      : IN  STD_LOGIC_VECTOR(5 DOWNTO 0);
+            aluop      : IN  STD_LOGIC_VECTOR(1 DOWNTO 0);
+            alucontrol : OUT STD_LOGIC_VECTOR(3 DOWNTO 0)
+        );
+    END COMPONENT;
+
     SIGNAL aluop  : STD_LOGIC_VECTOR(1 DOWNTO 0);
-    SIGNAL branch : STD_LOGIC_VECTOR (2 DOWNTO 0);
+    SIGNAL branch : STD_LOGIC_VECTOR(2 DOWNTO 0);
 BEGIN
-    MD : ENTITY work.maindec
+    MD : maindec
         PORT MAP (
             op       => op,
             memtoreg => memtoreg,
@@ -35,7 +57,7 @@ BEGIN
             aluop    => aluop
         );
 
-    AD : ENTITY work.aludec
+    AD : aludec
         PORT MAP (
             funct      => funct,
             aluop      => aluop,

@@ -1,0 +1,549 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:s="https://github.com/nturley/netlistsvg" width="756" height="1348">
+  <style>svg {
+    stroke:#000;
+    fill:none;
+  }
+  text {
+    fill:#000;
+    stroke:none;
+    font-size:10px;
+    font-weight: bold;
+    font-family: "Courier New", monospace;
+  }
+  .nodelabel {
+    text-anchor: middle;
+  }
+  .inputPortLabel {
+    text-anchor: end;
+  }
+  .splitjoinBody {
+    fill:#000;
+  }</style>
+  <g s:type="eq" transform="translate(263.66666666666663,486)" s:width="25" s:height="25" id="cell_$build\controller_synth.v:213$eq$22">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$build\controller_synth.v:213$eq$22"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$build\controller_synth.v:213$eq$22"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$build\controller_synth.v:213$eq$22"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(263.66666666666663,551)" s:width="25" s:height="25" id="cell_$build\controller_synth.v:215$eq$23">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$build\controller_synth.v:215$eq$23"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$build\controller_synth.v:215$eq$23"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$build\controller_synth.v:215$eq$23"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="or" transform="translate(396,187.5)" s:width="30" s:height="25" id="cell_$build\controller_synth.v:217$or$24">
+    <s:alias val="$or"/>
+    <s:alias val="$logic_or"/>
+    <s:alias val="$_OR_"/>
+    <path d="M0,25 L0,25 L15,25 A15 12.5 0 0 0 15,0 L0,0" class="cell_$build\controller_synth.v:217$or$24"/>
+    <path d="M0,0 A30 25 0 0 1 0,25" class="cell_$build\controller_synth.v:217$or$24"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="30" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(263.66666666666663,616)" s:width="25" s:height="25" id="cell_$build\controller_synth.v:219$eq$25">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$build\controller_synth.v:219$eq$25"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$build\controller_synth.v:219$eq$25"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$build\controller_synth.v:219$eq$25"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="not" transform="translate(331,218.5)" s:width="30" s:height="20" id="cell_$build\controller_synth.v:221$not$26">
+    <s:alias val="$_NOT_"/>
+    <s:alias val="$not"/>
+    <s:alias val="$logic_not"/>
+    <path d="M0,0 L0,20 L20,10 Z" class="cell_$build\controller_synth.v:221$not$26"/>
+    <circle cx="23" cy="10" r="3" class="cell_$build\controller_synth.v:221$not$26"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+    <g s:x="25" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="not" transform="translate(331,273.5)" s:width="30" s:height="20" id="cell_$build\controller_synth.v:223$not$27">
+    <s:alias val="$_NOT_"/>
+    <s:alias val="$not"/>
+    <s:alias val="$logic_not"/>
+    <path d="M0,0 L0,20 L20,10 Z" class="cell_$build\controller_synth.v:223$not$27"/>
+    <circle cx="23" cy="10" r="3" class="cell_$build\controller_synth.v:223$not$27"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+    <g s:x="25" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="and" transform="translate(396,263.5)" s:width="30" s:height="25" id="cell_$build\controller_synth.v:225$and$28">
+    <s:alias val="$and"/>
+    <s:alias val="$logic_and"/>
+    <s:alias val="$_AND_"/>
+    <path d="M0,0 L0,25 L15,25 A15 12.5 0 0 0 15,0 Z" class="cell_$build\controller_synth.v:225$and$28"/>
+    <g s:x="0" s:y="5" s:pid="A"/>
+    <g s:x="0" s:y="20" s:pid="B"/>
+    <g s:x="30" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(263.66666666666663,681)" s:width="25" s:height="25" id="cell_$build\controller_synth.v:227$eq$29">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$build\controller_synth.v:227$eq$29"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$build\controller_synth.v:227$eq$29"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$build\controller_synth.v:227$eq$29"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="not" transform="translate(396,338.5)" s:width="30" s:height="20" id="cell_$build\controller_synth.v:229$not$30">
+    <s:alias val="$_NOT_"/>
+    <s:alias val="$not"/>
+    <s:alias val="$logic_not"/>
+    <path d="M0,0 L0,20 L20,10 Z" class="cell_$build\controller_synth.v:229$not$30"/>
+    <circle cx="23" cy="10" r="3" class="cell_$build\controller_synth.v:229$not$30"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+    <g s:x="25" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(263.66666666666663,741)" s:width="25" s:height="25" id="cell_$build\controller_synth.v:231$eq$31">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$build\controller_synth.v:231$eq$31"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$build\controller_synth.v:231$eq$31"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$build\controller_synth.v:231$eq$31"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="mux" transform="translate(570.6666666666666,140)" s:width="20" s:height="40" id="cell_$procmux$34">
+    <s:alias val="$pmux"/>
+    <s:alias val="$mux"/>
+    <s:alias val="$_MUX_"/>
+    <path d="M0,0 L20,10 L20,30 L0,40 Z" class="cell_$procmux$34"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+    <g s:x="0" s:y="30" s:pid="B"/>
+    <g s:x="10" s:y="35" s:pid="S"/>
+    <g s:x="20" s:y="20" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(397.6666666666667,393.5)" s:width="25" s:height="25" id="cell_$procmux$35_CMP0">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$procmux$35_CMP0"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$procmux$35_CMP0"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$procmux$35_CMP0"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(397.6666666666667,593.5)" s:width="25" s:height="25" id="cell_$procmux$36_CMP0">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$procmux$36_CMP0"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$procmux$36_CMP0"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$procmux$36_CMP0"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(397.6666666666667,763.5)" s:width="25" s:height="25" id="cell_$procmux$37_CMP0">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$procmux$37_CMP0"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$procmux$37_CMP0"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$procmux$37_CMP0"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(397.6666666666667,828.5)" s:width="25" s:height="25" id="cell_$procmux$38_CMP0">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$procmux$38_CMP0"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$procmux$38_CMP0"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$procmux$38_CMP0"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(397.6666666666667,893.5)" s:width="25" s:height="25" id="cell_$procmux$39_CMP0">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$procmux$39_CMP0"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$procmux$39_CMP0"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$procmux$39_CMP0"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="generic" transform="translate(557,22)" s:width="30" s:height="40" id="cell_ad">
+    <text x="15" y="-4" class="nodelabel cell_ad" s:attribute="ref">aludec_Bbehavioral</text>
+    <rect width="30" height="40" s:generic="body" class="cell_ad"/>
+    <g transform="translate(0,10)" s:x="0" s:y="10" s:pid="in0" id="port_ad~aluop">
+      <text x="-3" y="-4" class="inputPortLabel cell_ad">aluop</text>
+    </g>
+    <g transform="translate(0,30)" s:x="0" s:y="10" s:pid="in0" id="port_ad~funct">
+      <text x="-3" y="-4" class="inputPortLabel cell_ad">funct</text>
+    </g>
+    <g transform="translate(30,10)" s:x="30" s:y="10" s:pid="out0" id="port_ad~alucontrol">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_ad">alucontrol</text>
+    </g>
+  </g>
+  <g s:type="generic" transform="translate(90,1108)" s:width="30" s:height="40" id="cell_md">
+    <text x="15" y="-4" class="nodelabel cell_md" s:attribute="ref">maindec_Bbehavioral</text>
+    <rect width="30" height="160" s:generic="body" class="cell_md"/>
+    <g transform="translate(0,10)" s:x="0" s:y="10" s:pid="in0" id="port_md~op">
+      <text x="-3" y="-4" class="inputPortLabel cell_md">op</text>
+    </g>
+    <g transform="translate(30,10)" s:x="30" s:y="10" s:pid="out0" id="port_md~aluop">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_md">aluop</text>
+    </g>
+    <g transform="translate(30,30)" s:x="30" s:y="10" s:pid="out0" id="port_md~alusrc">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_md">alusrc</text>
+    </g>
+    <g transform="translate(30,50)" s:x="30" s:y="10" s:pid="out0" id="port_md~branch">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_md">branch</text>
+    </g>
+    <g transform="translate(30,70)" s:x="30" s:y="10" s:pid="out0" id="port_md~jump">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_md">jump</text>
+    </g>
+    <g transform="translate(30,90)" s:x="30" s:y="10" s:pid="out0" id="port_md~memtoreg">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_md">memtoreg</text>
+    </g>
+    <g transform="translate(30,110)" s:x="30" s:y="10" s:pid="out0" id="port_md~memwrite">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_md">memwrite</text>
+    </g>
+    <g transform="translate(30,130)" s:x="30" s:y="10" s:pid="out0" id="port_md~regdst">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_md">regdst</text>
+    </g>
+    <g transform="translate(30,150)" s:x="30" s:y="10" s:pid="out0" id="port_md~regwrite">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_md">regwrite</text>
+    </g>
+  </g>
+  <g s:type="inputExt" transform="translate(12,1108.5)" s:width="30" s:height="20" id="cell_op">
+    <text x="15" y="-4" class="nodelabel cell_op" s:attribute="ref">op</text>
+    <s:alias val="$_inputExt_"/>
+    <path d="M0,0 L0,20 L15,20 L30,10 L15,0 Z" class="cell_op"/>
+    <g s:x="28" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="inputExt" transform="translate(461,42.5)" s:width="30" s:height="20" id="cell_funct">
+    <text x="15" y="-4" class="nodelabel cell_funct" s:attribute="ref">funct</text>
+    <s:alias val="$_inputExt_"/>
+    <path d="M0,0 L0,20 L15,20 L30,10 L15,0 Z" class="cell_funct"/>
+    <g s:x="28" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="inputExt" transform="translate(260,273.5)" s:width="30" s:height="20" id="cell_zero">
+    <text x="15" y="-4" class="nodelabel cell_zero" s:attribute="ref">zero</text>
+    <s:alias val="$_inputExt_"/>
+    <path d="M0,0 L0,20 L15,20 L30,10 L15,0 Z" class="cell_zero"/>
+    <g s:x="28" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="inputExt" transform="translate(260,338.5)" s:width="30" s:height="20" id="cell_ltflag">
+    <text x="15" y="-4" class="nodelabel cell_ltflag" s:attribute="ref">ltflag</text>
+    <s:alias val="$_inputExt_"/>
+    <path d="M0,0 L0,20 L15,20 L30,10 L15,0 Z" class="cell_ltflag"/>
+    <g s:x="28" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="outputExt" transform="translate(684,1053.5)" s:width="30" s:height="20" id="cell_memtoreg">
+    <text x="15" y="-4" class="nodelabel cell_memtoreg" s:attribute="ref">memtoreg</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="cell_memtoreg"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+  </g>
+  <g s:type="outputExt" transform="translate(684,1118.5)" s:width="30" s:height="20" id="cell_memwrite">
+    <text x="15" y="-4" class="nodelabel cell_memwrite" s:attribute="ref">memwrite</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="cell_memwrite"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+  </g>
+  <g s:type="outputExt" transform="translate(684,150)" s:width="30" s:height="20" id="cell_pcsrc">
+    <text x="15" y="-4" class="nodelabel cell_pcsrc" s:attribute="ref">pcsrc</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="cell_pcsrc"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+  </g>
+  <g s:type="outputExt" transform="translate(684,923.5)" s:width="30" s:height="20" id="cell_alusrc">
+    <text x="15" y="-4" class="nodelabel cell_alusrc" s:attribute="ref">alusrc</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="cell_alusrc"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+  </g>
+  <g s:type="outputExt" transform="translate(684,1183.5)" s:width="30" s:height="20" id="cell_regdst">
+    <text x="15" y="-4" class="nodelabel cell_regdst" s:attribute="ref">regdst</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="cell_regdst"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+  </g>
+  <g s:type="outputExt" transform="translate(684,1248.5)" s:width="30" s:height="20" id="cell_regwrite">
+    <text x="15" y="-4" class="nodelabel cell_regwrite" s:attribute="ref">regwrite</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="cell_regwrite"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+  </g>
+  <g s:type="outputExt" transform="translate(684,988.5)" s:width="30" s:height="20" id="cell_jump">
+    <text x="15" y="-4" class="nodelabel cell_jump" s:attribute="ref">jump</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="cell_jump"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+  </g>
+  <g s:type="outputExt" transform="translate(684,22.5)" s:width="30" s:height="20" id="cell_alucontrol">
+    <text x="15" y="-4" class="nodelabel cell_alucontrol" s:attribute="ref">alucontrol</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="cell_alucontrol"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+  </g>
+  <g s:type="constant" transform="translate(90,496)" s:width="30" s:height="20" id="cell_001">
+    <text x="15" y="-4" class="nodelabel cell_001" s:attribute="ref">001</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_001"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(90,561)" s:width="30" s:height="20" id="cell_010">
+    <text x="15" y="-4" class="nodelabel cell_010" s:attribute="ref">010</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_010"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(90,626)" s:width="30" s:height="20" id="cell_011">
+    <text x="15" y="-4" class="nodelabel cell_011" s:attribute="ref">011</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_011"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(90,691)" s:width="30" s:height="20" id="cell_100">
+    <text x="15" y="-4" class="nodelabel cell_100" s:attribute="ref">100</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_100"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(90,1316)" s:width="30" s:height="20" id="cell_101">
+    <text x="15" y="-4" class="nodelabel cell_101" s:attribute="ref">101</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_101"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(461,107.5)" s:width="30" s:height="20" id="cell_0">
+    <text x="15" y="-4" class="nodelabel cell_0" s:attribute="ref">0</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_0"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(331,403.5)" s:width="30" s:height="20" id="cell_00001">
+    <text x="15" y="-4" class="nodelabel cell_00001" s:attribute="ref">0x1</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_00001"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(331,468.5)" s:width="30" s:height="20" id="cell_00010">
+    <text x="15" y="-4" class="nodelabel cell_00010" s:attribute="ref">0x2</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_00010"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(331,773.5)" s:width="30" s:height="20" id="cell_00100">
+    <text x="15" y="-4" class="nodelabel cell_00100" s:attribute="ref">0x4</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_00100"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(331,838.5)" s:width="30" s:height="20" id="cell_01000">
+    <text x="15" y="-4" class="nodelabel cell_01000" s:attribute="ref">0x8</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_01000"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(331,903.5)" s:width="30" s:height="20" id="cell_10000">
+    <text x="15" y="-4" class="nodelabel cell_10000" s:attribute="ref">0x10</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_10000"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="join" transform="translate(467.5,149.5)" s:width="4" s:height="40" id="cell_$join$,14,15,32,36,38,">
+    <rect width="5" height="100" class="splitjoinBody" s:generic="body"/>
+    <s:alias val="$_join_"/>
+    <g s:x="5" s:y="20" s:pid="out"/>
+    <g transform="translate(0,10)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">0</text>
+    </g>
+    <g transform="translate(0,30)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">1</text>
+    </g>
+    <g transform="translate(0,50)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">2</text>
+    </g>
+    <g transform="translate(0,70)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">3</text>
+    </g>
+    <g transform="translate(0,90)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">4</text>
+    </g>
+  </g>
+  <g s:type="join" transform="translate(467.5,725.5)" s:width="4" s:height="40" id="cell_$join$,40,41,42,43,44,">
+    <rect width="5" height="100" class="splitjoinBody" s:generic="body"/>
+    <s:alias val="$_join_"/>
+    <g s:x="5" s:y="20" s:pid="out"/>
+    <g transform="translate(0,10)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">0</text>
+    </g>
+    <g transform="translate(0,30)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">1</text>
+    </g>
+    <g transform="translate(0,50)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">2</text>
+    </g>
+    <g transform="translate(0,70)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">3</text>
+    </g>
+    <g transform="translate(0,90)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">4</text>
+    </g>
+  </g>
+  <g s:type="join" transform="translate(337.5,578)" s:width="4" s:height="40" id="cell_$join$,30,31,33,37,39,">
+    <rect width="5" height="100" class="splitjoinBody" s:generic="body"/>
+    <s:alias val="$_join_"/>
+    <g s:x="5" s:y="20" s:pid="out"/>
+    <g transform="translate(0,10)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">0</text>
+    </g>
+    <g transform="translate(0,30)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">1</text>
+    </g>
+    <g transform="translate(0,50)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">2</text>
+    </g>
+    <g transform="translate(0,70)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">3</text>
+    </g>
+    <g transform="translate(0,90)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">4</text>
+    </g>
+  </g>
+  <line x1="121" x2="190" y1="1158.5" y2="1158.5" class="net_27,28,29"/>
+  <line x1="190" x2="190" y1="1158.5" y2="491" class="net_27,28,29"/>
+  <line x1="190" x2="266.66666666666663" y1="491" y2="491" class="net_27,28,29"/>
+  <line x1="121" x2="190" y1="1158.5" y2="1158.5" class="net_27,28,29"/>
+  <line x1="190" x2="190" y1="1158.5" y2="556" class="net_27,28,29"/>
+  <circle cx="190" cy="556" r="2" style="fill:#000" class="net_27,28,29"/>
+  <line x1="190" x2="266.66666666666663" y1="556" y2="556" class="net_27,28,29"/>
+  <line x1="121" x2="190" y1="1158.5" y2="1158.5" class="net_27,28,29"/>
+  <line x1="190" x2="190" y1="1158.5" y2="621" class="net_27,28,29"/>
+  <circle cx="190" cy="621" r="2" style="fill:#000" class="net_27,28,29"/>
+  <line x1="190" x2="266.66666666666663" y1="621" y2="621" class="net_27,28,29"/>
+  <line x1="121" x2="190" y1="1158.5" y2="1158.5" class="net_27,28,29"/>
+  <line x1="190" x2="190" y1="1158.5" y2="686" class="net_27,28,29"/>
+  <circle cx="190" cy="686" r="2" style="fill:#000" class="net_27,28,29"/>
+  <line x1="190" x2="266.66666666666663" y1="686" y2="686" class="net_27,28,29"/>
+  <line x1="121" x2="190" y1="1158.5" y2="1158.5" class="net_27,28,29"/>
+  <line x1="190" x2="190" y1="1158.5" y2="746" class="net_27,28,29"/>
+  <circle cx="190" cy="746" r="2" style="fill:#000" class="net_27,28,29"/>
+  <line x1="190" x2="266.66666666666663" y1="746" y2="746" class="net_27,28,29"/>
+  <line x1="120" x2="266.66666666666663" y1="506" y2="506" class="net_47,48,49"/>
+  <line x1="120" x2="266.66666666666663" y1="571" y2="571" class="net_50,51,52"/>
+  <line x1="288" x2="316" y1="348.5" y2="348.5" class="net_15"/>
+  <line x1="316" x2="316" y1="348.5" y2="176.5" class="net_15"/>
+  <line x1="316" x2="371" y1="176.5" y2="176.5" class="net_15"/>
+  <line x1="371" x2="371" y1="176.5" y2="192.5" class="net_15"/>
+  <circle cx="316" cy="348.5" r="2" style="fill:#000" class="net_15"/>
+  <circle cx="371" cy="176.5" r="2" style="fill:#000" class="net_15"/>
+  <line x1="371" x2="399" y1="192.5" y2="192.5" class="net_15"/>
+  <line x1="288" x2="316" y1="348.5" y2="348.5" class="net_15"/>
+  <line x1="316" x2="316" y1="348.5" y2="228.5" class="net_15"/>
+  <circle cx="316" cy="228.5" r="2" style="fill:#000" class="net_15"/>
+  <line x1="316" x2="331" y1="228.5" y2="228.5" class="net_15"/>
+  <line x1="288" x2="396" y1="348.5" y2="348.5" class="net_15"/>
+  <line x1="288" x2="316" y1="348.5" y2="348.5" class="net_15"/>
+  <line x1="316" x2="316" y1="348.5" y2="176.5" class="net_15"/>
+  <line x1="316" x2="436" y1="176.5" y2="176.5" class="net_15"/>
+  <line x1="436" x2="436" y1="176.5" y2="180" class="net_15"/>
+  <line x1="436" x2="467.5" y1="180" y2="180" class="net_15"/>
+  <line x1="288" x2="306" y1="283.5" y2="283.5" class="net_14"/>
+  <line x1="306" x2="306" y1="283.5" y2="207.5" class="net_14"/>
+  <circle cx="306" cy="283.5" r="2" style="fill:#000" class="net_14"/>
+  <circle cx="306" cy="207.5" r="2" style="fill:#000" class="net_14"/>
+  <line x1="306" x2="399" y1="207.5" y2="207.5" class="net_14"/>
+  <line x1="288" x2="331" y1="283.5" y2="283.5" class="net_14"/>
+  <line x1="288" x2="306" y1="283.5" y2="283.5" class="net_14"/>
+  <line x1="306" x2="306" y1="283.5" y2="137.5" class="net_14"/>
+  <line x1="306" x2="468" y1="137.5" y2="137.5" class="net_14"/>
+  <line x1="468" x2="468" y1="137.5" y2="159.5" class="net_14"/>
+  <line x1="120" x2="266.66666666666663" y1="636" y2="636" class="net_53,54,55"/>
+  <line x1="356" x2="371" y1="228.5" y2="228.5" class="net_34"/>
+  <line x1="371" x2="371" y1="228.5" y2="268.5" class="net_34"/>
+  <line x1="371" x2="396" y1="268.5" y2="268.5" class="net_34"/>
+  <line x1="356" x2="396" y1="283.5" y2="283.5" class="net_35"/>
+  <line x1="120" x2="266.66666666666663" y1="701" y2="701" class="net_56,57,58"/>
+  <line x1="120" x2="240" y1="1326" y2="1326" class="net_59,60,61"/>
+  <line x1="240" x2="240" y1="1326" y2="761" class="net_59,60,61"/>
+  <line x1="240" x2="266.66666666666663" y1="761" y2="761" class="net_59,60,61"/>
+  <line x1="491" x2="501" y1="117.5" y2="117.5" class="net_62"/>
+  <line x1="501" x2="501" y1="117.5" y2="150" class="net_62"/>
+  <line x1="501" x2="570.6666666666666" y1="150" y2="150" class="net_62"/>
+  <line x1="473.5" x2="570.6666666666666" y1="170" y2="170" class="net_14,15,32,36,38"/>
+  <line x1="473.5" x2="580.6666666666666" y1="746" y2="746" class="net_40,41,42,43,44"/>
+  <line x1="580.6666666666666" x2="580.6666666666666" y1="746" y2="175" class="net_40,41,42,43,44"/>
+  <line x1="343.5" x2="371" y1="598.5" y2="598.5" class="net_30,31,33,37,39"/>
+  <line x1="371" x2="371" y1="598.5" y2="398.5" class="net_30,31,33,37,39"/>
+  <circle cx="371" cy="598.5" r="2" style="fill:#000" class="net_30,31,33,37,39"/>
+  <line x1="371" x2="400.6666666666667" y1="398.5" y2="398.5" class="net_30,31,33,37,39"/>
+  <line x1="343.5" x2="400.6666666666667" y1="598.5" y2="598.5" class="net_30,31,33,37,39"/>
+  <line x1="343.5" x2="371" y1="598.5" y2="598.5" class="net_30,31,33,37,39"/>
+  <line x1="371" x2="371" y1="598.5" y2="768.5" class="net_30,31,33,37,39"/>
+  <circle cx="371" cy="768.5" r="2" style="fill:#000" class="net_30,31,33,37,39"/>
+  <line x1="371" x2="400.6666666666667" y1="768.5" y2="768.5" class="net_30,31,33,37,39"/>
+  <line x1="343.5" x2="371" y1="598.5" y2="598.5" class="net_30,31,33,37,39"/>
+  <line x1="371" x2="371" y1="598.5" y2="833.5" class="net_30,31,33,37,39"/>
+  <circle cx="371" cy="833.5" r="2" style="fill:#000" class="net_30,31,33,37,39"/>
+  <line x1="371" x2="400.6666666666667" y1="833.5" y2="833.5" class="net_30,31,33,37,39"/>
+  <line x1="343.5" x2="371" y1="598.5" y2="598.5" class="net_30,31,33,37,39"/>
+  <line x1="371" x2="371" y1="598.5" y2="898.5" class="net_30,31,33,37,39"/>
+  <line x1="371" x2="400.6666666666667" y1="898.5" y2="898.5" class="net_30,31,33,37,39"/>
+  <line x1="361" x2="400.6666666666667" y1="413.5" y2="413.5" class="net_63,64,65,66,67"/>
+  <line x1="361" x2="381" y1="478.5" y2="478.5" class="net_68,69,70,71,72"/>
+  <line x1="381" x2="381" y1="478.5" y2="613.5" class="net_68,69,70,71,72"/>
+  <line x1="381" x2="400.6666666666667" y1="613.5" y2="613.5" class="net_68,69,70,71,72"/>
+  <line x1="361" x2="400.6666666666667" y1="783.5" y2="783.5" class="net_73,74,75,76,77"/>
+  <line x1="361" x2="400.6666666666667" y1="848.5" y2="848.5" class="net_78,79,80,81,82"/>
+  <line x1="361" x2="400.6666666666667" y1="913.5" y2="913.5" class="net_83,84,85,86,87"/>
+  <line x1="121" x2="180" y1="1118.5" y2="1118.5" class="net_45,46"/>
+  <line x1="180" x2="180" y1="1118.5" y2="21.5" class="net_45,46"/>
+  <line x1="180" x2="501" y1="21.5" y2="21.5" class="net_45,46"/>
+  <line x1="501" x2="501" y1="21.5" y2="32.5" class="net_45,46"/>
+  <line x1="501" x2="557" y1="32.5" y2="32.5" class="net_45,46"/>
+  <line x1="489" x2="557" y1="52.5" y2="52.5" class="net_8,9,10,11,12,13"/>
+  <line x1="40" x2="90" y1="1118.5" y2="1118.5" class="net_2,3,4,5,6,7"/>
+  <line x1="121" x2="220" y1="1198.5" y2="1198.5" class="net_16"/>
+  <line x1="220" x2="220" y1="1198.5" y2="1063.5" class="net_16"/>
+  <line x1="220" x2="684" y1="1063.5" y2="1063.5" class="net_16"/>
+  <line x1="121" x2="230" y1="1218.5" y2="1218.5" class="net_17"/>
+  <line x1="230" x2="230" y1="1218.5" y2="1128.5" class="net_17"/>
+  <line x1="230" x2="684" y1="1128.5" y2="1128.5" class="net_17"/>
+  <line x1="590.6666666666666" x2="684" y1="160" y2="160" class="net_18"/>
+  <line x1="121" x2="200" y1="1138.5" y2="1138.5" class="net_19"/>
+  <line x1="200" x2="200" y1="1138.5" y2="933.5" class="net_19"/>
+  <line x1="200" x2="684" y1="933.5" y2="933.5" class="net_19"/>
+  <line x1="121" x2="250" y1="1238.5" y2="1238.5" class="net_20"/>
+  <line x1="250" x2="250" y1="1238.5" y2="1193.5" class="net_20"/>
+  <line x1="250" x2="684" y1="1193.5" y2="1193.5" class="net_20"/>
+  <line x1="121" x2="684" y1="1258.5" y2="1258.5" class="net_21"/>
+  <line x1="121" x2="210" y1="1178.5" y2="1178.5" class="net_22"/>
+  <line x1="210" x2="210" y1="1178.5" y2="998.5" class="net_22"/>
+  <line x1="210" x2="684" y1="998.5" y2="998.5" class="net_22"/>
+  <line x1="588" x2="684" y1="32.5" y2="32.5" class="net_23,24,25,26"/>
+  <line x1="426" x2="467.5" y1="200" y2="200" class="net_32"/>
+  <line x1="426" x2="436" y1="276" y2="276" class="net_36"/>
+  <line x1="436" x2="436" y1="276" y2="220" class="net_36"/>
+  <line x1="436" x2="467.5" y1="220" y2="220" class="net_36"/>
+  <line x1="421" x2="468" y1="348.5" y2="348.5" class="net_38"/>
+  <line x1="468" x2="468" y1="348.5" y2="240.5" class="net_38"/>
+  <line x1="422.6666666666667" x2="468" y1="406" y2="406" class="net_40"/>
+  <line x1="468" x2="468" y1="406" y2="735.5" class="net_40"/>
+  <line x1="422.6666666666667" x2="436" y1="606" y2="606" class="net_41"/>
+  <line x1="436" x2="436" y1="606" y2="756" class="net_41"/>
+  <line x1="436" x2="467.5" y1="756" y2="756" class="net_41"/>
+  <line x1="422.6666666666667" x2="467.5" y1="776" y2="776" class="net_42"/>
+  <line x1="422.6666666666667" x2="436" y1="841" y2="841" class="net_43"/>
+  <line x1="436" x2="436" y1="841" y2="796" class="net_43"/>
+  <line x1="436" x2="467.5" y1="796" y2="796" class="net_43"/>
+  <line x1="422.6666666666667" x2="468" y1="906" y2="906" class="net_44"/>
+  <line x1="468" x2="468" y1="906" y2="816.5" class="net_44"/>
+  <line x1="288.66666666666663" x2="338" y1="498.5" y2="498.5" class="net_30"/>
+  <line x1="338" x2="338" y1="498.5" y2="588" class="net_30"/>
+  <line x1="288.66666666666663" x2="306" y1="563.5" y2="563.5" class="net_31"/>
+  <line x1="306" x2="306" y1="563.5" y2="608.5" class="net_31"/>
+  <line x1="306" x2="337.5" y1="608.5" y2="608.5" class="net_31"/>
+  <line x1="288.66666666666663" x2="337.5" y1="628.5" y2="628.5" class="net_33"/>
+  <line x1="288.66666666666663" x2="306" y1="693.5" y2="693.5" class="net_37"/>
+  <line x1="306" x2="306" y1="693.5" y2="648.5" class="net_37"/>
+  <line x1="306" x2="337.5" y1="648.5" y2="648.5" class="net_37"/>
+  <line x1="288.66666666666663" x2="338" y1="753.5" y2="753.5" class="net_39"/>
+  <line x1="338" x2="338" y1="753.5" y2="669" class="net_39"/>
+</svg>

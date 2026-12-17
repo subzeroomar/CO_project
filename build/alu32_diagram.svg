@@ -1,0 +1,793 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="3964" height="2763" viewBox="0 0 3964 2763">
+<rect width="100%" height="100%" style="fill:#FFFFFF;stroke:none;"/>
+<text x="24" y="40" xml:space="preserve" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:bold;fill:#0C2340;stroke:none;white-space:pre;">alu32 — circuit diagram</text>
+<rect x="12.0" y="80" width="3940.0000000000005" height="2657.5" rx="10" style="fill:none;stroke:#C9D3E0;"/>
+<text x="24.0" y="110" xml:space="preserve" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;font-weight:bold;fill:#0C2340;stroke:none;white-space:pre;">AS WRITTEN — exactly your gates and modules</text>
+<svg x="24.0" y="124" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:s="https://github.com/nturley/netlistsvg" width="1275" height="963.5">
+  <style>svg {
+    stroke:#000;
+    fill:none;
+  }
+  text {
+    fill:#000;
+    stroke:none;
+    font-size:10px;
+    font-weight: bold;
+    font-family: "Courier New", monospace;
+  }
+  .nodelabel {
+    text-anchor: middle;
+  }
+  .inputPortLabel {
+    text-anchor: end;
+  }
+  .splitjoinBody {
+    fill:#000;
+  }</style>
+  <g s:type="reduce_xor" transform="translate(653,90.5)" s:width="33" s:height="25" id="cell_$build\alu32_synth.v:103$xor$16">
+    <s:alias val="$xor"/>
+    <s:alias val="$reduce_xor"/>
+    <s:alias val="$_XOR_"/>
+    <path d="M3,0 A30 25 0 0 1 3,25 A30 25 0 0 0 33,12.5 A30 25 0 0 0 3,0" class="cell_$build\alu32_synth.v:103$xor$16"/>
+    <path d="M0,0 A30 25 0 0 1 0,25" class="cell_$build\alu32_synth.v:103$xor$16"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="33" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="and" transform="translate(981,806.5)" s:width="30" s:height="25" id="cell_$build\alu32_synth.v:105$and$17">
+    <s:alias val="$and"/>
+    <s:alias val="$logic_and"/>
+    <s:alias val="$_AND_"/>
+    <path d="M0,0 L0,25 L15,25 A15 12.5 0 0 0 15,0 Z" class="cell_$build\alu32_synth.v:105$and$17"/>
+    <g s:x="0" s:y="5" s:pid="A"/>
+    <g s:x="0" s:y="20" s:pid="B"/>
+    <g s:x="30" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="not" transform="translate(981,866.5)" s:width="30" s:height="20" id="cell_$build\alu32_synth.v:107$eq$18">
+    <s:alias val="$_NOT_"/>
+    <s:alias val="$not"/>
+    <s:alias val="$logic_not"/>
+    <path d="M0,0 L0,20 L20,10 Z" class="cell_$build\alu32_synth.v:107$eq$18"/>
+    <circle cx="23" cy="10" r="3" class="cell_$build\alu32_synth.v:107$eq$18"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+    <g s:x="25" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="mux" transform="translate(1046,789)" s:width="20" s:height="40" id="cell_$build\alu32_synth.v:109$ternary$19">
+    <s:alias val="$pmux"/>
+    <s:alias val="$mux"/>
+    <s:alias val="$_MUX_"/>
+    <path d="M0,0 L20,10 L20,30 L0,40 Z" class="cell_$build\alu32_synth.v:109$ternary$19"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+    <g s:x="0" s:y="30" s:pid="B"/>
+    <g s:x="10" s:y="35" s:pid="S"/>
+    <g s:x="20" s:y="20" s:pid="Y"/>
+  </g>
+  <g s:type="or" transform="translate(916,711.5)" s:width="30" s:height="25" id="cell_$build\alu32_synth.v:111$or$20">
+    <s:alias val="$or"/>
+    <s:alias val="$logic_or"/>
+    <s:alias val="$_OR_"/>
+    <path d="M0,25 L0,25 L15,25 A15 12.5 0 0 0 15,0 L0,0" class="cell_$build\alu32_synth.v:111$or$20"/>
+    <path d="M0,0 A30 25 0 0 1 0,25" class="cell_$build\alu32_synth.v:111$or$20"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="30" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(917.6666666666666,771.5)" s:width="25" s:height="25" id="cell_$build\alu32_synth.v:113$eq$21">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$build\alu32_synth.v:113$eq$21"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$build\alu32_synth.v:113$eq$21"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$build\alu32_synth.v:113$eq$21"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="mux" transform="translate(984.3333333333334,694)" s:width="20" s:height="40" id="cell_$build\alu32_synth.v:115$ternary$22">
+    <s:alias val="$pmux"/>
+    <s:alias val="$mux"/>
+    <s:alias val="$_MUX_"/>
+    <path d="M0,0 L20,10 L20,30 L0,40 Z" class="cell_$build\alu32_synth.v:115$ternary$22"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+    <g s:x="0" s:y="30" s:pid="B"/>
+    <g s:x="10" s:y="35" s:pid="S"/>
+    <g s:x="20" s:y="20" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(787.6666666666666,621.5)" s:width="25" s:height="25" id="cell_$build\alu32_synth.v:117$eq$23">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$build\alu32_synth.v:117$eq$23"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$build\alu32_synth.v:117$eq$23"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$build\alu32_synth.v:117$eq$23"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(787.6666666666666,681.5)" s:width="25" s:height="25" id="cell_$build\alu32_synth.v:119$eq$24">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$build\alu32_synth.v:119$eq$24"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$build\alu32_synth.v:119$eq$24"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$build\alu32_synth.v:119$eq$24"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="or" transform="translate(851,674)" s:width="30" s:height="25" id="cell_$build\alu32_synth.v:121$or$25">
+    <s:alias val="$or"/>
+    <s:alias val="$logic_or"/>
+    <s:alias val="$_OR_"/>
+    <path d="M0,25 L0,25 L15,25 A15 12.5 0 0 0 15,0 L0,0" class="cell_$build\alu32_synth.v:121$or$25"/>
+    <path d="M0,0 A30 25 0 0 1 0,25" class="cell_$build\alu32_synth.v:121$or$25"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="30" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="mux" transform="translate(919.3333333333334,509.5)" s:width="20" s:height="40" id="cell_$build\alu32_synth.v:123$ternary$26">
+    <s:alias val="$pmux"/>
+    <s:alias val="$mux"/>
+    <s:alias val="$_MUX_"/>
+    <path d="M0,0 L20,10 L20,30 L0,40 Z" class="cell_$build\alu32_synth.v:123$ternary$26"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+    <g s:x="0" s:y="30" s:pid="B"/>
+    <g s:x="10" s:y="35" s:pid="S"/>
+    <g s:x="20" s:y="20" s:pid="Y"/>
+  </g>
+  <g s:type="not" transform="translate(786,507)" s:width="30" s:height="20" id="cell_$build\alu32_synth.v:125$not$28">
+    <s:alias val="$_NOT_"/>
+    <s:alias val="$not"/>
+    <s:alias val="$logic_not"/>
+    <path d="M0,0 L0,20 L20,10 Z" class="cell_$build\alu32_synth.v:125$not$28"/>
+    <circle cx="23" cy="10" r="3" class="cell_$build\alu32_synth.v:125$not$28"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+    <g s:x="25" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="or" transform="translate(721,504.5)" s:width="30" s:height="25" id="cell_$build\alu32_synth.v:125$or$27">
+    <s:alias val="$or"/>
+    <s:alias val="$logic_or"/>
+    <s:alias val="$_OR_"/>
+    <path d="M0,25 L0,25 L15,25 A15 12.5 0 0 0 15,0 L0,0" class="cell_$build\alu32_synth.v:125$or$27"/>
+    <path d="M0,0 A30 25 0 0 1 0,25" class="cell_$build\alu32_synth.v:125$or$27"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="30" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(787.6666666666666,561.5)" s:width="25" s:height="25" id="cell_$build\alu32_synth.v:127$eq$29">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$build\alu32_synth.v:127$eq$29"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$build\alu32_synth.v:127$eq$29"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$build\alu32_synth.v:127$eq$29"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="mux" transform="translate(854.3333333333334,487)" s:width="20" s:height="40" id="cell_$build\alu32_synth.v:129$ternary$30">
+    <s:alias val="$pmux"/>
+    <s:alias val="$mux"/>
+    <s:alias val="$_MUX_"/>
+    <path d="M0,0 L20,10 L20,30 L0,40 Z" class="cell_$build\alu32_synth.v:129$ternary$30"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+    <g s:x="0" s:y="30" s:pid="B"/>
+    <g s:x="10" s:y="35" s:pid="S"/>
+    <g s:x="20" s:y="20" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(725,353.5)" s:width="25" s:height="25" id="cell_$build\alu32_synth.v:133$eq$31">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$build\alu32_synth.v:133$eq$31"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$build\alu32_synth.v:133$eq$31"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$build\alu32_synth.v:133$eq$31"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="mux" transform="translate(789.3333333333334,171.5)" s:width="20" s:height="40" id="cell_$build\alu32_synth.v:135$ternary$32">
+    <s:alias val="$pmux"/>
+    <s:alias val="$mux"/>
+    <s:alias val="$_MUX_"/>
+    <path d="M0,0 L20,10 L20,30 L0,40 Z" class="cell_$build\alu32_synth.v:135$ternary$32"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+    <g s:x="0" s:y="30" s:pid="B"/>
+    <g s:x="10" s:y="35" s:pid="S"/>
+    <g s:x="20" s:y="20" s:pid="Y"/>
+  </g>
+  <g s:type="not" transform="translate(1101,779)" s:width="30" s:height="20" id="cell_$build\alu32_synth.v:137$eq$33">
+    <s:alias val="$_NOT_"/>
+    <s:alias val="$not"/>
+    <s:alias val="$logic_not"/>
+    <path d="M0,0 L0,20 L20,10 Z" class="cell_$build\alu32_synth.v:137$eq$33"/>
+    <circle cx="23" cy="10" r="3" class="cell_$build\alu32_synth.v:137$eq$33"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+    <g s:x="25" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="mux" transform="translate(1166,704)" s:width="20" s:height="40" id="cell_$build\alu32_synth.v:139$ternary$34">
+    <s:alias val="$pmux"/>
+    <s:alias val="$mux"/>
+    <s:alias val="$_MUX_"/>
+    <path d="M0,0 L20,10 L20,30 L0,40 Z" class="cell_$build\alu32_synth.v:139$ternary$34"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+    <g s:x="0" s:y="30" s:pid="B"/>
+    <g s:x="10" s:y="35" s:pid="S"/>
+    <g s:x="20" s:y="20" s:pid="Y"/>
+  </g>
+  <g s:type="not" transform="translate(152,293.5)" s:width="30" s:height="20" id="cell_$build\alu32_synth.v:63$not$1">
+    <s:alias val="$_NOT_"/>
+    <s:alias val="$not"/>
+    <s:alias val="$logic_not"/>
+    <path d="M0,0 L0,20 L20,10 Z" class="cell_$build\alu32_synth.v:63$not$1"/>
+    <circle cx="23" cy="10" r="3" class="cell_$build\alu32_synth.v:63$not$1"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+    <g s:x="25" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(83.66666666666667,384.5)" s:width="25" s:height="25" id="cell_$build\alu32_synth.v:65$eq$2">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$build\alu32_synth.v:65$eq$2"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$build\alu32_synth.v:65$eq$2"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$build\alu32_synth.v:65$eq$2"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(83.66666666666667,444.5)" s:width="25" s:height="25" id="cell_$build\alu32_synth.v:67$eq$3">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$build\alu32_synth.v:67$eq$3"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$build\alu32_synth.v:67$eq$3"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$build\alu32_synth.v:67$eq$3"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="or" transform="translate(152,437)" s:width="30" s:height="25" id="cell_$build\alu32_synth.v:69$or$4">
+    <s:alias val="$or"/>
+    <s:alias val="$logic_or"/>
+    <s:alias val="$_OR_"/>
+    <path d="M0,25 L0,25 L15,25 A15 12.5 0 0 0 15,0 L0,0" class="cell_$build\alu32_synth.v:69$or$4"/>
+    <path d="M0,0 A30 25 0 0 1 0,25" class="cell_$build\alu32_synth.v:69$or$4"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="30" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="mux" transform="translate(220.33333333333334,273.5)" s:width="20" s:height="40" id="cell_$build\alu32_synth.v:71$ternary$5">
+    <s:alias val="$pmux"/>
+    <s:alias val="$mux"/>
+    <s:alias val="$_MUX_"/>
+    <path d="M0,0 L20,10 L20,30 L0,40 Z" class="cell_$build\alu32_synth.v:71$ternary$5"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+    <g s:x="0" s:y="30" s:pid="B"/>
+    <g s:x="10" s:y="35" s:pid="S"/>
+    <g s:x="20" s:y="20" s:pid="Y"/>
+  </g>
+  <g s:type="add" transform="translate(283.6666666666667,273.5)" s:width="25" s:height="25" id="cell_$build\alu32_synth.v:73$add$6">
+    <s:alias val="$add"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$build\alu32_synth.v:73$add$6"/>
+    <line x1="7.5" x2="17.5" y1="12.5" y2="12.5" class="cell_$build\alu32_synth.v:73$add$6"/>
+    <line x1="12.5" x2="12.5" y1="7.5" y2="17.5" class="cell_$build\alu32_synth.v:73$add$6"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="add" transform="translate(348.6666666666667,333.5)" s:width="25" s:height="25" id="cell_$build\alu32_synth.v:75$add$7">
+    <s:alias val="$add"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$build\alu32_synth.v:75$add$7"/>
+    <line x1="7.5" x2="17.5" y1="12.5" y2="12.5" class="cell_$build\alu32_synth.v:75$add$7"/>
+    <line x1="12.5" x2="12.5" y1="7.5" y2="17.5" class="cell_$build\alu32_synth.v:75$add$7"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(283.6666666666667,595.5)" s:width="25" s:height="25" id="cell_$build\alu32_synth.v:77$eq$8">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$build\alu32_synth.v:77$eq$8"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$build\alu32_synth.v:77$eq$8"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$build\alu32_synth.v:77$eq$8"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(283.6666666666667,655.5)" s:width="25" s:height="25" id="cell_$build\alu32_synth.v:79$eq$9">
+    <s:alias val="$eq"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$build\alu32_synth.v:79$eq$9"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="cell_$build\alu32_synth.v:79$eq$9"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="cell_$build\alu32_synth.v:79$eq$9"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="or" transform="translate(347,648)" s:width="30" s:height="25" id="cell_$build\alu32_synth.v:81$or$10">
+    <s:alias val="$or"/>
+    <s:alias val="$logic_or"/>
+    <s:alias val="$_OR_"/>
+    <path d="M0,25 L0,25 L15,25 A15 12.5 0 0 0 15,0 L0,0" class="cell_$build\alu32_synth.v:81$or$10"/>
+    <path d="M0,0 A30 25 0 0 1 0,25" class="cell_$build\alu32_synth.v:81$or$10"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="30" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="mux" transform="translate(412,316)" s:width="20" s:height="40" id="cell_$build\alu32_synth.v:83$ternary$11">
+    <s:alias val="$pmux"/>
+    <s:alias val="$mux"/>
+    <s:alias val="$_MUX_"/>
+    <path d="M0,0 L20,10 L20,30 L0,40 Z" class="cell_$build\alu32_synth.v:83$ternary$11"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+    <g s:x="0" s:y="30" s:pid="B"/>
+    <g s:x="10" s:y="35" s:pid="S"/>
+    <g s:x="20" s:y="20" s:pid="Y"/>
+  </g>
+  <g s:type="add" transform="translate(348.6666666666667,242.5)" s:width="25" s:height="25" id="cell_$build\alu32_synth.v:85$add$12">
+    <s:alias val="$add"/>
+    <circle r="12.5" cx="12.5" cy="12.5" class="cell_$build\alu32_synth.v:85$add$12"/>
+    <line x1="7.5" x2="17.5" y1="12.5" y2="12.5" class="cell_$build\alu32_synth.v:85$add$12"/>
+    <line x1="12.5" x2="12.5" y1="7.5" y2="17.5" class="cell_$build\alu32_synth.v:85$add$12"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="reduce_xor" transform="translate(520,45.5)" s:width="33" s:height="25" id="cell_$build\alu32_synth.v:91$xor$13">
+    <s:alias val="$xor"/>
+    <s:alias val="$reduce_xor"/>
+    <s:alias val="$_XOR_"/>
+    <path d="M3,0 A30 25 0 0 1 3,25 A30 25 0 0 0 33,12.5 A30 25 0 0 0 3,0" class="cell_$build\alu32_synth.v:91$xor$13"/>
+    <path d="M0,0 A30 25 0 0 1 0,25" class="cell_$build\alu32_synth.v:91$xor$13"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="33" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="reduce_xor" transform="translate(520,105.5)" s:width="33" s:height="25" id="cell_$build\alu32_synth.v:97$xor$14">
+    <s:alias val="$xor"/>
+    <s:alias val="$reduce_xor"/>
+    <s:alias val="$_XOR_"/>
+    <path d="M3,0 A30 25 0 0 1 3,25 A30 25 0 0 0 33,12.5 A30 25 0 0 0 3,0" class="cell_$build\alu32_synth.v:97$xor$14"/>
+    <path d="M0,0 A30 25 0 0 1 0,25" class="cell_$build\alu32_synth.v:97$xor$14"/>
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="33" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="and" transform="translate(588,98)" s:width="30" s:height="25" id="cell_$build\alu32_synth.v:99$and$15">
+    <s:alias val="$and"/>
+    <s:alias val="$logic_and"/>
+    <s:alias val="$_AND_"/>
+    <path d="M0,0 L0,25 L15,25 A15 12.5 0 0 0 15,0 Z" class="cell_$build\alu32_synth.v:99$and$15"/>
+    <g s:x="0" s:y="5" s:pid="A"/>
+    <g s:x="0" s:y="20" s:pid="B"/>
+    <g s:x="30" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="inputExt" transform="translate(217,554.5)" s:width="30" s:height="20" id="cell_data1">
+    <text x="15" y="-4" class="nodelabel cell_data1" s:attribute="ref">data1</text>
+    <s:alias val="$_inputExt_"/>
+    <path d="M0,0 L0,20 L15,20 L30,10 L15,0 Z" class="cell_data1"/>
+    <g s:x="28" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="inputExt" transform="translate(82,514.5)" s:width="30" s:height="20" id="cell_data2">
+    <text x="15" y="-4" class="nodelabel cell_data2" s:attribute="ref">data2</text>
+    <s:alias val="$_inputExt_"/>
+    <path d="M0,0 L0,20 L15,20 L30,10 L15,0 Z" class="cell_data2"/>
+    <g s:x="28" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="inputExt" transform="translate(12,866.5)" s:width="30" s:height="20" id="cell_aluop">
+    <text x="15" y="-4" class="nodelabel cell_aluop" s:attribute="ref">aluop</text>
+    <s:alias val="$_inputExt_"/>
+    <path d="M0,0 L0,20 L15,20 L30,10 L15,0 Z" class="cell_aluop"/>
+    <g s:x="28" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="outputExt" transform="translate(1221,714)" s:width="30" s:height="20" id="cell_zflag">
+    <text x="15" y="-4" class="nodelabel cell_zflag" s:attribute="ref">zflag</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="cell_zflag"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+  </g>
+  <g s:type="outputExt" transform="translate(1221,93)" s:width="30" s:height="20" id="cell_ltflag">
+    <text x="15" y="-4" class="nodelabel cell_ltflag" s:attribute="ref">ltflag</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="cell_ltflag"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+  </g>
+  <g s:type="outputExt" transform="translate(1221,799)" s:width="30" s:height="20" id="cell_dataout">
+    <text x="15" y="-4" class="nodelabel cell_dataout" s:attribute="ref">dataout</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="cell_dataout"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+  </g>
+  <g s:type="constant" transform="translate(851,781.5)" s:width="30" s:height="20" id="cell_0001">
+    <text x="15" y="-4" class="nodelabel cell_0001" s:attribute="ref">0x1</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_0001"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(721,631.5)" s:width="30" s:height="20" id="cell_0010">
+    <text x="15" y="-4" class="nodelabel cell_0010" s:attribute="ref">0x2</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_0010"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(12,931.5)" s:width="30" s:height="20" id="cell_0110">
+    <text x="15" y="-4" class="nodelabel cell_0110" s:attribute="ref">0x6</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_0110"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(721,571.5)" s:width="30" s:height="20" id="cell_1100">
+    <text x="15" y="-4" class="nodelabel cell_1100" s:attribute="ref">0xc</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_1100"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(12,665.5)" s:width="30" s:height="20" id="cell_0111">
+    <text x="15" y="-4" class="nodelabel cell_0111" s:attribute="ref">0x7</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_0111"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(721,124)" s:width="30" s:height="20" id="cell_00000000000000000000000000000000">
+    <text x="15" y="-4" class="nodelabel cell_00000000000000000000000000000000" s:attribute="ref">0x0</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_00000000000000000000000000000000"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(656,201.5)" s:width="30" s:height="20" id="cell_0000000000000000000000000000000">
+    <text x="15" y="-4" class="nodelabel cell_0000000000000000000000000000000" s:attribute="ref">0x0</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_0000000000000000000000000000000"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(1101,659)" s:width="30" s:height="20" id="cell_0">
+    <text x="15" y="-4" class="nodelabel cell_0" s:attribute="ref">0</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_0"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(1101,724)" s:width="30" s:height="20" id="cell_1">
+    <text x="15" y="-4" class="nodelabel cell_1" s:attribute="ref">1</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_1"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="constant" transform="translate(282,343.5)" s:width="30" s:height="20" id="cell_00000000000000000000000000000001">
+    <text x="15" y="-4" class="nodelabel cell_00000000000000000000000000000001" s:attribute="ref">0x1</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_00000000000000000000000000000001"/>
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+  <g s:type="join" transform="translate(732,181)" s:width="4" s:height="40" id="cell_$join$,71,621,622,623,624,625,626,627,628,629,630,631,632,633,634,635,636,637,638,639,640,641,642,643,644,645,646,647,648,649,650,651,">
+    <rect width="5" height="40" class="splitjoinBody" s:generic="body"/>
+    <s:alias val="$_join_"/>
+    <g s:x="5" s:y="20" s:pid="out"/>
+    <g transform="translate(0,10)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">0</text>
+    </g>
+    <g transform="translate(0,30)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">1:31</text>
+    </g>
+  </g>
+  <g s:type="split" transform="translate(467,12)" s:width="5" s:height="40" id="cell_$split$,271,272,273,274,275,276,277,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,104,">
+    <rect width="5" height="20" class="splitjoinBody" s:generic="body"/>
+    <s:alias val="$_split_"/>
+    <g s:x="0" s:y="20" s:pid="in"/>
+    <g transform="translate(4,10)" s:x="4" s:y="10" s:pid="out0">
+      <text x="5" y="-4">31</text>
+    </g>
+  </g>
+  <g s:type="split" transform="translate(467,115)" s:width="5" s:height="40" id="cell_$split$,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,">
+    <rect width="5" height="20" class="splitjoinBody" s:generic="body"/>
+    <s:alias val="$_split_"/>
+    <g s:x="0" s:y="20" s:pid="in"/>
+    <g transform="translate(4,10)" s:x="4" s:y="10" s:pid="out0">
+      <text x="5" y="-4">31</text>
+    </g>
+  </g>
+  <g s:type="split" transform="translate(467,55)" s:width="5" s:height="40" id="cell_$split$,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,">
+    <rect width="5" height="20" class="splitjoinBody" s:generic="body"/>
+    <s:alias val="$_split_"/>
+    <g s:x="0" s:y="20" s:pid="in"/>
+    <g transform="translate(4,10)" s:x="4" s:y="10" s:pid="out0">
+      <text x="5" y="-4">31</text>
+    </g>
+  </g>
+  <line x1="472" x2="628" y1="22.5" y2="22.5" class="net_104"/>
+  <line x1="628" x2="628" y1="22.5" y2="95.5" class="net_104"/>
+  <line x1="628" x2="656" y1="95.5" y2="95.5" class="net_104"/>
+  <line x1="472" x2="505" y1="22.5" y2="22.5" class="net_104"/>
+  <line x1="505" x2="505" y1="22.5" y2="110.5" class="net_104"/>
+  <circle cx="505" cy="22.5" r="2" style="fill:#000" class="net_104"/>
+  <line x1="505" x2="523" y1="110.5" y2="110.5" class="net_104"/>
+  <line x1="618" x2="656" y1="110.5" y2="110.5" class="net_105"/>
+  <line x1="245" x2="257" y1="564.5" y2="564.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="257" x2="257" y1="564.5" y2="811.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <circle cx="257" cy="564.5" r="2" style="fill:#000" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="257" x2="981" y1="811.5" y2="811.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="245" x2="257" y1="564.5" y2="564.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="257" x2="257" y1="564.5" y2="716.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <circle cx="257" cy="716.5" r="2" style="fill:#000" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="257" x2="919" y1="716.5" y2="716.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="245" x2="257" y1="564.5" y2="564.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="257" x2="257" y1="564.5" y2="513.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="257" x2="696" y1="513.5" y2="513.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="696" x2="696" y1="513.5" y2="509.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <circle cx="257" cy="513.5" r="2" style="fill:#000" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="696" x2="724" y1="509.5" y2="509.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="245" x2="257" y1="564.5" y2="564.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="257" x2="257" y1="564.5" y2="278.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <circle cx="257" cy="278.5" r="2" style="fill:#000" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="257" x2="286.6666666666667" y1="278.5" y2="278.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="245" x2="257" y1="564.5" y2="564.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="257" x2="257" y1="564.5" y2="251.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="257" x2="322" y1="251.5" y2="251.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="322" x2="322" y1="251.5" y2="247.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <circle cx="257" cy="251.5" r="2" style="fill:#000" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="322" x2="351.6666666666667" y1="247.5" y2="247.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="245" x2="257" y1="564.5" y2="564.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="257" x2="257" y1="564.5" y2="220.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="257" x2="467.5" y1="220.5" y2="220.5" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="467.5" x2="467.5" y1="220.5" y2="136" class="net_2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33"/>
+  <line x1="110" x2="132" y1="524.5" y2="524.5" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="132" x2="132" y1="524.5" y2="826.5" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <circle cx="132" cy="524.5" r="2" style="fill:#000" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="132" x2="981" y1="826.5" y2="826.5" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="110" x2="132" y1="524.5" y2="524.5" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="132" x2="132" y1="524.5" y2="731.5" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <circle cx="132" cy="731.5" r="2" style="fill:#000" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="132" x2="919" y1="731.5" y2="731.5" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="110" x2="724" y1="524.5" y2="524.5" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="110" x2="132" y1="524.5" y2="524.5" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="132" x2="132" y1="524.5" y2="303.5" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <circle cx="132" cy="303.5" r="2" style="fill:#000" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="132" x2="152" y1="303.5" y2="303.5" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="110" x2="132" y1="524.5" y2="524.5" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="132" x2="132" y1="524.5" y2="262.5" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="132" x2="192" y1="262.5" y2="262.5" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="192" x2="192" y1="262.5" y2="283.5" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <circle cx="132" cy="262.5" r="2" style="fill:#000" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <circle cx="192" cy="262.5" r="2" style="fill:#000" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="192" x2="220.33333333333334" y1="283.5" y2="283.5" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="110" x2="132" y1="524.5" y2="524.5" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="132" x2="132" y1="524.5" y2="262.5" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="132" x2="351.6666666666667" y1="262.5" y2="262.5" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="110" x2="132" y1="524.5" y2="524.5" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="132" x2="132" y1="524.5" y2="105" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="132" x2="467.5" y1="105" y2="105" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="467.5" x2="467.5" y1="105" y2="76" class="net_34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65"/>
+  <line x1="40" x2="981" y1="876.5" y2="876.5" class="net_66,67,68,69"/>
+  <line x1="40" x2="122" y1="876.5" y2="876.5" class="net_66,67,68,69"/>
+  <line x1="122" x2="122" y1="876.5" y2="760.5" class="net_66,67,68,69"/>
+  <line x1="122" x2="891" y1="760.5" y2="760.5" class="net_66,67,68,69"/>
+  <line x1="891" x2="891" y1="760.5" y2="776.5" class="net_66,67,68,69"/>
+  <circle cx="122" cy="876.5" r="2" style="fill:#000" class="net_66,67,68,69"/>
+  <line x1="891" x2="920.6666666666666" y1="776.5" y2="776.5" class="net_66,67,68,69"/>
+  <line x1="40" x2="72" y1="876.5" y2="876.5" class="net_66,67,68,69"/>
+  <line x1="72" x2="72" y1="876.5" y2="690.5" class="net_66,67,68,69"/>
+  <line x1="72" x2="696" y1="690.5" y2="690.5" class="net_66,67,68,69"/>
+  <line x1="696" x2="696" y1="690.5" y2="610.5" class="net_66,67,68,69"/>
+  <line x1="696" x2="761" y1="610.5" y2="610.5" class="net_66,67,68,69"/>
+  <line x1="761" x2="761" y1="610.5" y2="626.5" class="net_66,67,68,69"/>
+  <circle cx="72" cy="876.5" r="2" style="fill:#000" class="net_66,67,68,69"/>
+  <circle cx="72" cy="690.5" r="2" style="fill:#000" class="net_66,67,68,69"/>
+  <circle cx="696" cy="610.5" r="2" style="fill:#000" class="net_66,67,68,69"/>
+  <line x1="761" x2="790.6666666666666" y1="626.5" y2="626.5" class="net_66,67,68,69"/>
+  <line x1="40" x2="72" y1="876.5" y2="876.5" class="net_66,67,68,69"/>
+  <line x1="72" x2="72" y1="876.5" y2="690.5" class="net_66,67,68,69"/>
+  <line x1="72" x2="761" y1="690.5" y2="690.5" class="net_66,67,68,69"/>
+  <line x1="761" x2="761" y1="690.5" y2="686.5" class="net_66,67,68,69"/>
+  <line x1="761" x2="790.6666666666666" y1="686.5" y2="686.5" class="net_66,67,68,69"/>
+  <line x1="40" x2="72" y1="876.5" y2="876.5" class="net_66,67,68,69"/>
+  <line x1="72" x2="72" y1="876.5" y2="584.5" class="net_66,67,68,69"/>
+  <line x1="72" x2="442" y1="584.5" y2="584.5" class="net_66,67,68,69"/>
+  <line x1="442" x2="442" y1="584.5" y2="690.5" class="net_66,67,68,69"/>
+  <line x1="442" x2="696" y1="690.5" y2="690.5" class="net_66,67,68,69"/>
+  <line x1="696" x2="696" y1="690.5" y2="550.5" class="net_66,67,68,69"/>
+  <line x1="696" x2="761" y1="550.5" y2="550.5" class="net_66,67,68,69"/>
+  <line x1="761" x2="761" y1="550.5" y2="566.5" class="net_66,67,68,69"/>
+  <circle cx="72" cy="584.5" r="2" style="fill:#000" class="net_66,67,68,69"/>
+  <circle cx="442" cy="690.5" r="2" style="fill:#000" class="net_66,67,68,69"/>
+  <circle cx="696" cy="690.5" r="2" style="fill:#000" class="net_66,67,68,69"/>
+  <line x1="761" x2="790.6666666666666" y1="566.5" y2="566.5" class="net_66,67,68,69"/>
+  <line x1="40" x2="72" y1="876.5" y2="876.5" class="net_66,67,68,69"/>
+  <line x1="72" x2="72" y1="876.5" y2="231.5" class="net_66,67,68,69"/>
+  <line x1="72" x2="696" y1="231.5" y2="231.5" class="net_66,67,68,69"/>
+  <line x1="696" x2="696" y1="231.5" y2="358.5" class="net_66,67,68,69"/>
+  <line x1="696" x2="728" y1="358.5" y2="358.5" class="net_66,67,68,69"/>
+  <line x1="40" x2="72" y1="876.5" y2="876.5" class="net_66,67,68,69"/>
+  <line x1="72" x2="72" y1="876.5" y2="389.5" class="net_66,67,68,69"/>
+  <circle cx="72" cy="389.5" r="2" style="fill:#000" class="net_66,67,68,69"/>
+  <line x1="72" x2="86.66666666666667" y1="389.5" y2="389.5" class="net_66,67,68,69"/>
+  <line x1="40" x2="72" y1="876.5" y2="876.5" class="net_66,67,68,69"/>
+  <line x1="72" x2="72" y1="876.5" y2="449.5" class="net_66,67,68,69"/>
+  <circle cx="72" cy="449.5" r="2" style="fill:#000" class="net_66,67,68,69"/>
+  <line x1="72" x2="86.66666666666667" y1="449.5" y2="449.5" class="net_66,67,68,69"/>
+  <line x1="40" x2="72" y1="876.5" y2="876.5" class="net_66,67,68,69"/>
+  <line x1="72" x2="72" y1="876.5" y2="584.5" class="net_66,67,68,69"/>
+  <line x1="72" x2="267" y1="584.5" y2="584.5" class="net_66,67,68,69"/>
+  <line x1="267" x2="267" y1="584.5" y2="600.5" class="net_66,67,68,69"/>
+  <circle cx="267" cy="584.5" r="2" style="fill:#000" class="net_66,67,68,69"/>
+  <line x1="267" x2="286.6666666666667" y1="600.5" y2="600.5" class="net_66,67,68,69"/>
+  <line x1="40" x2="72" y1="876.5" y2="876.5" class="net_66,67,68,69"/>
+  <line x1="72" x2="72" y1="876.5" y2="664.5" class="net_66,67,68,69"/>
+  <line x1="72" x2="267" y1="664.5" y2="664.5" class="net_66,67,68,69"/>
+  <line x1="267" x2="267" y1="664.5" y2="660.5" class="net_66,67,68,69"/>
+  <circle cx="72" cy="664.5" r="2" style="fill:#000" class="net_66,67,68,69"/>
+  <line x1="267" x2="286.6666666666667" y1="660.5" y2="660.5" class="net_66,67,68,69"/>
+  <line x1="1004.3333333333334" x2="1021" y1="714" y2="714" class="net_139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170"/>
+  <line x1="1021" x2="1021" y1="714" y2="799" class="net_139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170"/>
+  <line x1="1021" x2="1046" y1="799" y2="799" class="net_139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170"/>
+  <line x1="1011" x2="1046" y1="819" y2="819" class="net_106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137"/>
+  <line x1="1006" x2="1056" y1="876.5" y2="876.5" class="net_138"/>
+  <line x1="1056" x2="1056" y1="876.5" y2="824" class="net_138"/>
+  <line x1="881" x2="920.6666666666666" y1="791.5" y2="791.5" class="net_569,570,571,572"/>
+  <line x1="939.3333333333334" x2="956" y1="529.5" y2="529.5" class="net_204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235"/>
+  <line x1="956" x2="956" y1="529.5" y2="704" class="net_204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235"/>
+  <line x1="956" x2="984.3333333333334" y1="704" y2="704" class="net_204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235"/>
+  <line x1="946" x2="984.3333333333334" y1="724" y2="724" class="net_171,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202"/>
+  <line x1="942.6666666666666" x2="994.3333333333334" y1="784" y2="784" class="net_203"/>
+  <line x1="994.3333333333334" x2="994.3333333333334" y1="784" y2="729" class="net_203"/>
+  <line x1="751" x2="790.6666666666666" y1="641.5" y2="641.5" class="net_573,574,575,576"/>
+  <line x1="42" x2="62" y1="941.5" y2="941.5" class="net_577,578,579,580"/>
+  <line x1="62" x2="62" y1="941.5" y2="701.5" class="net_577,578,579,580"/>
+  <circle cx="62" cy="701.5" r="2" style="fill:#000" class="net_577,578,579,580"/>
+  <line x1="62" x2="790.6666666666666" y1="701.5" y2="701.5" class="net_577,578,579,580"/>
+  <line x1="42" x2="62" y1="941.5" y2="941.5" class="net_577,578,579,580"/>
+  <line x1="62" x2="62" y1="941.5" y2="404.5" class="net_577,578,579,580"/>
+  <line x1="62" x2="86.66666666666667" y1="404.5" y2="404.5" class="net_577,578,579,580"/>
+  <line x1="42" x2="62" y1="941.5" y2="941.5" class="net_577,578,579,580"/>
+  <line x1="62" x2="62" y1="941.5" y2="615.5" class="net_577,578,579,580"/>
+  <circle cx="62" cy="615.5" r="2" style="fill:#000" class="net_577,578,579,580"/>
+  <line x1="62" x2="286.6666666666667" y1="615.5" y2="615.5" class="net_577,578,579,580"/>
+  <line x1="812.6666666666666" x2="826" y1="634" y2="634" class="net_236"/>
+  <line x1="826" x2="826" y1="634" y2="679" class="net_236"/>
+  <line x1="826" x2="854" y1="679" y2="679" class="net_236"/>
+  <line x1="812.6666666666666" x2="854" y1="694" y2="694" class="net_237"/>
+  <line x1="874.3333333333334" x2="891" y1="507" y2="507" class="net_239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,264,265,266,267,268,269,270"/>
+  <line x1="891" x2="891" y1="507" y2="519.5" class="net_239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,264,265,266,267,268,269,270"/>
+  <line x1="891" x2="919.3333333333334" y1="519.5" y2="519.5" class="net_239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,264,265,266,267,268,269,270"/>
+  <line x1="432" x2="442" y1="336" y2="336" class="net_271,272,273,274,275,276,277,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,104"/>
+  <line x1="442" x2="442" y1="336" y2="539.5" class="net_271,272,273,274,275,276,277,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,104"/>
+  <circle cx="442" cy="336" r="2" style="fill:#000" class="net_271,272,273,274,275,276,277,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,104"/>
+  <line x1="442" x2="919.3333333333334" y1="539.5" y2="539.5" class="net_271,272,273,274,275,276,277,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,104"/>
+  <line x1="432" x2="442" y1="336" y2="336" class="net_271,272,273,274,275,276,277,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,104"/>
+  <line x1="442" x2="442" y1="336" y2="45" class="net_271,272,273,274,275,276,277,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,104"/>
+  <line x1="442" x2="467.5" y1="45" y2="45" class="net_271,272,273,274,275,276,277,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,104"/>
+  <line x1="467.5" x2="467.5" y1="45" y2="33" class="net_271,272,273,274,275,276,277,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,104"/>
+  <line x1="881" x2="929.3333333333334" y1="686.5" y2="686.5" class="net_238"/>
+  <line x1="929.3333333333334" x2="929.3333333333334" y1="686.5" y2="544.5" class="net_238"/>
+  <line x1="751" x2="786" y1="517" y2="517" class="net_302,303,304,305,306,307,308,309,310,311,312,313,314,315,316,317,318,319,320,321,322,323,324,325,326,327,328,329,330,331,332,333"/>
+  <line x1="751" x2="790.6666666666666" y1="581.5" y2="581.5" class="net_581,582,583,584"/>
+  <line x1="809.3333333333334" x2="826" y1="191.5" y2="191.5" class="net_367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398"/>
+  <line x1="826" x2="826" y1="191.5" y2="497" class="net_367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398"/>
+  <line x1="826" x2="854.3333333333334" y1="497" y2="497" class="net_367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398"/>
+  <line x1="811" x2="854.3333333333334" y1="517" y2="517" class="net_334,335,336,337,338,339,340,341,342,343,344,345,346,347,348,349,350,351,352,353,354,355,356,357,358,359,360,361,362,363,364,365"/>
+  <line x1="812.6666666666666" x2="864.3333333333334" y1="574" y2="574" class="net_366"/>
+  <line x1="864.3333333333334" x2="864.3333333333334" y1="574" y2="522" class="net_366"/>
+  <line x1="42" x2="52" y1="675.5" y2="675.5" class="net_585,586,587,588"/>
+  <line x1="52" x2="52" y1="675.5" y2="373.5" class="net_585,586,587,588"/>
+  <circle cx="52" cy="675.5" r="2" style="fill:#000" class="net_585,586,587,588"/>
+  <line x1="52" x2="728" y1="373.5" y2="373.5" class="net_585,586,587,588"/>
+  <line x1="42" x2="52" y1="675.5" y2="675.5" class="net_585,586,587,588"/>
+  <line x1="52" x2="52" y1="675.5" y2="464.5" class="net_585,586,587,588"/>
+  <circle cx="52" cy="464.5" r="2" style="fill:#000" class="net_585,586,587,588"/>
+  <line x1="52" x2="86.66666666666667" y1="464.5" y2="464.5" class="net_585,586,587,588"/>
+  <line x1="42" x2="286.6666666666667" y1="675.5" y2="675.5" class="net_585,586,587,588"/>
+  <line x1="751" x2="761" y1="134" y2="134" class="net_589,590,591,592,593,594,595,596,597,598,599,600,601,602,603,604,605,606,607,608,609,610,611,612,613,614,615,616,617,618,619,620"/>
+  <line x1="761" x2="761" y1="134" y2="181.5" class="net_589,590,591,592,593,594,595,596,597,598,599,600,601,602,603,604,605,606,607,608,609,610,611,612,613,614,615,616,617,618,619,620"/>
+  <line x1="761" x2="789.3333333333334" y1="181.5" y2="181.5" class="net_589,590,591,592,593,594,595,596,597,598,599,600,601,602,603,604,605,606,607,608,609,610,611,612,613,614,615,616,617,618,619,620"/>
+  <line x1="738" x2="789.3333333333334" y1="201.5" y2="201.5" class="net_71,621,622,623,624,625,626,627,628,629,630,631,632,633,634,635,636,637,638,639,640,641,642,643,644,645,646,647,648,649,650,651"/>
+  <line x1="750" x2="799.3333333333334" y1="366" y2="366" class="net_399"/>
+  <line x1="799.3333333333334" x2="799.3333333333334" y1="366" y2="206.5" class="net_399"/>
+  <line x1="1066" x2="1076" y1="809" y2="809" class="net_72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103"/>
+  <line x1="1076" x2="1076" y1="809" y2="789" class="net_72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103"/>
+  <circle cx="1076" cy="809" r="2" style="fill:#000" class="net_72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103"/>
+  <line x1="1076" x2="1101" y1="789" y2="789" class="net_72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103"/>
+  <line x1="1066" x2="1221" y1="809" y2="809" class="net_72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103"/>
+  <line x1="1131" x2="1141" y1="669" y2="669" class="net_652"/>
+  <line x1="1141" x2="1141" y1="669" y2="714" class="net_652"/>
+  <line x1="1141" x2="1166" y1="714" y2="714" class="net_652"/>
+  <line x1="1131" x2="1166" y1="734" y2="734" class="net_653"/>
+  <line x1="1126" x2="1176" y1="789" y2="789" class="net_400"/>
+  <line x1="1176" x2="1176" y1="789" y2="739" class="net_400"/>
+  <line x1="108.66666666666667" x2="142" y1="397" y2="397" class="net_433"/>
+  <line x1="142" x2="142" y1="397" y2="442" class="net_433"/>
+  <line x1="142" x2="155" y1="442" y2="442" class="net_433"/>
+  <line x1="108.66666666666667" x2="155" y1="457" y2="457" class="net_434"/>
+  <line x1="177" x2="220.33333333333334" y1="303.5" y2="303.5" class="net_401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432"/>
+  <line x1="182" x2="230.33333333333334" y1="449.5" y2="449.5" class="net_435"/>
+  <line x1="230.33333333333334" x2="230.33333333333334" y1="449.5" y2="308.5" class="net_435"/>
+  <line x1="240.33333333333334" x2="286.6666666666667" y1="293.5" y2="293.5" class="net_436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460,461,462,463,464,465,466,467"/>
+  <line x1="308.6666666666667" x2="322" y1="286" y2="286" class="net_468,469,470,471,472,473,474,475,476,477,478,479,480,481,482,483,484,485,486,487,488,489,490,491,492,493,494,495,496,497,498,499"/>
+  <line x1="322" x2="322" y1="286" y2="338.5" class="net_468,469,470,471,472,473,474,475,476,477,478,479,480,481,482,483,484,485,486,487,488,489,490,491,492,493,494,495,496,497,498,499"/>
+  <line x1="322" x2="351.6666666666667" y1="338.5" y2="338.5" class="net_468,469,470,471,472,473,474,475,476,477,478,479,480,481,482,483,484,485,486,487,488,489,490,491,492,493,494,495,496,497,498,499"/>
+  <line x1="312" x2="351.6666666666667" y1="353.5" y2="353.5" class="net_662,663,664,665,666,667,668,669,670,671,672,673,674,675,676,677,678,679,680,681,682,683,684,685,686,687,688,689,690,691,692,693"/>
+  <line x1="308.6666666666667" x2="322" y1="608" y2="608" class="net_532"/>
+  <line x1="322" x2="322" y1="608" y2="653" class="net_532"/>
+  <line x1="322" x2="350" y1="653" y2="653" class="net_532"/>
+  <line x1="308.6666666666667" x2="350" y1="668" y2="668" class="net_533"/>
+  <line x1="373.6666666666667" x2="387" y1="255" y2="255" class="net_535,536,537,538,539,540,541,542,543,544,545,546,547,548,549,550,551,552,553,554,555,556,557,558,559,560,561,562,563,564,565,566"/>
+  <line x1="387" x2="387" y1="255" y2="326" class="net_535,536,537,538,539,540,541,542,543,544,545,546,547,548,549,550,551,552,553,554,555,556,557,558,559,560,561,562,563,564,565,566"/>
+  <line x1="387" x2="412" y1="326" y2="326" class="net_535,536,537,538,539,540,541,542,543,544,545,546,547,548,549,550,551,552,553,554,555,556,557,558,559,560,561,562,563,564,565,566"/>
+  <line x1="373.6666666666667" x2="412" y1="346" y2="346" class="net_500,501,502,503,504,505,506,507,508,509,510,511,512,513,514,515,516,517,518,519,520,521,522,523,524,525,526,527,528,529,530,531"/>
+  <line x1="377" x2="422" y1="660.5" y2="660.5" class="net_534"/>
+  <line x1="422" x2="422" y1="660.5" y2="351" class="net_534"/>
+  <line x1="472" x2="495" y1="125.5" y2="125.5" class="net_33"/>
+  <line x1="495" x2="495" y1="125.5" y2="50.5" class="net_33"/>
+  <circle cx="495" cy="125.5" r="2" style="fill:#000" class="net_33"/>
+  <line x1="495" x2="523" y1="50.5" y2="50.5" class="net_33"/>
+  <line x1="472" x2="523" y1="125.5" y2="125.5" class="net_33"/>
+  <line x1="472" x2="523" y1="65.5" y2="65.5" class="net_65"/>
+  <line x1="553" x2="563" y1="58" y2="58" class="net_567"/>
+  <line x1="563" x2="563" y1="58" y2="103" class="net_567"/>
+  <line x1="563" x2="588" y1="103" y2="103" class="net_567"/>
+  <line x1="553" x2="588" y1="118" y2="118" class="net_568"/>
+  <line x1="1186" x2="1221" y1="724" y2="724" class="net_70"/>
+  <line x1="686" x2="1221" y1="103" y2="103" class="net_71"/>
+  <line x1="686" x2="696" y1="103" y2="103" class="net_71"/>
+  <line x1="696" x2="696" y1="103" y2="191.5" class="net_71"/>
+  <circle cx="696" cy="103" r="2" style="fill:#000" class="net_71"/>
+  <line x1="696" x2="732" y1="191.5" y2="191.5" class="net_71"/>
+  <line x1="686" x2="732" y1="211.5" y2="211.5" class="net_621,622,623,624,625,626,627,628,629,630,631,632,633,634,635,636,637,638,639,640,641,642,643,644,645,646,647,648,649,650,651"/>
+</svg>
+
+<text x="24.0" y="1113.5" xml:space="preserve" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:bold;fill:#12386B;stroke:none;white-space:pre;">Equations</text>
+<text x="38.0" y="1135.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">zflag = (too long to write here — see the diagram)</text>
+<text x="38.0" y="1157.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">ltflag = ((aluop[0]'·aluop[1]·aluop[2]·aluop[3]' + aluop[0]·aluop[1]·aluop[2]·aluop[3]')'·(data1 + data2)[31] + (aluop[0]'·aluop[1]·aluop[2]·aluop[3]' + aluop[0]·aluop[1]·aluop[2]·aluop[3]')·(… + 1)[31]) ⊕ ((data1[31] ⊕ data2[31])·(((aluop[0]'·aluop[1]·aluop[2]·aluop[3]' + aluop[0]·aluop[1]·aluop[2]·aluop[3]')'·(data1 + data2)[31] + (aluop[0]'·aluop[1]·aluop[2]·aluop[3]' + aluop[0]·aluop[1]·aluop[2]·aluop[3]')·(… + 1)[31]) ⊕ data1[31]))</text>
+<text x="38.0" y="1179.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">dataout[31] = (aluop[0] + aluop[1] + aluop[2] + aluop[3])·((aluop[0]·aluop[1]'·aluop[2]'·aluop[3]')'·</text>
+<text x="38.0" y="1201.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              ((aluop[0]'·aluop[1]·aluop[2]'·aluop[3]' + aluop[0]'·aluop[1]·aluop[2]·aluop[3]')'·aluop[0]'·aluop[1]'·aluop[2]·aluop[3]·</text>
+<text x="38.0" y="1223.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              (data1[31] + data2[31])' + (aluop[0]'·aluop[1]·aluop[2]'·aluop[3]'</text>
+<text x="38.0" y="1245.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]'·aluop[1]·aluop[2]·aluop[3]')·((aluop[0]'·aluop[1]·aluop[2]·aluop[3]'</text>
+<text x="38.0" y="1267.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]·aluop[1]·aluop[2]·aluop[3]')'·(data1 + data2)[31] + (aluop[0]'·aluop[1]·aluop[2]·aluop[3]'</text>
+<text x="38.0" y="1289.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]·aluop[1]·aluop[2]·aluop[3]')·(… + 1)[31])) + aluop[0]·aluop[1]'·aluop[2]'·aluop[3]'·(data1[31] + data2[31]))</text>
+<text x="38.0" y="1311.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">            + (aluop[0] + aluop[1] + aluop[2] + aluop[3])'·data1[31]·data2[31]</text>
+<text x="38.0" y="1333.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">dataout[30] = (aluop[0] + aluop[1] + aluop[2] + aluop[3])·((aluop[0]·aluop[1]'·aluop[2]'·aluop[3]')'·</text>
+<text x="38.0" y="1355.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              ((aluop[0]'·aluop[1]·aluop[2]'·aluop[3]' + aluop[0]'·aluop[1]·aluop[2]·aluop[3]')'·aluop[0]'·aluop[1]'·aluop[2]·aluop[3]·</text>
+<text x="38.0" y="1377.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              (data1[30] + data2[30])' + (aluop[0]'·aluop[1]·aluop[2]'·aluop[3]'</text>
+<text x="38.0" y="1399.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]'·aluop[1]·aluop[2]·aluop[3]')·((aluop[0]'·aluop[1]·aluop[2]·aluop[3]'</text>
+<text x="38.0" y="1421.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]·aluop[1]·aluop[2]·aluop[3]')'·(data1 + data2)[30] + (aluop[0]'·aluop[1]·aluop[2]·aluop[3]'</text>
+<text x="38.0" y="1443.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]·aluop[1]·aluop[2]·aluop[3]')·(… + 1)[30])) + aluop[0]·aluop[1]'·aluop[2]'·aluop[3]'·(data1[30] + data2[30]))</text>
+<text x="38.0" y="1465.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">            + (aluop[0] + aluop[1] + aluop[2] + aluop[3])'·data1[30]·data2[30]</text>
+<text x="38.0" y="1487.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">dataout[29] = (aluop[0] + aluop[1] + aluop[2] + aluop[3])·((aluop[0]·aluop[1]'·aluop[2]'·aluop[3]')'·</text>
+<text x="38.0" y="1509.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              ((aluop[0]'·aluop[1]·aluop[2]'·aluop[3]' + aluop[0]'·aluop[1]·aluop[2]·aluop[3]')'·aluop[0]'·aluop[1]'·aluop[2]·aluop[3]·</text>
+<text x="38.0" y="1531.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              (data1[29] + data2[29])' + (aluop[0]'·aluop[1]·aluop[2]'·aluop[3]'</text>
+<text x="38.0" y="1553.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]'·aluop[1]·aluop[2]·aluop[3]')·((aluop[0]'·aluop[1]·aluop[2]·aluop[3]'</text>
+<text x="38.0" y="1575.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]·aluop[1]·aluop[2]·aluop[3]')'·(data1 + data2)[29] + (aluop[0]'·aluop[1]·aluop[2]·aluop[3]'</text>
+<text x="38.0" y="1597.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]·aluop[1]·aluop[2]·aluop[3]')·(… + 1)[29])) + aluop[0]·aluop[1]'·aluop[2]'·aluop[3]'·(data1[29] + data2[29]))</text>
+<text x="38.0" y="1619.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">            + (aluop[0] + aluop[1] + aluop[2] + aluop[3])'·data1[29]·data2[29]</text>
+<text x="38.0" y="1641.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">dataout[28] = (aluop[0] + aluop[1] + aluop[2] + aluop[3])·((aluop[0]·aluop[1]'·aluop[2]'·aluop[3]')'·</text>
+<text x="38.0" y="1663.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              ((aluop[0]'·aluop[1]·aluop[2]'·aluop[3]' + aluop[0]'·aluop[1]·aluop[2]·aluop[3]')'·aluop[0]'·aluop[1]'·aluop[2]·aluop[3]·</text>
+<text x="38.0" y="1685.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              (data1[28] + data2[28])' + (aluop[0]'·aluop[1]·aluop[2]'·aluop[3]'</text>
+<text x="38.0" y="1707.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]'·aluop[1]·aluop[2]·aluop[3]')·((aluop[0]'·aluop[1]·aluop[2]·aluop[3]'</text>
+<text x="38.0" y="1729.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]·aluop[1]·aluop[2]·aluop[3]')'·(data1 + data2)[28] + (aluop[0]'·aluop[1]·aluop[2]·aluop[3]'</text>
+<text x="38.0" y="1751.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]·aluop[1]·aluop[2]·aluop[3]')·(… + 1)[28])) + aluop[0]·aluop[1]'·aluop[2]'·aluop[3]'·(data1[28] + data2[28]))</text>
+<text x="38.0" y="1773.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">            + (aluop[0] + aluop[1] + aluop[2] + aluop[3])'·data1[28]·data2[28]</text>
+<text x="38.0" y="1795.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">dataout[27] = (aluop[0] + aluop[1] + aluop[2] + aluop[3])·((aluop[0]·aluop[1]'·aluop[2]'·aluop[3]')'·</text>
+<text x="38.0" y="1817.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              ((aluop[0]'·aluop[1]·aluop[2]'·aluop[3]' + aluop[0]'·aluop[1]·aluop[2]·aluop[3]')'·aluop[0]'·aluop[1]'·aluop[2]·aluop[3]·</text>
+<text x="38.0" y="1839.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              (data1[27] + data2[27])' + (aluop[0]'·aluop[1]·aluop[2]'·aluop[3]'</text>
+<text x="38.0" y="1861.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]'·aluop[1]·aluop[2]·aluop[3]')·((aluop[0]'·aluop[1]·aluop[2]·aluop[3]'</text>
+<text x="38.0" y="1883.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]·aluop[1]·aluop[2]·aluop[3]')'·(data1 + data2)[27] + (aluop[0]'·aluop[1]·aluop[2]·aluop[3]'</text>
+<text x="38.0" y="1905.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]·aluop[1]·aluop[2]·aluop[3]')·(… + 1)[27])) + aluop[0]·aluop[1]'·aluop[2]'·aluop[3]'·(data1[27] + data2[27]))</text>
+<text x="38.0" y="1927.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">            + (aluop[0] + aluop[1] + aluop[2] + aluop[3])'·data1[27]·data2[27]</text>
+<text x="38.0" y="1949.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">dataout[26] = (aluop[0] + aluop[1] + aluop[2] + aluop[3])·((aluop[0]·aluop[1]'·aluop[2]'·aluop[3]')'·</text>
+<text x="38.0" y="1971.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              ((aluop[0]'·aluop[1]·aluop[2]'·aluop[3]' + aluop[0]'·aluop[1]·aluop[2]·aluop[3]')'·aluop[0]'·aluop[1]'·aluop[2]·aluop[3]·</text>
+<text x="38.0" y="1993.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              (data1[26] + data2[26])' + (aluop[0]'·aluop[1]·aluop[2]'·aluop[3]'</text>
+<text x="38.0" y="2015.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]'·aluop[1]·aluop[2]·aluop[3]')·((aluop[0]'·aluop[1]·aluop[2]·aluop[3]'</text>
+<text x="38.0" y="2037.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]·aluop[1]·aluop[2]·aluop[3]')'·(data1 + data2)[26] + (aluop[0]'·aluop[1]·aluop[2]·aluop[3]'</text>
+<text x="38.0" y="2059.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]·aluop[1]·aluop[2]·aluop[3]')·(… + 1)[26])) + aluop[0]·aluop[1]'·aluop[2]'·aluop[3]'·(data1[26] + data2[26]))</text>
+<text x="38.0" y="2081.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">            + (aluop[0] + aluop[1] + aluop[2] + aluop[3])'·data1[26]·data2[26]</text>
+<text x="38.0" y="2103.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">dataout[25] = (aluop[0] + aluop[1] + aluop[2] + aluop[3])·((aluop[0]·aluop[1]'·aluop[2]'·aluop[3]')'·</text>
+<text x="38.0" y="2125.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              ((aluop[0]'·aluop[1]·aluop[2]'·aluop[3]' + aluop[0]'·aluop[1]·aluop[2]·aluop[3]')'·aluop[0]'·aluop[1]'·aluop[2]·aluop[3]·</text>
+<text x="38.0" y="2147.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              (data1[25] + data2[25])' + (aluop[0]'·aluop[1]·aluop[2]'·aluop[3]'</text>
+<text x="38.0" y="2169.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]'·aluop[1]·aluop[2]·aluop[3]')·((aluop[0]'·aluop[1]·aluop[2]·aluop[3]'</text>
+<text x="38.0" y="2191.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]·aluop[1]·aluop[2]·aluop[3]')'·(data1 + data2)[25] + (aluop[0]'·aluop[1]·aluop[2]·aluop[3]'</text>
+<text x="38.0" y="2213.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]·aluop[1]·aluop[2]·aluop[3]')·(… + 1)[25])) + aluop[0]·aluop[1]'·aluop[2]'·aluop[3]'·(data1[25] + data2[25]))</text>
+<text x="38.0" y="2235.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">            + (aluop[0] + aluop[1] + aluop[2] + aluop[3])'·data1[25]·data2[25]</text>
+<text x="38.0" y="2257.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">dataout[24] = (aluop[0] + aluop[1] + aluop[2] + aluop[3])·((aluop[0]·aluop[1]'·aluop[2]'·aluop[3]')'·</text>
+<text x="38.0" y="2279.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              ((aluop[0]'·aluop[1]·aluop[2]'·aluop[3]' + aluop[0]'·aluop[1]·aluop[2]·aluop[3]')'·aluop[0]'·aluop[1]'·aluop[2]·aluop[3]·</text>
+<text x="38.0" y="2301.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              (data1[24] + data2[24])' + (aluop[0]'·aluop[1]·aluop[2]'·aluop[3]'</text>
+<text x="38.0" y="2323.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]'·aluop[1]·aluop[2]·aluop[3]')·((aluop[0]'·aluop[1]·aluop[2]·aluop[3]'</text>
+<text x="38.0" y="2345.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]·aluop[1]·aluop[2]·aluop[3]')'·(data1 + data2)[24] + (aluop[0]'·aluop[1]·aluop[2]·aluop[3]'</text>
+<text x="38.0" y="2367.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]·aluop[1]·aluop[2]·aluop[3]')·(… + 1)[24])) + aluop[0]·aluop[1]'·aluop[2]'·aluop[3]'·(data1[24] + data2[24]))</text>
+<text x="38.0" y="2389.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">            + (aluop[0] + aluop[1] + aluop[2] + aluop[3])'·data1[24]·data2[24]</text>
+<text x="38.0" y="2411.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">dataout[23] = (aluop[0] + aluop[1] + aluop[2] + aluop[3])·((aluop[0]·aluop[1]'·aluop[2]'·aluop[3]')'·</text>
+<text x="38.0" y="2433.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              ((aluop[0]'·aluop[1]·aluop[2]'·aluop[3]' + aluop[0]'·aluop[1]·aluop[2]·aluop[3]')'·aluop[0]'·aluop[1]'·aluop[2]·aluop[3]·</text>
+<text x="38.0" y="2455.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              (data1[23] + data2[23])' + (aluop[0]'·aluop[1]·aluop[2]'·aluop[3]'</text>
+<text x="38.0" y="2477.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]'·aluop[1]·aluop[2]·aluop[3]')·((aluop[0]'·aluop[1]·aluop[2]·aluop[3]'</text>
+<text x="38.0" y="2499.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]·aluop[1]·aluop[2]·aluop[3]')'·(data1 + data2)[23] + (aluop[0]'·aluop[1]·aluop[2]·aluop[3]'</text>
+<text x="38.0" y="2521.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]·aluop[1]·aluop[2]·aluop[3]')·(… + 1)[23])) + aluop[0]·aluop[1]'·aluop[2]'·aluop[3]'·(data1[23] + data2[23]))</text>
+<text x="38.0" y="2543.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">            + (aluop[0] + aluop[1] + aluop[2] + aluop[3])'·data1[23]·data2[23]</text>
+<text x="38.0" y="2565.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">dataout[22] = (aluop[0] + aluop[1] + aluop[2] + aluop[3])·((aluop[0]·aluop[1]'·aluop[2]'·aluop[3]')'·</text>
+<text x="38.0" y="2587.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              ((aluop[0]'·aluop[1]·aluop[2]'·aluop[3]' + aluop[0]'·aluop[1]·aluop[2]·aluop[3]')'·aluop[0]'·aluop[1]'·aluop[2]·aluop[3]·</text>
+<text x="38.0" y="2609.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              (data1[22] + data2[22])' + (aluop[0]'·aluop[1]·aluop[2]'·aluop[3]'</text>
+<text x="38.0" y="2631.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]'·aluop[1]·aluop[2]·aluop[3]')·((aluop[0]'·aluop[1]·aluop[2]·aluop[3]'</text>
+<text x="38.0" y="2653.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]·aluop[1]·aluop[2]·aluop[3]')'·(data1 + data2)[22] + (aluop[0]'·aluop[1]·aluop[2]·aluop[3]'</text>
+<text x="38.0" y="2675.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">              + aluop[0]·aluop[1]·aluop[2]·aluop[3]')·(… + 1)[22])) + aluop[0]·aluop[1]'·aluop[2]'·aluop[3]'·(data1[22] + data2[22]))</text>
+<text x="38.0" y="2697.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">            + (aluop[0] + aluop[1] + aluop[2] + aluop[3])'·data1[22]·data2[22]</text>
+<text x="38.0" y="2719.5" xml:space="preserve" style="font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;font-weight:normal;fill:#0C2340;stroke:none;white-space:pre;">… (22 more output bits — see the diagram)</text>
+</svg>

@@ -12,11 +12,40 @@ ENTITY Main_module IS
 END Main_module;
 
 ARCHITECTURE Structural OF Main_module IS
+    COMPONENT mips IS
+        PORT (
+            clk, reset : IN  STD_LOGIC;
+            pc         : OUT STD_LOGIC_VECTOR(31 DOWNTO 0);
+            instr      : IN  STD_LOGIC_VECTOR(31 DOWNTO 0);
+            memwrite   : OUT STD_LOGIC;
+            aluout     : OUT STD_LOGIC_VECTOR(31 DOWNTO 0);
+            writedata  : OUT STD_LOGIC_VECTOR(31 DOWNTO 0);
+            readdata   : IN  STD_LOGIC_VECTOR(31 DOWNTO 0)
+        );
+    END COMPONENT;
+
+    COMPONENT imem IS
+        PORT (
+            a  : IN  STD_LOGIC_VECTOR(31 DOWNTO 0);
+            rd : OUT STD_LOGIC_VECTOR(31 DOWNTO 0)
+        );
+    END COMPONENT;
+
+    COMPONENT dmem IS
+        PORT (
+            clk : IN  STD_LOGIC;
+            we  : IN  STD_LOGIC;
+            a   : IN  STD_LOGIC_VECTOR(31 DOWNTO 0);
+            wd  : IN  STD_LOGIC_VECTOR(31 DOWNTO 0);
+            rd  : OUT STD_LOGIC_VECTOR(31 DOWNTO 0)
+        );
+    END COMPONENT;
+
     SIGNAL pc, instr, readdata : STD_LOGIC_VECTOR(31 DOWNTO 0);
     SIGNAL aluout_i, writedata_i : STD_LOGIC_VECTOR(31 DOWNTO 0);
     SIGNAL memwrite_i : STD_LOGIC;
 BEGIN
-    CPU : ENTITY work.mips
+    CPU : mips
         PORT MAP (
             clk       => CLK,
             reset     => RST,
@@ -28,13 +57,13 @@ BEGIN
             readdata  => readdata
         );
 
-    IMEM_INST : ENTITY work.imem
+    IMEM_INST : imem
         PORT MAP (
             a  => pc,
             rd => instr
         );
 
-    DMEM_INST : ENTITY work.dmem
+    DMEM_INST : dmem
         PORT MAP (
             clk => CLK,
             we  => memwrite_i,

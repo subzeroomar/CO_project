@@ -3,14 +3,17 @@ module alu32_Bsynth
    input  [31:0] data2,
    input  [3:0] aluop,
    output zflag,
+   output ltflag,
    output [31:0] dataout);
   wire [31:0] s;
   wire [31:0] bb;
-  wire [1:0] n46;
-  wire n48;
-  wire n50;
+  wire slt_ovf;
+  wire slt_bit;
+  wire [31:0] n47;
+  wire n49;
   wire n51;
-  wire [31:0] n52;
+  wire n52;
+  wire [31:0] n53;
   wire [31:0] n54;
   wire [31:0] n57;
   wire n59;
@@ -18,97 +21,122 @@ module alu32_Bsynth
   wire n62;
   wire [31:0] n63;
   wire [31:0] n64;
-  wire [31:0] n65;
+  wire n65;
+  wire n66;
   wire n67;
-  wire [31:0] n68;
-  wire [31:0] n69;
+  wire n68;
+  wire n69;
+  wire n70;
   wire n71;
-  wire [31:0] n72;
-  wire n74;
+  wire n72;
+  wire n73;
+  wire [31:0] n74;
   wire n76;
-  wire n77;
+  wire [31:0] n77;
   wire [31:0] n78;
-  wire [31:0] n79;
-  wire n81;
-  wire [31:0] n82;
+  wire n80;
+  wire [31:0] n81;
   wire n83;
-  wire [31:0] n85;
-  wire n87;
+  wire n85;
+  wire n86;
+  wire [31:0] n87;
   wire [31:0] n88;
-  wire n92;
-  wire n93;
-  reg [31:0] n95;
-  assign zflag = n93; //(module output)
-  assign dataout = n68; //(module output)
-  /*# alu32.vhd:13:12 */
+  wire n90;
+  wire [31:0] n91;
+  wire [31:0] n93;
+  wire n95;
+  wire [31:0] n96;
+  wire n100;
+  wire n101;
+  assign zflag = n101; //(module output)
+  assign ltflag = slt_bit; //(module output)
+  assign dataout = n77; //(module output)
+  /*# alu32.vhd:14:12 */
   assign s = n63; // (signal)
-  /*# alu32.vhd:13:15 */
-  assign bb = n95; // (signal)
-  /*# alu32.vhd:15:34 */
-  assign n46 = aluop[3:2]; // extract
-  /*# alu32.vhd:15:47 */
-  assign n48 = n46 == 2'b11;
-  /*# alu32.vhd:15:63 */
-  assign n50 = aluop == 4'b0110;
-  /*# alu32.vhd:15:54 */
-  assign n51 = n48 | n50;
+  /*# alu32.vhd:14:15 */
+  assign bb = n53; // (signal)
   /*# alu32.vhd:15:12 */
-  assign n52 = ~data2;
-  /*# alu32.vhd:16:16 */
+  assign slt_ovf = n71; // (signal)
+  /*# alu32.vhd:15:21 */
+  assign slt_bit = n73; // (signal)
+  /*# alu32.vhd:17:12 */
+  assign n47 = ~data2;
+  /*# alu32.vhd:17:35 */
+  assign n49 = aluop == 4'b0110;
+  /*# alu32.vhd:17:53 */
+  assign n51 = aluop == 4'b0111;
+  /*# alu32.vhd:17:44 */
+  assign n52 = n49 | n51;
+  /*# alu32.vhd:17:23 */
+  assign n53 = n52 ? n47 : data2;
+  /*# alu32.vhd:18:16 */
   assign n54 = data1 + bb;
-  /*# alu32.vhd:16:21 */
+  /*# alu32.vhd:18:21 */
   assign n57 = n54 + 32'b00000000000000000000000000000001;
-  /*# alu32.vhd:16:39 */
+  /*# alu32.vhd:18:39 */
   assign n59 = aluop == 4'b0110;
-  /*# alu32.vhd:16:57 */
+  /*# alu32.vhd:18:57 */
   assign n61 = aluop == 4'b0111;
-  /*# alu32.vhd:16:48 */
+  /*# alu32.vhd:18:48 */
   assign n62 = n59 | n61;
-  /*# alu32.vhd:16:27 */
+  /*# alu32.vhd:18:27 */
   assign n63 = n62 ? n57 : n64;
-  /*# alu32.vhd:17:21 */
+  /*# alu32.vhd:19:21 */
   assign n64 = data1 + data2;
-  /*# alu32.vhd:19:22 */
-  assign n65 = data1 & data2;
-  /*# alu32.vhd:19:43 */
-  assign n67 = aluop == 4'b0000;
-  /*# alu32.vhd:19:32 */
-  assign n68 = n67 ? n65 : n72;
-  /*# alu32.vhd:20:22 */
-  assign n69 = data1 | data2;
-  /*# alu32.vhd:20:42 */
-  assign n71 = aluop == 4'b0001;
-  /*# alu32.vhd:19:52 */
-  assign n72 = n71 ? n69 : n78;
-  /*# alu32.vhd:21:29 */
-  assign n74 = aluop == 4'b0010;
-  /*# alu32.vhd:21:47 */
-  assign n76 = aluop == 4'b0110;
-  /*# alu32.vhd:21:38 */
-  assign n77 = n74 | n76;
-  /*# alu32.vhd:20:51 */
-  assign n78 = n77 ? s : n82;
+  /*# alu32.vhd:21:22 */
+  assign n65 = data1[31]; // extract
+  /*# alu32.vhd:21:36 */
+  assign n66 = data2[31]; // extract
+  /*# alu32.vhd:21:27 */
+  assign n67 = n65 ^ n66;
+  /*# alu32.vhd:21:48 */
+  assign n68 = s[31]; // extract
+  /*# alu32.vhd:21:62 */
+  assign n69 = data1[31]; // extract
+  /*# alu32.vhd:21:53 */
+  assign n70 = n68 ^ n69;
+  /*# alu32.vhd:21:42 */
+  assign n71 = n67 & n70;
+  /*# alu32.vhd:22:17 */
+  assign n72 = s[31]; // extract
   /*# alu32.vhd:22:22 */
-  assign n79 = ~(data1 | data2);
-  /*# alu32.vhd:22:43 */
-  assign n81 = aluop == 4'b1100;
-  /*# alu32.vhd:21:56 */
-  assign n82 = n81 ? n79 : n88;
-  /*# alu32.vhd:23:54 */
-  assign n83 = s[31]; // extract
-  /*# alu32.vhd:23:51 */
-  assign n85 = {31'b0000000000000000000000000000000, n83};
-  /*# alu32.vhd:23:71 */
-  assign n87 = aluop == 4'b0111;
-  /*# alu32.vhd:22:52 */
-  assign n88 = n87 ? n85 : 32'b00000000000000000000000000000000;
-  /*# alu32.vhd:26:31 */
-  assign n92 = n68 == 32'b00000000000000000000000000000000;
-  /*# alu32.vhd:26:18 */
-  assign n93 = n92 ? 1'b1 : 1'b0;
-  /*# alu32.vhd:13:15 */
-  always @(n51)
-    n95 <= n52;
+  assign n73 = n72 ^ slt_ovf;
+  /*# alu32.vhd:24:22 */
+  assign n74 = data1 & data2;
+  /*# alu32.vhd:24:43 */
+  assign n76 = aluop == 4'b0000;
+  /*# alu32.vhd:24:32 */
+  assign n77 = n76 ? n74 : n81;
+  /*# alu32.vhd:25:22 */
+  assign n78 = data1 | data2;
+  /*# alu32.vhd:25:42 */
+  assign n80 = aluop == 4'b0001;
+  /*# alu32.vhd:24:52 */
+  assign n81 = n80 ? n78 : n87;
+  /*# alu32.vhd:26:29 */
+  assign n83 = aluop == 4'b0010;
+  /*# alu32.vhd:26:47 */
+  assign n85 = aluop == 4'b0110;
+  /*# alu32.vhd:26:38 */
+  assign n86 = n83 | n85;
+  /*# alu32.vhd:25:51 */
+  assign n87 = n86 ? s : n91;
+  /*# alu32.vhd:27:22 */
+  assign n88 = ~(data1 | data2);
+  /*# alu32.vhd:27:43 */
+  assign n90 = aluop == 4'b1100;
+  /*# alu32.vhd:26:56 */
+  assign n91 = n90 ? n88 : n96;
+  /*# alu32.vhd:28:51 */
+  assign n93 = {31'b0000000000000000000000000000000, slt_bit};
+  /*# alu32.vhd:28:73 */
+  assign n95 = aluop == 4'b0111;
+  /*# alu32.vhd:27:52 */
+  assign n96 = n95 ? n93 : 32'b00000000000000000000000000000000;
+  /*# alu32.vhd:31:31 */
+  assign n100 = n77 == 32'b00000000000000000000000000000000;
+  /*# alu32.vhd:31:18 */
+  assign n101 = n100 ? 1'b1 : 1'b0;
 endmodule
 
 module regfile_Bbehavioral
@@ -194,6 +222,7 @@ module datapath_r_type
   wire [4:0] n4;
   wire [4:0] n5;
   wire [4:0] n6;
+  wire \alu_inst.ltflag ;
   assign zero = alu_zero; //(module output)
   assign aluout = alu_result; //(module output)
   /*# datapath_r_type.vhd:18:12 */
@@ -224,6 +253,7 @@ module datapath_r_type
     .data2(reg_read2),
     .aluop(aluoperation),
     .zflag(alu_zero),
+    .ltflag(),
     .dataout(alu_result));
 endmodule
 

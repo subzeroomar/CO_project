@@ -1,0 +1,2120 @@
+{
+  "creator": "Yosys 0.70+201 (git sha1 0ad867ab5, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)",
+  "modules": {
+    "controller": {
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "build\\controller_synth.v:154.1-244.10"
+      },
+      "ports": {
+        "op": {
+          "direction": "input",
+          "bits": [ 2, 3, 4, 5, 6, 7 ]
+        },
+        "funct": {
+          "direction": "input",
+          "bits": [ 8, 9, 10, 11, 12, 13 ]
+        },
+        "zero": {
+          "direction": "input",
+          "bits": [ 14 ]
+        },
+        "ltflag": {
+          "direction": "input",
+          "bits": [ 15 ]
+        },
+        "memtoreg": {
+          "direction": "output",
+          "bits": [ 16 ]
+        },
+        "memwrite": {
+          "direction": "output",
+          "bits": [ 17 ]
+        },
+        "pcsrc": {
+          "direction": "output",
+          "bits": [ 18 ]
+        },
+        "alusrc": {
+          "direction": "output",
+          "bits": [ 19 ]
+        },
+        "regdst": {
+          "direction": "output",
+          "bits": [ 20 ]
+        },
+        "regwrite": {
+          "direction": "output",
+          "bits": [ 21 ]
+        },
+        "jump": {
+          "direction": "output",
+          "bits": [ 22 ]
+        },
+        "alucontrol": {
+          "direction": "output",
+          "bits": [ 23, 24, 25, 26 ]
+        }
+      },
+      "cells": {
+        "$build\\controller_synth.v:213$eq$22": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:213.16-213.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 27, 28, 29 ],
+            "B": [ "1", "0", "0" ],
+            "Y": [ 30 ]
+          }
+        },
+        "$build\\controller_synth.v:215$eq$23": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:215.16-215.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 27, 28, 29 ],
+            "B": [ "0", "1", "0" ],
+            "Y": [ 31 ]
+          }
+        },
+        "$build\\controller_synth.v:217$or$24": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:217.16-217.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 15 ],
+            "B": [ 14 ],
+            "Y": [ 32 ]
+          }
+        },
+        "$build\\controller_synth.v:219$eq$25": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:219.16-219.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 27, 28, 29 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 33 ]
+          }
+        },
+        "$build\\controller_synth.v:221$not$26": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:221.16-221.23"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 15 ],
+            "Y": [ 34 ]
+          }
+        },
+        "$build\\controller_synth.v:223$not$27": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:223.16-223.21"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 14 ],
+            "Y": [ 35 ]
+          }
+        },
+        "$build\\controller_synth.v:225$and$28": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:225.16-225.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 34 ],
+            "B": [ 35 ],
+            "Y": [ 36 ]
+          }
+        },
+        "$build\\controller_synth.v:227$eq$29": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:227.16-227.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 27, 28, 29 ],
+            "B": [ "0", "0", "1" ],
+            "Y": [ 37 ]
+          }
+        },
+        "$build\\controller_synth.v:229$not$30": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:229.16-229.23"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 15 ],
+            "Y": [ 38 ]
+          }
+        },
+        "$build\\controller_synth.v:231$eq$31": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:231.16-231.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 27, 28, 29 ],
+            "B": [ "1", "0", "1" ],
+            "Y": [ 39 ]
+          }
+        },
+        "$flatten\\ad.$build\\controller_synth.v:19$eq$1": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:19.16-19.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 40, 41 ],
+            "Y": [ 42 ]
+          }
+        },
+        "$flatten\\ad.$build\\controller_synth.v:21$eq$2": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:21.16-21.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 40, 41 ],
+            "B": [ "1", "0" ],
+            "Y": [ 43 ]
+          }
+        },
+        "$flatten\\ad.$build\\controller_synth.v:23$eq$3": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:23.16-23.34"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8, 9, 10, 11, 12, 13 ],
+            "B": [ "0", "0", "0", "0", "0", "1" ],
+            "Y": [ 44 ]
+          }
+        },
+        "$flatten\\ad.$build\\controller_synth.v:25$eq$4": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:25.16-25.34"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8, 9, 10, 11, 12, 13 ],
+            "B": [ "0", "1", "0", "0", "0", "1" ],
+            "Y": [ 45 ]
+          }
+        },
+        "$flatten\\ad.$build\\controller_synth.v:27$eq$5": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:27.16-27.34"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8, 9, 10, 11, 12, 13 ],
+            "B": [ "0", "0", "1", "0", "0", "1" ],
+            "Y": [ 46 ]
+          }
+        },
+        "$flatten\\ad.$build\\controller_synth.v:29$eq$6": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:29.17-29.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8, 9, 10, 11, 12, 13 ],
+            "B": [ "1", "0", "1", "0", "0", "1" ],
+            "Y": [ 47 ]
+          }
+        },
+        "$flatten\\ad.$build\\controller_synth.v:31$eq$7": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:31.17-31.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8, 9, 10, 11, 12, 13 ],
+            "B": [ "0", "1", "0", "1", "0", "1" ],
+            "Y": [ 48 ]
+          }
+        },
+        "$flatten\\ad.$build\\controller_synth.v:33$eq$8": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:33.17-33.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8, 9, 10, 11, 12, 13 ],
+            "B": [ "1", "1", "1", "0", "0", "1" ],
+            "Y": [ 49 ]
+          }
+        },
+        "$flatten\\ad.$procmux$53": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000010",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:52.29-52.29|build\\controller_synth.v:51.5-55.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 50, 51, 52, 53 ],
+            "B": [ "0", "1", "0", "0", "0", "1", "1", "0" ],
+            "S": [ 54, 55 ],
+            "Y": [ 23, 24, 25, 26 ]
+          }
+        },
+        "$flatten\\ad.$procmux$54_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:52.29-52.29|build\\controller_synth.v:51.5-55.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 42, 43 ],
+            "B": [ "1", "0" ],
+            "Y": [ 54 ]
+          }
+        },
+        "$flatten\\ad.$procmux$55_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:51.16-51.16|build\\controller_synth.v:51.5-55.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 42, 43 ],
+            "B": [ "0", "1" ],
+            "Y": [ 55 ]
+          }
+        },
+        "$flatten\\ad.$procmux$57": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000101",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:43.33-43.33|build\\controller_synth.v:38.5-46.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0", "0", "0", "0" ],
+            "B": [ "0", "1", "0", "0", "0", "1", "1", "0", "1", "0", "0", "0", "1", "1", "1", "0", "0", "0", "1", "1" ],
+            "S": [ 56, 57, 58, 59, 60 ],
+            "Y": [ 50, 51, 52, 53 ]
+          }
+        },
+        "$flatten\\ad.$procmux$58_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:43.33-43.33|build\\controller_synth.v:38.5-46.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 44, 45, 46, 47, 48, 49 ],
+            "B": [ "1", "0", "0", "0", "0", "0" ],
+            "Y": [ 56 ]
+          }
+        },
+        "$flatten\\ad.$procmux$59_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:42.33-42.33|build\\controller_synth.v:38.5-46.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 44, 45, 46, 47, 48, 49 ],
+            "B": [ "0", "1", "0", "0", "0", "0" ],
+            "Y": [ 57 ]
+          }
+        },
+        "$flatten\\ad.$procmux$60_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:40.33-40.33|build\\controller_synth.v:38.5-46.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 44, 45, 46, 47, 48, 49 ],
+            "B": [ "0", "0", "0", "1", "0", "0" ],
+            "Y": [ 58 ]
+          }
+        },
+        "$flatten\\ad.$procmux$61_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:39.33-39.33|build\\controller_synth.v:38.5-46.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 44, 45, 46, 47, 48, 49 ],
+            "B": [ "0", "0", "0", "0", "1", "0" ],
+            "Y": [ 59 ]
+          }
+        },
+        "$flatten\\ad.$procmux$62_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:38.16-38.16|build\\controller_synth.v:38.5-46.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 44, 45, 46, 47, 48, 49 ],
+            "B": [ "0", "0", "0", "0", "0", "1" ],
+            "Y": [ 60 ]
+          }
+        },
+        "$flatten\\md.$build\\controller_synth.v:100$eq$11": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:100.16-100.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "Y": [ 61 ]
+          }
+        },
+        "$flatten\\md.$build\\controller_synth.v:102$eq$12": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:102.16-102.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "B": [ "1", "1", "0", "0", "0", "1" ],
+            "Y": [ 62 ]
+          }
+        },
+        "$flatten\\md.$build\\controller_synth.v:104$eq$13": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:104.16-104.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "B": [ "1", "1", "0", "1", "0", "1" ],
+            "Y": [ 63 ]
+          }
+        },
+        "$flatten\\md.$build\\controller_synth.v:106$eq$14": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:106.16-106.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "B": [ "0", "0", "0", "1", "0", "0" ],
+            "Y": [ 64 ]
+          }
+        },
+        "$flatten\\md.$build\\controller_synth.v:108$eq$15": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:108.16-108.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "B": [ "0", "1", "0", "0", "0", "0" ],
+            "Y": [ 65 ]
+          }
+        },
+        "$flatten\\md.$build\\controller_synth.v:110$eq$16": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:110.16-110.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "B": [ "0", "0", "1", "0", "0", "0" ],
+            "Y": [ 66 ]
+          }
+        },
+        "$flatten\\md.$build\\controller_synth.v:112$eq$17": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:112.16-112.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "B": [ "1", "0", "1", "0", "0", "0" ],
+            "Y": [ 67 ]
+          }
+        },
+        "$flatten\\md.$build\\controller_synth.v:114$eq$18": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:114.16-114.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "B": [ "0", "1", "1", "0", "0", "0" ],
+            "Y": [ 68 ]
+          }
+        },
+        "$flatten\\md.$build\\controller_synth.v:116$eq$19": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:116.16-116.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "B": [ "1", "1", "1", "0", "0", "0" ],
+            "Y": [ 69 ]
+          }
+        },
+        "$flatten\\md.$build\\controller_synth.v:118$eq$20": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\controller_synth.v:118.16-118.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "B": [ "1", "0", "0", "0", "0", "0" ],
+            "Y": [ 70 ]
+          }
+        },
+        "$flatten\\md.$procmux$41": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000001010",
+            "WIDTH": "00000000000000000000000000001011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:132.45-132.45|build\\controller_synth.v:123.5-135.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "B": [ "0", "1", "0", "0", "0", "0", "0", "0", "0", "1", "1", "0", "0", "0", "1", "0", "0", "0", "0", "1", "0", "1", "0", "0", "0", "0", "1", "0", "0", "0", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "1", "0", "1", "0", "0", "1", "0", "0", "0", "0", "0", "0", "0", "0", "1", "0", "0", "0", "0", "1", "0", "0", "0", "0", "0", "1", "0", "0", "0", "0", "0", "1", "0", "0", "0", "0", "1", "0", "0", "0", "0", "1", "1", "0", "0", "0", "0", "1", "0", "0", "0", "0", "0", "0", "1", "0", "0", "0", "1", "0", "0", "0", "0", "1", "0", "1", "0", "0", "0" ],
+            "S": [ 71, 72, 73, 74, 75, 76, 77, 78, 79, 80 ],
+            "Y": [ 40, 41, 22, 16, 17, 27, 28, 29, 19, 20, 21 ]
+          }
+        },
+        "$flatten\\md.$procmux$42_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000001010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000001010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:132.45-132.45|build\\controller_synth.v:123.5-135.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63, 64, 65, 66, 67, 68, 69, 70 ],
+            "B": [ "1", "0", "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "Y": [ 71 ]
+          }
+        },
+        "$flatten\\md.$procmux$43_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000001010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000001010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:131.45-131.45|build\\controller_synth.v:123.5-135.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63, 64, 65, 66, 67, 68, 69, 70 ],
+            "B": [ "0", "1", "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "Y": [ 72 ]
+          }
+        },
+        "$flatten\\md.$procmux$44_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000001010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000001010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:130.45-130.45|build\\controller_synth.v:123.5-135.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63, 64, 65, 66, 67, 68, 69, 70 ],
+            "B": [ "0", "0", "1", "0", "0", "0", "0", "0", "0", "0" ],
+            "Y": [ 73 ]
+          }
+        },
+        "$flatten\\md.$procmux$45_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000001010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000001010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:129.45-129.45|build\\controller_synth.v:123.5-135.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63, 64, 65, 66, 67, 68, 69, 70 ],
+            "B": [ "0", "0", "0", "1", "0", "0", "0", "0", "0", "0" ],
+            "Y": [ 74 ]
+          }
+        },
+        "$flatten\\md.$procmux$46_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000001010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000001010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:128.45-128.45|build\\controller_synth.v:123.5-135.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63, 64, 65, 66, 67, 68, 69, 70 ],
+            "B": [ "0", "0", "0", "0", "1", "0", "0", "0", "0", "0" ],
+            "Y": [ 75 ]
+          }
+        },
+        "$flatten\\md.$procmux$47_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000001010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000001010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:127.45-127.45|build\\controller_synth.v:123.5-135.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63, 64, 65, 66, 67, 68, 69, 70 ],
+            "B": [ "0", "0", "0", "0", "0", "1", "0", "0", "0", "0" ],
+            "Y": [ 76 ]
+          }
+        },
+        "$flatten\\md.$procmux$48_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000001010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000001010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:126.45-126.45|build\\controller_synth.v:123.5-135.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63, 64, 65, 66, 67, 68, 69, 70 ],
+            "B": [ "0", "0", "0", "0", "0", "0", "1", "0", "0", "0" ],
+            "Y": [ 77 ]
+          }
+        },
+        "$flatten\\md.$procmux$49_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000001010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000001010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:125.45-125.45|build\\controller_synth.v:123.5-135.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63, 64, 65, 66, 67, 68, 69, 70 ],
+            "B": [ "0", "0", "0", "0", "0", "0", "0", "1", "0", "0" ],
+            "Y": [ 78 ]
+          }
+        },
+        "$flatten\\md.$procmux$50_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000001010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000001010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:124.45-124.45|build\\controller_synth.v:123.5-135.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63, 64, 65, 66, 67, 68, 69, 70 ],
+            "B": [ "0", "0", "0", "0", "0", "0", "0", "0", "1", "0" ],
+            "Y": [ 79 ]
+          }
+        },
+        "$flatten\\md.$procmux$51_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000001010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000001010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:123.15-123.15|build\\controller_synth.v:123.5-135.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63, 64, 65, 66, 67, 68, 69, 70 ],
+            "B": [ "0", "0", "0", "0", "0", "0", "0", "0", "0", "1" ],
+            "Y": [ 80 ]
+          }
+        },
+        "$procmux$34": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000101",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:240.30-240.30|build\\controller_synth.v:236.5-243.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 14, 15, 32, 36, 38 ],
+            "S": [ 81, 82, 83, 84, 85 ],
+            "Y": [ 18 ]
+          }
+        },
+        "$procmux$35_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000101",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000101",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:240.30-240.30|build\\controller_synth.v:236.5-243.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 33, 37, 39 ],
+            "B": [ "1", "0", "0", "0", "0" ],
+            "Y": [ 81 ]
+          }
+        },
+        "$procmux$36_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000101",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000101",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:239.27-239.27|build\\controller_synth.v:236.5-243.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 33, 37, 39 ],
+            "B": [ "0", "1", "0", "0", "0" ],
+            "Y": [ 82 ]
+          }
+        },
+        "$procmux$37_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000101",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000101",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:238.27-238.27|build\\controller_synth.v:236.5-243.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 33, 37, 39 ],
+            "B": [ "0", "0", "1", "0", "0" ],
+            "Y": [ 83 ]
+          }
+        },
+        "$procmux$38_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000101",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000101",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:237.27-237.27|build\\controller_synth.v:236.5-243.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 33, 37, 39 ],
+            "B": [ "0", "0", "0", "1", "0" ],
+            "Y": [ 84 ]
+          }
+        },
+        "$procmux$39_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000101",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000101",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "build\\controller_synth.v:236.15-236.15|build\\controller_synth.v:236.5-243.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 33, 37, 39 ],
+            "B": [ "0", "0", "0", "0", "1" ],
+            "Y": [ 85 ]
+          }
+        },
+        "ad": {
+          "hide_name": 0,
+          "type": "$scopeinfo",
+          "parameters": {
+            "TYPE": "module"
+          },
+          "attributes": {
+            "cell_module_not_derived": "00000000000000000000000000000001",
+            "cell_src": "build\\controller_synth.v:208.22-211.34",
+            "module": "aludec_Bbehavioral",
+            "module_src": "build\\controller_synth.v:1.1-56.10"
+          },
+          "port_directions": {
+          },
+          "connections": {
+          }
+        },
+        "md": {
+          "hide_name": 0,
+          "type": "$scopeinfo",
+          "parameters": {
+            "TYPE": "module"
+          },
+          "attributes": {
+            "cell_module_not_derived": "00000000000000000000000000000001",
+            "cell_src": "build\\controller_synth.v:197.23-206.19",
+            "module": "maindec_Bbehavioral",
+            "module_src": "build\\controller_synth.v:58.1-152.10"
+          },
+          "port_directions": {
+          },
+          "connections": {
+          }
+        }
+      },
+      "netnames": {
+        "$flatten\\ad.$procmux$54_CMP": {
+          "hide_name": 1,
+          "bits": [ 54 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\ad.$procmux$55_CMP": {
+          "hide_name": 1,
+          "bits": [ 55 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\ad.$procmux$58_CMP": {
+          "hide_name": 1,
+          "bits": [ 56 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\ad.$procmux$59_CMP": {
+          "hide_name": 1,
+          "bits": [ 57 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\ad.$procmux$60_CMP": {
+          "hide_name": 1,
+          "bits": [ 58 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\ad.$procmux$61_CMP": {
+          "hide_name": 1,
+          "bits": [ 59 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\ad.$procmux$62_CMP": {
+          "hide_name": 1,
+          "bits": [ 60 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\md.$procmux$42_CMP": {
+          "hide_name": 1,
+          "bits": [ 71 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\md.$procmux$43_CMP": {
+          "hide_name": 1,
+          "bits": [ 72 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\md.$procmux$44_CMP": {
+          "hide_name": 1,
+          "bits": [ 73 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\md.$procmux$45_CMP": {
+          "hide_name": 1,
+          "bits": [ 74 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\md.$procmux$46_CMP": {
+          "hide_name": 1,
+          "bits": [ 75 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\md.$procmux$47_CMP": {
+          "hide_name": 1,
+          "bits": [ 76 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\md.$procmux$48_CMP": {
+          "hide_name": 1,
+          "bits": [ 77 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\md.$procmux$49_CMP": {
+          "hide_name": 1,
+          "bits": [ 78 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\md.$procmux$50_CMP": {
+          "hide_name": 1,
+          "bits": [ 79 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\md.$procmux$51_CMP": {
+          "hide_name": 1,
+          "bits": [ 80 ],
+          "attributes": {
+          }
+        },
+        "$procmux$35_CMP": {
+          "hide_name": 1,
+          "bits": [ 81 ],
+          "attributes": {
+          }
+        },
+        "$procmux$36_CMP": {
+          "hide_name": 1,
+          "bits": [ 82 ],
+          "attributes": {
+          }
+        },
+        "$procmux$37_CMP": {
+          "hide_name": 1,
+          "bits": [ 83 ],
+          "attributes": {
+          }
+        },
+        "$procmux$38_CMP": {
+          "hide_name": 1,
+          "bits": [ 84 ],
+          "attributes": {
+          }
+        },
+        "$procmux$39_CMP": {
+          "hide_name": 1,
+          "bits": [ 85 ],
+          "attributes": {
+          }
+        },
+        "ad.alucontrol": {
+          "hide_name": 0,
+          "bits": [ 23, 24, 25, 26 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:175.14-175.28"
+          }
+        },
+        "ad.alucontrol_1": {
+          "hide_name": 0,
+          "bits": [ 23, 24, 25, 26 ],
+          "attributes": {
+            "hdlname": "ad alucontrol",
+            "src": "build\\controller_synth.v:4.17-4.27"
+          }
+        },
+        "ad.aluop": {
+          "hide_name": 0,
+          "bits": [ 40, 41 ],
+          "attributes": {
+            "hdlname": "ad aluop",
+            "src": "build\\controller_synth.v:3.17-3.22"
+          }
+        },
+        "ad.funct": {
+          "hide_name": 0,
+          "bits": [ 8, 9, 10, 11, 12, 13 ],
+          "attributes": {
+            "hdlname": "ad funct",
+            "src": "build\\controller_synth.v:2.17-2.22"
+          }
+        },
+        "ad.n101": {
+          "hide_name": 0,
+          "bits": [ 47 ],
+          "attributes": {
+            "hdlname": "ad n101",
+            "src": "build\\controller_synth.v:10.8-10.12"
+          }
+        },
+        "ad.n103": {
+          "hide_name": 0,
+          "bits": [ 48 ],
+          "attributes": {
+            "hdlname": "ad n103",
+            "src": "build\\controller_synth.v:11.8-11.12"
+          }
+        },
+        "ad.n105": {
+          "hide_name": 0,
+          "bits": [ 49 ],
+          "attributes": {
+            "hdlname": "ad n105",
+            "src": "build\\controller_synth.v:12.8-12.12"
+          }
+        },
+        "ad.n106": {
+          "hide_name": 0,
+          "bits": [ 44, 45, 46, 47, 48, 49 ],
+          "attributes": {
+            "hdlname": "ad n106",
+            "src": "build\\controller_synth.v:13.14-13.18"
+          }
+        },
+        "ad.n114": {
+          "hide_name": 0,
+          "bits": [ 50, 51, 52, 53 ],
+          "attributes": {
+            "hdlname": "ad n114",
+            "src": "build\\controller_synth.v:14.13-14.17"
+          }
+        },
+        "ad.n115": {
+          "hide_name": 0,
+          "bits": [ 42, 43 ],
+          "attributes": {
+            "hdlname": "ad n115",
+            "src": "build\\controller_synth.v:15.14-15.18"
+          }
+        },
+        "ad.n118": {
+          "hide_name": 0,
+          "bits": [ 23, 24, 25, 26 ],
+          "attributes": {
+            "hdlname": "ad n118",
+            "src": "build\\controller_synth.v:16.13-16.17"
+          }
+        },
+        "ad.n91": {
+          "hide_name": 0,
+          "bits": [ 42 ],
+          "attributes": {
+            "hdlname": "ad n91",
+            "src": "build\\controller_synth.v:5.8-5.11"
+          }
+        },
+        "ad.n93": {
+          "hide_name": 0,
+          "bits": [ 43 ],
+          "attributes": {
+            "hdlname": "ad n93",
+            "src": "build\\controller_synth.v:6.8-6.11"
+          }
+        },
+        "ad.n95": {
+          "hide_name": 0,
+          "bits": [ 44 ],
+          "attributes": {
+            "hdlname": "ad n95",
+            "src": "build\\controller_synth.v:7.8-7.11"
+          }
+        },
+        "ad.n97": {
+          "hide_name": 0,
+          "bits": [ 45 ],
+          "attributes": {
+            "hdlname": "ad n97",
+            "src": "build\\controller_synth.v:8.8-8.11"
+          }
+        },
+        "ad.n99": {
+          "hide_name": 0,
+          "bits": [ 46 ],
+          "attributes": {
+            "hdlname": "ad n99",
+            "src": "build\\controller_synth.v:9.8-9.11"
+          }
+        },
+        "alucontrol": {
+          "hide_name": 0,
+          "bits": [ 23, 24, 25, 26 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:166.17-166.27"
+          }
+        },
+        "aluop": {
+          "hide_name": 0,
+          "bits": [ 40, 41 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:167.14-167.19"
+          }
+        },
+        "alusrc": {
+          "hide_name": 0,
+          "bits": [ 19 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:162.11-162.17"
+          }
+        },
+        "branch": {
+          "hide_name": 0,
+          "bits": [ 27, 28, 29 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:168.14-168.20"
+          }
+        },
+        "funct": {
+          "hide_name": 0,
+          "bits": [ 8, 9, 10, 11, 12, 13 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:156.17-156.22"
+          }
+        },
+        "jump": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:165.11-165.15"
+          }
+        },
+        "ltflag": {
+          "hide_name": 0,
+          "bits": [ 15 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:158.11-158.17"
+          }
+        },
+        "md.aluop": {
+          "hide_name": 0,
+          "bits": [ 40, 41 ],
+          "attributes": {
+            "hdlname": "md aluop",
+            "src": "build\\controller_synth.v:67.17-67.22"
+          }
+        },
+        "md.alusrc": {
+          "hide_name": 0,
+          "bits": [ 19 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:171.8-171.18"
+          }
+        },
+        "md.alusrc_1": {
+          "hide_name": 0,
+          "bits": [ 19 ],
+          "attributes": {
+            "hdlname": "md alusrc",
+            "src": "build\\controller_synth.v:63.11-63.17"
+          }
+        },
+        "md.branch": {
+          "hide_name": 0,
+          "bits": [ 27, 28, 29 ],
+          "attributes": {
+            "hdlname": "md branch",
+            "src": "build\\controller_synth.v:62.17-62.23"
+          }
+        },
+        "md.controls": {
+          "hide_name": 0,
+          "bits": [ 40, 41, 22, 16, 17, 27, 28, 29, 19, 20, 21 ],
+          "attributes": {
+            "hdlname": "md controls",
+            "src": "build\\controller_synth.v:68.15-68.23"
+          }
+        },
+        "md.jump": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:174.8-174.16"
+          }
+        },
+        "md.jump_1": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "hdlname": "md jump",
+            "src": "build\\controller_synth.v:66.11-66.15"
+          }
+        },
+        "md.memtoreg": {
+          "hide_name": 0,
+          "bits": [ 16 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:169.8-169.20"
+          }
+        },
+        "md.memtoreg_1": {
+          "hide_name": 0,
+          "bits": [ 16 ],
+          "attributes": {
+            "hdlname": "md memtoreg",
+            "src": "build\\controller_synth.v:60.11-60.19"
+          }
+        },
+        "md.memwrite": {
+          "hide_name": 0,
+          "bits": [ 17 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:170.8-170.20"
+          }
+        },
+        "md.memwrite_1": {
+          "hide_name": 0,
+          "bits": [ 17 ],
+          "attributes": {
+            "hdlname": "md memwrite",
+            "src": "build\\controller_synth.v:61.11-61.19"
+          }
+        },
+        "md.n46": {
+          "hide_name": 0,
+          "bits": [ 61 ],
+          "attributes": {
+            "hdlname": "md n46",
+            "src": "build\\controller_synth.v:69.8-69.11"
+          }
+        },
+        "md.n48": {
+          "hide_name": 0,
+          "bits": [ 62 ],
+          "attributes": {
+            "hdlname": "md n48",
+            "src": "build\\controller_synth.v:70.8-70.11"
+          }
+        },
+        "md.n50": {
+          "hide_name": 0,
+          "bits": [ 63 ],
+          "attributes": {
+            "hdlname": "md n50",
+            "src": "build\\controller_synth.v:71.8-71.11"
+          }
+        },
+        "md.n52": {
+          "hide_name": 0,
+          "bits": [ 64 ],
+          "attributes": {
+            "hdlname": "md n52",
+            "src": "build\\controller_synth.v:72.8-72.11"
+          }
+        },
+        "md.n54": {
+          "hide_name": 0,
+          "bits": [ 65 ],
+          "attributes": {
+            "hdlname": "md n54",
+            "src": "build\\controller_synth.v:73.8-73.11"
+          }
+        },
+        "md.n56": {
+          "hide_name": 0,
+          "bits": [ 66 ],
+          "attributes": {
+            "hdlname": "md n56",
+            "src": "build\\controller_synth.v:74.8-74.11"
+          }
+        },
+        "md.n58": {
+          "hide_name": 0,
+          "bits": [ 67 ],
+          "attributes": {
+            "hdlname": "md n58",
+            "src": "build\\controller_synth.v:75.8-75.11"
+          }
+        },
+        "md.n60": {
+          "hide_name": 0,
+          "bits": [ 68 ],
+          "attributes": {
+            "hdlname": "md n60",
+            "src": "build\\controller_synth.v:76.8-76.11"
+          }
+        },
+        "md.n62": {
+          "hide_name": 0,
+          "bits": [ 69 ],
+          "attributes": {
+            "hdlname": "md n62",
+            "src": "build\\controller_synth.v:77.8-77.11"
+          }
+        },
+        "md.n64": {
+          "hide_name": 0,
+          "bits": [ 70 ],
+          "attributes": {
+            "hdlname": "md n64",
+            "src": "build\\controller_synth.v:78.8-78.11"
+          }
+        },
+        "md.n65": {
+          "hide_name": 0,
+          "bits": [ 61, 62, 63, 64, 65, 66, 67, 68, 69, 70 ],
+          "attributes": {
+            "hdlname": "md n65",
+            "src": "build\\controller_synth.v:79.14-79.17"
+          }
+        },
+        "md.n77": {
+          "hide_name": 0,
+          "bits": [ 40, 41, 22, 16, 17, 27, 28, 29, 19, 20, 21 ],
+          "attributes": {
+            "hdlname": "md n77",
+            "src": "build\\controller_synth.v:80.14-80.17"
+          }
+        },
+        "md.n79": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "hdlname": "md n79",
+            "src": "build\\controller_synth.v:81.8-81.11"
+          }
+        },
+        "md.n80": {
+          "hide_name": 0,
+          "bits": [ 20 ],
+          "attributes": {
+            "hdlname": "md n80",
+            "src": "build\\controller_synth.v:82.8-82.11"
+          }
+        },
+        "md.n81": {
+          "hide_name": 0,
+          "bits": [ 19 ],
+          "attributes": {
+            "hdlname": "md n81",
+            "src": "build\\controller_synth.v:83.8-83.11"
+          }
+        },
+        "md.n82": {
+          "hide_name": 0,
+          "bits": [ 27, 28, 29 ],
+          "attributes": {
+            "hdlname": "md n82",
+            "src": "build\\controller_synth.v:84.14-84.17"
+          }
+        },
+        "md.n83": {
+          "hide_name": 0,
+          "bits": [ 17 ],
+          "attributes": {
+            "hdlname": "md n83",
+            "src": "build\\controller_synth.v:85.8-85.11"
+          }
+        },
+        "md.n84": {
+          "hide_name": 0,
+          "bits": [ 16 ],
+          "attributes": {
+            "hdlname": "md n84",
+            "src": "build\\controller_synth.v:86.8-86.11"
+          }
+        },
+        "md.n85": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "hdlname": "md n85",
+            "src": "build\\controller_synth.v:87.8-87.11"
+          }
+        },
+        "md.n86": {
+          "hide_name": 0,
+          "bits": [ 40, 41 ],
+          "attributes": {
+            "hdlname": "md n86",
+            "src": "build\\controller_synth.v:88.14-88.17"
+          }
+        },
+        "md.op": {
+          "hide_name": 0,
+          "bits": [ 2, 3, 4, 5, 6, 7 ],
+          "attributes": {
+            "hdlname": "md op",
+            "src": "build\\controller_synth.v:59.17-59.19"
+          }
+        },
+        "md.regdst": {
+          "hide_name": 0,
+          "bits": [ 20 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:172.8-172.18"
+          }
+        },
+        "md.regdst_1": {
+          "hide_name": 0,
+          "bits": [ 20 ],
+          "attributes": {
+            "hdlname": "md regdst",
+            "src": "build\\controller_synth.v:64.11-64.17"
+          }
+        },
+        "md.regwrite": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:173.8-173.20"
+          }
+        },
+        "md.regwrite_1": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "hdlname": "md regwrite",
+            "src": "build\\controller_synth.v:65.11-65.19"
+          }
+        },
+        "memtoreg": {
+          "hide_name": 0,
+          "bits": [ 16 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:159.11-159.19"
+          }
+        },
+        "memwrite": {
+          "hide_name": 0,
+          "bits": [ 17 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:160.11-160.19"
+          }
+        },
+        "n18": {
+          "hide_name": 0,
+          "bits": [ 30 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:176.8-176.11"
+          }
+        },
+        "n20": {
+          "hide_name": 0,
+          "bits": [ 31 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:177.8-177.11"
+          }
+        },
+        "n21": {
+          "hide_name": 0,
+          "bits": [ 32 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:178.8-178.11"
+          }
+        },
+        "n23": {
+          "hide_name": 0,
+          "bits": [ 33 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:179.8-179.11"
+          }
+        },
+        "n24": {
+          "hide_name": 0,
+          "bits": [ 34 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:180.8-180.11"
+          }
+        },
+        "n25": {
+          "hide_name": 0,
+          "bits": [ 35 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:181.8-181.11"
+          }
+        },
+        "n26": {
+          "hide_name": 0,
+          "bits": [ 36 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:182.8-182.11"
+          }
+        },
+        "n28": {
+          "hide_name": 0,
+          "bits": [ 37 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:183.8-183.11"
+          }
+        },
+        "n29": {
+          "hide_name": 0,
+          "bits": [ 38 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:184.8-184.11"
+          }
+        },
+        "n31": {
+          "hide_name": 0,
+          "bits": [ 39 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:185.8-185.11"
+          }
+        },
+        "n33": {
+          "hide_name": 0,
+          "bits": [ 30, 31, 33, 37, 39 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:186.14-186.17"
+          }
+        },
+        "n34": {
+          "hide_name": 0,
+          "bits": [ 18 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:187.7-187.10"
+          }
+        },
+        "op": {
+          "hide_name": 0,
+          "bits": [ 2, 3, 4, 5, 6, 7 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:155.17-155.19"
+          }
+        },
+        "pcsrc": {
+          "hide_name": 0,
+          "bits": [ 18 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:161.11-161.16"
+          }
+        },
+        "regdst": {
+          "hide_name": 0,
+          "bits": [ 20 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:163.11-163.17"
+          }
+        },
+        "regwrite": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:164.11-164.19"
+          }
+        },
+        "zero": {
+          "hide_name": 0,
+          "bits": [ 14 ],
+          "attributes": {
+            "src": "build\\controller_synth.v:157.11-157.15"
+          }
+        }
+      }
+    }
+  }
+}
