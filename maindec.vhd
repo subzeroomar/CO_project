@@ -23,6 +23,7 @@ BEGIN
         CASE op IS
             WHEN "000000" => controls <= "11000000010"; -- R-type
             WHEN "100011" => controls <= "10100001000"; -- lw
+            WHEN "100110" => controls <= "10100001000"; -- lwr (I-type)
             WHEN "101011" => controls <= "00100010000"; -- sw
             WHEN "001000" => controls <= "10100000000"; -- addi
             WHEN "000010" => controls <= "00000000100"; -- j
