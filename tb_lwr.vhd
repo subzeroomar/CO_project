@@ -97,24 +97,24 @@ ARCHITECTURE sim OF tb_lwr IS
         18 => make_rtype(1, 5, 1, FN_OR),        -- $1 = 0x11223344
         19 => make_itype(OP_SW,   0, 1, 0),      -- mem[0] = 0x11223344
 
-        -- Offset 0 (aligned): expect 0x11223344
+        -- Offset 0 (big-endian): expect 0xFFFFFF11 (R3 R2 R1 preserved, M3 loaded)
         20 => make_itype(OP_ADDI, 0, 2, -1),     -- $2 = 0xFFFFFFFF
-        21 => make_itype(OP_LWR,  0, 2,  0),     -- $2 = 0x11223344
+        21 => make_itype(OP_LWR,  0, 2,  0),     -- $2 = 0xFFFFFF11
         22 => make_itype(OP_SW,   0, 2, 64),
 
-        -- Offset 1: expect 0xFF112233 (R3 preserved, M3 M2 M1 loaded)
+        -- Offset 1 (big-endian): expect 0xFFFF1122 (R3 R2 preserved, M3 M2 loaded)
         23 => make_itype(OP_ADDI, 0, 2, -1),     -- $2 = 0xFFFFFFFF
-        24 => make_itype(OP_LWR,  0, 2,  1),     -- $2 = 0xFF112233
+        24 => make_itype(OP_LWR,  0, 2,  1),     -- $2 = 0xFFFF1122
         25 => make_itype(OP_SW,   0, 2, 68),
 
-        -- Offset 2: expect 0xFFFF1122 (R3 R2 preserved, M3 M2 loaded)
+        -- Offset 2 (big-endian): expect 0xFF112233 (R3 preserved, M3 M2 M1 loaded)
         26 => make_itype(OP_ADDI, 0, 2, -1),     -- $2 = 0xFFFFFFFF
-        27 => make_itype(OP_LWR,  0, 2,  2),     -- $2 = 0xFFFF1122
+        27 => make_itype(OP_LWR,  0, 2,  2),     -- $2 = 0xFF112233
         28 => make_itype(OP_SW,   0, 2, 72),
 
-        -- Offset 3: expect 0xFFFFFF11 (R3 R2 R1 preserved, M3 loaded)
+        -- Offset 3 (big-endian): expect 0x11223344 (all 4 bytes loaded: M3 M2 M1 M0)
         29 => make_itype(OP_ADDI, 0, 2, -1),     -- $2 = 0xFFFFFFFF
-        30 => make_itype(OP_LWR,  0, 2,  3),     -- $2 = 0xFFFFFF11
+        30 => make_itype(OP_LWR,  0, 2,  3),     -- $2 = 0x11223344
         31 => make_itype(OP_SW,   0, 2, 76),
 
         OTHERS => X"00000000"
@@ -176,37 +176,37 @@ BEGIN
                             REPORT "Setup store to mem[0] failed!" SEVERITY ERROR;
 
                     WHEN 64 =>
-                        IF writedata = X"11223344" THEN
+                        IF writedata = X"FFFFFF11" THEN
                             pass_count := pass_count + 1;
-                            REPORT "LWR offset 0 passed: 0x11223344" SEVERITY NOTE;
+                            REPORT "LWR offset 0 passed: 0xFFFFFF11" SEVERITY NOTE;
                         ELSE
-                            REPORT "LWR offset 0 failed! Expected 0x11223344" SEVERITY ERROR;
+                            REPORT "LWR offset 0 failed! Expected 0xFFFFFF11" SEVERITY ERROR;
                             sim_done <= TRUE;
                         END IF;
 
                     WHEN 68 =>
-                        IF writedata = X"FF112233" THEN
+                        IF writedata = X"FFFF1122" THEN
                             pass_count := pass_count + 1;
-                            REPORT "LWR offset 1 passed: 0xFF112233" SEVERITY NOTE;
+                            REPORT "LWR offset 1 passed: 0xFFFF1122" SEVERITY NOTE;
                         ELSE
-                            REPORT "LWR offset 1 failed! Expected 0xFF112233" SEVERITY ERROR;
+                            REPORT "LWR offset 1 failed! Expected 0xFFFF1122" SEVERITY ERROR;
                             sim_done <= TRUE;
                         END IF;
 
                     WHEN 72 =>
-                        IF writedata = X"FFFF1122" THEN
+                        IF writedata = X"FF112233" THEN
                             pass_count := pass_count + 1;
-                            REPORT "LWR offset 2 passed: 0xFFFF1122" SEVERITY NOTE;
+                            REPORT "LWR offset 2 passed: 0xFF112233" SEVERITY NOTE;
                         ELSE
-                            REPORT "LWR offset 2 failed! Expected 0xFFFF1122" SEVERITY ERROR;
+                            REPORT "LWR offset 2 failed! Expected 0xFF112233" SEVERITY ERROR;
                             sim_done <= TRUE;
                         END IF;
 
                     WHEN 76 =>
-                        IF writedata = X"FFFFFF11" AND pass_count = 3 THEN
+                        IF writedata = X"11223344" AND pass_count = 3 THEN
                             REPORT "All 4 LWR bonus tests (offsets 0..3) passed!" SEVERITY NOTE;
                         ELSE
-                            REPORT "LWR offset 3 failed! Expected 0xFFFFFF11" SEVERITY ERROR;
+                            REPORT "LWR offset 3 failed! Expected 0x11223344" SEVERITY ERROR;
                         END IF;
                         sim_done <= TRUE;
 
